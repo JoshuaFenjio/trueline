@@ -1,5 +1,6 @@
 import "server-only";
 import { unstable_cache } from "next/cache";
+import { cache } from "react";
 import { getSupabase, isConfigured } from "./supabase";
 import {
   annualMidpointEur, spread, percentileRank, median, Spread, computeTrend, Trend,
@@ -157,7 +158,10 @@ const _fetchShard = unstable_cache(
   { revalidate: 3600 }
 );
 
-export async function getData(): Promise<Posting[]> {
+// cache(): one load per server request. Pages and routes call several helpers
+// that each call getData(); without this every call re-read and re-parsed all
+// shards from the data cache (/search did it 7 times: 10-65 s per query).
+export const getData = cache(async function getData(): Promise<Posting[]> {
   // Parallel cached shards, stitched. Warm requests hit N small cache entries
   // (no Supabase round-trip); a stable company/url ordering keeps shard windows
   // deterministic across requests so the same rows land in the same shard.
@@ -165,7 +169,7 @@ export async function getData(): Promise<Posting[]> {
   // A full last shard means rows beyond capacity were not fetched.
   if (shards[SHARDS - 1].length >= SHARD_ROWS * 0.9) console.error(`[data] shard capacity nearly exhausted: raise SHARDS (${SHARDS})`);
   return shards.flat();
-}
+});
 
 const usable = (rows: Posting[]) => rows.filter((r) => r.annual !== null) as (Posting & { annual: number })[];
 

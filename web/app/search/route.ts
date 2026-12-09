@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { unstable_cache } from "next/cache";
 import {
   getFilterOptions, getCompaniesBoard, getRoleLevelIndex, getRolePlaceIndex, getRoleIndex,
   getCountryIndex, getRoutablePlaces,
@@ -19,6 +20,28 @@ import { WATCHLIST } from "@/lib/watchlist";
 // so no part of a query is ever dropped silently.
 export const dynamic = "force-dynamic";
 
+// Everything the resolver needs, precomputed and cached for an hour (the same
+// cadence as the data). Small: names, slugs and gate flags only — so a search
+// never touches the 33k-row dataset on the request path.
+const searchLookup = unstable_cache(async () => {
+  const [opts, board, countryIdx, roleLevels, rolePlaces, roleIdx, places] = await Promise.all([
+    getFilterOptions(), getCompaniesBoard(), getCountryIndex(), getRoleLevelIndex(), getRolePlaceIndex(),
+    getRoleIndex(), getRoutablePlaces(),
+  ]);
+  return {
+    opts: { roles: opts.roles, cities: opts.cities.map((c) => ({ label: c.label })) },
+    companies: [
+      ...board.map((c) => ({ name: c.company, slug: c.slug })),
+      ...WATCHLIST.filter((w) => !board.some((c) => c.slug === slugify(w.name))).map((w) => ({ name: w.name, slug: slugify(w.name) })),
+    ],
+    countries: countryIdx.map((c) => c.name),
+    roleLevels: roleLevels.map(({ role, level, levelSlug, n, hasMedian }) => ({ role, level, levelSlug, n, hasMedian })),
+    rolePlaces: rolePlaces.map(({ role, kind, place, placeSlug, n, hasMedian }) => ({ role, kind, place, placeSlug, n, hasMedian })),
+    roles: roleIdx.map((r) => ({ name: r.name })),
+    places,
+  };
+}, ["search-lookup-v1"], { revalidate: 3600 });
+
 export async function GET(req: NextRequest) {
   const url = new URL(req.url);
   const raw = (url.searchParams.get("q") || "").slice(0, 160);
@@ -31,18 +54,8 @@ export async function GET(req: NextRequest) {
   };
   if (!full) return go("/");
 
-  const [opts, board, countries, roleLevels, rolePlaces, roles, places] = await Promise.all([
-    getFilterOptions(), getCompaniesBoard(), getCountryIndex(), getRoleLevelIndex(), getRolePlaceIndex(),
-    getRoleIndex(), getRoutablePlaces(),
-  ]);
-  const companies = [
-    ...board.map((c) => ({ name: c.company, slug: c.slug })),
-    ...WATCHLIST.filter((w) => !board.some((c) => c.slug === slugify(w.name))).map((w) => ({ name: w.name, slug: slugify(w.name) })),
-  ];
-  const p = parseQuery(full, {
-    roles: opts.roles, cities: opts.cities, companies,
-    countries: countries.map((c) => c.name),
-  });
+  const { opts, companies, countries, roleLevels, rolePlaces, roles, places } = await searchLookup();
+  const p = parseQuery(full, { roles: opts.roles, cities: opts.cities, companies, countries });
   const x = (p.ignored || []).join(" ");
   if (p.companySlug) return go(`/companies/${p.companySlug}`, { sq: full, x });
 
