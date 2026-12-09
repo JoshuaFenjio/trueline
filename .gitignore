@@ -27,3 +27,4 @@ web/next-env.d.ts
 /salary-radar-hero.png
 /census*.json
 /scrub_hero.py
+e2e-results/

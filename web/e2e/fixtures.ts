@@ -1,0 +1,29 @@
+import { test as base, expect, type Page } from "@playwright/test";
+
+// Every journey fails on a console error or an uncaught page exception.
+// Known third-party noise can be listed here with a reason; it is empty today.
+const IGNORE: RegExp[] = [];
+
+export const test = base.extend<{ consoleErrors: string[] }>({
+  consoleErrors: [async ({ page }, use) => {
+    const errors: string[] = [];
+    page.on("console", (m) => { if (m.type() === "error" && !IGNORE.some((r) => r.test(m.text()))) errors.push(m.text()); });
+    page.on("pageerror", (e) => errors.push(`Uncaught: ${e.message}`));
+    await use(errors);
+    expect(errors, "console errors on the page").toEqual([]);
+  }, { auto: true }],
+});
+export { expect };
+
+/** At phone width nothing may scroll sideways. */
+export async function expectNoSidewaysScroll(page: Page) {
+  const { sw, vw } = await page.evaluate(() => ({ sw: document.documentElement.scrollWidth, vw: window.innerWidth }));
+  expect(sw, `page is ${sw}px wide in a ${vw}px viewport`).toBeLessThanOrEqual(vw + 1);
+}
+
+export async function open(page: Page, path: string) {
+  const res = await page.goto(path, { waitUntil: "domcontentloaded" });
+  expect(res?.status(), `${path} HTTP status`).toBeLessThan(400);
+  await page.waitForLoadState("networkidle").catch(() => {});
+  return res;
+}
