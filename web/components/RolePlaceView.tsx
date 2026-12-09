@@ -85,7 +85,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
         </div>
         <p className="mt-3 max-w-xl text-ink-muted">Advertised base pay for {plural} in {inPlace(hub.place)}, live from company job boards.</p>
         <div className="mt-3 flex flex-wrap gap-2 text-[12px]">
-          <Link href={`/roles/${hub.slug}`} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>All {label} pay across EMEA</Link>
+          <Link href={`/roles/${hub.slug}`} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>All {label} pay across Europe</Link>
           <Link href={placeHref} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>All roles in {inPlace(hub.place)}</Link>
           {hub.kind === "city" && hub.country && (
             <Link href={rolePlacePath(hub.slug, "country", slugify(hub.country))} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>{label} in {hub.country}</Link>
@@ -110,7 +110,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
             <StatCard label="Median advertised base" value={eurExact(rs.median)} sub={`from ${rs.n} salaried job ads`} />
             <StatCard label="Middle 50% of ads" value={`${eurK(rs.p25)}–${eurK(rs.p75)}`} sub="25th to 75th percentile" />
             <StatCard label="Live job ads tracked" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
-            <StatCard label={`vs ${label} across EMEA`} value={vsRole == null ? "—" : `${vsRole >= 0 ? "+" : ""}${vsRole}%`} sub={hub.roleMedian ? `EMEA median ${eur(hub.roleMedian)}` : undefined} />
+            <StatCard label={`vs ${label} across Europe`} value={vsRole == null ? "—" : `${vsRole >= 0 ? "+" : ""}${vsRole}%`} sub={hub.roleMedian ? `European median ${eur(hub.roleMedian)}` : undefined} />
           </section>
 
           <section className="mt-6"><PercentileStrip spread={rs} caption={caption} /></section>

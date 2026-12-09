@@ -29,18 +29,18 @@ export const metadata: Metadata = {
     template: "%s · SalaryRadar",
   },
   description:
-    "Real salary benchmarks from public job postings across Europe, the Middle East and Africa. Search by role, level and city. Advertised base pay, honest sample sizes.",
+    "Real salary benchmarks from public job postings across Europe. Search by role, level and city. Advertised base pay, honest sample sizes.",
   openGraph: {
     type: "website",
     siteName: "SalaryRadar",
     title: "SalaryRadar: know what Europe actually pays you",
-    description: "Real EMEA salary benchmarks from live job postings. Base pay, by role, level and city.",
+    description: "Real European salary benchmarks from live job postings. Base pay, by role, level and city.",
     url: SITE,
   },
   twitter: {
     card: "summary_large_image",
     title: "SalaryRadar: know what Europe actually pays you",
-    description: "Real EMEA salary benchmarks from live job postings.",
+    description: "Real European salary benchmarks from live job postings.",
   },
 };
 

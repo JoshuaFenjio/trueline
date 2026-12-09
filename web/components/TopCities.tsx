@@ -58,9 +58,9 @@ export function TopCities({ cities, emeaMedian, excludeConcentrated = false }: {
         })}
       </ol>
       <div className="tnum flex items-center gap-4 px-4 py-2.5 text-[11px] text-ink-faint">
-        <span className="flex items-center gap-1"><i className="inline-block h-2 w-2 rounded-full" style={{ background: "var(--mint)" }} /> above EMEA median</span>
+        <span className="flex items-center gap-1"><i className="inline-block h-2 w-2 rounded-full" style={{ background: "var(--mint)" }} /> above European median</span>
         <span className="flex items-center gap-1"><i className="inline-block h-2 w-2 rounded-full" style={{ background: "var(--ember)" }} /> below</span>
-        <span className="ml-auto">EMEA median {eur(emeaMedian)}</span>
+        <span className="ml-auto">European median {eur(emeaMedian)}</span>
       </div>
     </div>
   );

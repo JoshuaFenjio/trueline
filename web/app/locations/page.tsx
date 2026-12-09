@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `Salaries by City in Europe ${y}: ${pub.length} cities ranked`,
-    description: `Median advertised base salary in ${pub.length} EMEA cities, ranked, from ${n.toLocaleString("en-IE")} salaried live job ads. A city median needs 8 salaried ads before it shows.`,
+    description: `Median advertised base salary in ${pub.length} European cities, ranked, from ${n.toLocaleString("en-IE")} salaried live job ads. A city median needs 8 salaried ads before it shows.`,
   };
 }
 
@@ -95,7 +95,7 @@ export default async function CitiesIndex() {
 
       {/* CTA */}
       <section className="section-y grid gap-5 md:grid-cols-2">
-        <div className="card flex flex-col gap-3"><div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.scale size={15} /></span><span className="text-[15px] font-semibold">Compare countries</span></div><p className="text-[14px] text-ink-muted">Zoom out to the country view across every EMEA market.</p><div className="mt-1"><PillButton href="/locations/countries">All countries</PillButton></div></div>
+        <div className="card flex flex-col gap-3"><div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.scale size={15} /></span><span className="text-[15px] font-semibold">Compare countries</span></div><p className="text-[14px] text-ink-muted">Zoom out to the country view across every European market.</p><div className="mt-1"><PillButton href="/locations/countries">All countries</PillButton></div></div>
         <div className="card flex flex-col gap-3"><div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.users size={15} /></span><span className="text-[15px] font-semibold">Add your salary</span></div><p className="text-[14px] text-ink-muted">Help sharpen city benchmarks — anonymously, in a minute.</p><div className="mt-1"><PillButton href="/add">Add your salary</PillButton></div></div>
       </section>
     </div>

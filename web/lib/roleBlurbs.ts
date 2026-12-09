@@ -56,7 +56,7 @@ export const ROLE_BLURBS: Record<string, string> = {
 };
 
 export function roleBlurb(role: string): string {
-  return ROLE_BLURBS[role] ?? "Advertised roles in this family across EMEA employers.";
+  return ROLE_BLURBS[role] ?? "Advertised roles in this family across European employers.";
 }
 
 // A representative icon name (from components/icons) per family.

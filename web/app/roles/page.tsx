@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `Salaries by Role in Europe ${y}: ${pub} role families benchmarked`,
-    description: `Median advertised base salary for ${pub} role families across EMEA, ranked, from ${comp.salaried.toLocaleString("en-IE")} salaried live job ads (EMEA median ${eur(comp.emeaMedian)}).`,
+    description: `Median advertised base salary for ${pub} role families across Europe, ranked, from ${comp.salaried.toLocaleString("en-IE")} salaried live job ads (European median ${eur(comp.emeaMedian)}).`,
   };
 }
 
@@ -54,7 +54,7 @@ export default async function RolesIndex() {
         <div>
           <span className="eyebrow-pill"><span className="eyebrow">{ranked.length} role families benchmarked</span></span>
           <h1 className="t-h1 mt-5">Explore roles.<br /><span className="accent-italic">Benchmark pay.</span></h1>
-          <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">Median advertised base for every tech role we track across EMEA, live from company job boards. A median needs 8 salaried job ads.</p>
+          <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">Median advertised base for every tech role we track across Europe, live from company job boards. A median needs 8 salaried job ads.</p>
         </div>
         <div className="grid grid-cols-2 gap-3">
           {floating.map((r) => (

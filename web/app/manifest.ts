@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "SalaryRadar",
     short_name: "SalaryRadar",
-    description: "See who pays the most. Real EMEA salary benchmarks from live job postings.",
+    description: "See who pays the most. Real European salary benchmarks from live job postings.",
     start_url: "/",
     display: "standalone",
     background_color: "#fbfbf9",

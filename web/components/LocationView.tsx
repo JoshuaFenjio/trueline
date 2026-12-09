@@ -18,14 +18,14 @@ export function LocationView({ hub, related = [] }: { hub: LocationHub; related?
       ]} />
       <div className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <SectionHeader
-          kicker={`${kindLabel} · EMEA`}
+          kicker={`${kindLabel} · Europe`}
           title={`What ${hub.name}`}
           accent="pays."
         />
         <div className="flex items-center gap-4">
           {hub.rank && (
             <div className="tnum text-sm text-ink-muted">
-              #{hub.rank.pos}<span className="text-ink-faint"> of {hub.rank.total} EMEA {hub.kind === "city" ? "cities" : "countries"}</span>
+              #{hub.rank.pos}<span className="text-ink-faint"> of {hub.rank.total} European {hub.kind === "city" ? "cities" : "countries"}</span>
             </div>
           )}
           <TrendBadge trend={hub.trend} />

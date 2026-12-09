@@ -26,7 +26,7 @@ export async function generateMetadata({ searchParams }: { searchParams: { compa
   const cos = (await Promise.all(slugs.map((s) => getCompanyBySlug(s)))).filter(Boolean) as CompanyDetail[];
   const names = cos.map((c) => c.company);
   const title = `${names.join(" vs ")}: who pays more?`;
-  const og = `/og?kicker=${encodeURIComponent("Compare · EMEA")}&title=${encodeURIComponent(names.join(" vs "))}&value=${encodeURIComponent("Pay, transparency and role medians")}`;
+  const og = `/og?kicker=${encodeURIComponent("Compare · Europe")}&title=${encodeURIComponent(names.join(" vs "))}&value=${encodeURIComponent("Pay, transparency and role medians")}`;
   return { title, alternates: { canonical: `/compare?companies=${[...slugs].sort().join(",")}` }, description: `${names.join(", ")} compared on Pay Score, median base, transparency and role-by-role pay.`, openGraph: { title: `${title} · SalaryRadar`, images: [og] }, twitter: { card: "summary_large_image", images: [og] } };
 }
 

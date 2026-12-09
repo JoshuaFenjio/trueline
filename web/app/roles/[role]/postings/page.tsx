@@ -79,7 +79,7 @@ export default async function RolePostingsPage({
         <span className="eyebrow-pill"><span className="eyebrow">{all.length.toLocaleString()} live job ads tracked</span></span>
         <h1 className="t-h2 mt-4">Live <span className="accent-italic">{label}</span> job ads</h1>
         <p className="mt-3 max-w-2xl text-ink-muted">
-          Every {label} ad we currently track across EMEA. Pay is shown only where the ad disclosed it —{" "}
+          Every {label} ad we currently track across Europe. Pay is shown only where the ad disclosed it —{" "}
           <span className="tnum text-ink">{disclosed.toLocaleString()}</span> of{" "}
           <span className="tnum text-ink">{filtered.length.toLocaleString()}</span> in this view. Titles link to the
           employer&rsquo;s own posting.

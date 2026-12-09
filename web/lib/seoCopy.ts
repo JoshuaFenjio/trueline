@@ -46,7 +46,7 @@ export function occupationEligible(role: string): boolean {
 import type { Faq } from "./seo";
 import { eurExact, BRAND } from "./seo";
 
-export const EMEA_PLACE = "Europe, the Middle East and Africa";
+export const EMEA_PLACE = "Europe";
 
 // Country names that take a definite article in running English.
 const THE = new Set(["United Kingdom", "Netherlands", "United Arab Emirates", "Czech Republic", "Philippines", "United States", "Faroe Islands", "Isle of Man", "Channel Islands", "Vatican City"]);

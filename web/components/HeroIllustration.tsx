@@ -31,7 +31,7 @@ export function HeroIllustration({ comp }: { comp: HomeComposition }) {
   // than a quarter-over-quarter delta, which posted_at is too sparse to support.
   if (comp.emeaMedian > 0) {
     cards.push(
-      <Card key="median" label="EMEA median advertised base">
+      <Card key="median" label="European median advertised base">
         <div className="tnum text-[19px] font-semibold leading-none">{eur(comp.emeaMedian)}</div>
         <div className="tnum mt-1 text-[10px] text-ink-faint">{comp.salaried.toLocaleString()} salaried job ads</div>
       </Card>

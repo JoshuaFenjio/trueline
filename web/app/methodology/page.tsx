@@ -64,7 +64,7 @@ async function datasetFacts() {
     refreshed, updated: monthYear(refreshed),
   };
   const description =
-    `SalaryRadar's live salary dataset: ${f.postings.toLocaleString("en-IE")} live job ads from ${f.companies.toLocaleString("en-IE")} employers across Europe, the Middle East and Africa, of which ${f.disclosed.toLocaleString("en-IE")} disclose pay and ${f.salaried.toLocaleString("en-IE")} carry an annual base salary usable for a median. ` +
+    `SalaryRadar's live salary dataset: ${f.postings.toLocaleString("en-IE")} live job ads from ${f.companies.toLocaleString("en-IE")} employers across Europe, of which ${f.disclosed.toLocaleString("en-IE")} disclose pay and ${f.salaried.toLocaleString("en-IE")} carry an annual base salary usable for a median. ` +
     `Medians are published for ${f.roles} role families, ${f.countries} countries and ${f.cities} cities, each only once it has at least 8 salaried ads${f.updated ? `. Updated ${f.updated}` : ""}.`;
   return { ...f, description };
 }
@@ -111,11 +111,11 @@ export default async function MethodologyPage() {
             ))}
           </dl>
           <JsonLd data={datasetLd({
-            name: "SalaryRadar EMEA advertised salary dataset",
+            name: "SalaryRadar European advertised salary dataset",
             description: ds.description, path: "/methodology", dateModified: ds.refreshed,
             variableMeasured: ["Median advertised annual base salary (EUR)", "Salary percentiles (P10, P25, P75, P90)", "Pay disclosure rate", "Salaried job-ad sample size"],
-            spatialCoverage: "Europe, the Middle East and Africa (EMEA)",
-            keywords: ["salary", "pay transparency", "job postings", "EMEA", "salary benchmark"],
+            spatialCoverage: "Europe",
+            keywords: ["salary", "pay transparency", "job postings", "Europe", "salary benchmark"],
           })} />
         </section>
       )}

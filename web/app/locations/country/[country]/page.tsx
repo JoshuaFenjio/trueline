@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: { params: { country: string }
     description: d.median != null
       ? `Median advertised base salary in ${at} across all tracked roles: ${eurExact(d.median)}, from ${d.n.toLocaleString("en-IE")} salaried live job ads. Pay by role family, city and top-paying employers.`
       : `${country}: ${d.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
-    openGraph: { title, images: [`/og?kicker=${encodeURIComponent(country + " · EMEA")}&title=${encodeURIComponent("Salaries in " + country)}&value=${encodeURIComponent(d.median ? "Median " + med : "Live from job boards")}`] },
+    openGraph: { title, images: [`/og?kicker=${encodeURIComponent(country + " · Europe")}&title=${encodeURIComponent("Salaries in " + country)}&value=${encodeURIComponent(d.median ? "Median " + med : "Live from job boards")}`] },
   };
 }
 
@@ -92,7 +92,7 @@ export default async function CountryPage({ params }: { params: { country: strin
             <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried job ads`} />
             <StatCard icon={<Icon.briefcase size={15} />} label="Live job ads tracked" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
             <StatCard icon={<Icon.shield size={15} />} label="Job ads that disclose pay" value={d.disclosurePct == null ? "—" : `${d.disclosurePct}%`} sub={d.disclosurePct == null ? "no employer-board ads here" : `of ${d.disclosureBase.toLocaleString()} ads on employers' own job boards`} />
-            <StatCard icon={<Icon.globe size={15} />} label="Rank by median pay in EMEA" value={d.medianRank ? `#${d.medianRank}` : "—"} sub={d.medianRank ? `of ${d.total} countries with a median` : undefined} />
+            <StatCard icon={<Icon.globe size={15} />} label="Rank by median pay in Europe" value={d.medianRank ? `#${d.medianRank}` : "—"} sub={d.medianRank ? `of ${d.total} countries with a median` : undefined} />
           </section>
 
           {/* Three-column */}
@@ -200,7 +200,7 @@ export default async function CountryPage({ params }: { params: { country: strin
       <section className="section-y grid gap-5 md:grid-cols-2">
         <div className="card flex flex-col gap-3">
           <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.scale size={15} /></span><span className="text-[15px] font-semibold">Compare countries</span></div>
-          <p className="text-[14px] text-ink-muted">See how {country} ranks against every EMEA market by median base and transparency.</p>
+          <p className="text-[14px] text-ink-muted">See how {country} ranks against every European market by median base and transparency.</p>
           <div className="mt-1"><PillButton href="/locations/countries">All countries</PillButton></div>
         </div>
         <div className="card flex flex-col gap-3">

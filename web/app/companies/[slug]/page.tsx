@@ -121,7 +121,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
                   never from config — so they can't go stale. */}
               {c.markets.length > 0 && (
                 <a href="#locations" className="rounded-full border px-2.5 py-0.5 text-[12px] text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>
-                  Hiring in {c.markets.length} EMEA market{c.markets.length === 1 ? "" : "s"}
+                  Hiring in {c.markets.length} European market{c.markets.length === 1 ? "" : "s"}
                 </a>
               )}
               {meta.website && <a href={`https://${meta.website}`} target="_blank" rel="noopener noreferrer" className="rounded-full border px-2.5 py-0.5 text-[12px] text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>{meta.website} ↗</a>}

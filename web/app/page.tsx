@@ -51,8 +51,8 @@ export async function generateMetadata({
     const comp = await getHomeComposition();
     return {
       alternates: { canonical: "/" },
-      title: { absolute: `SalaryRadar: Europe salary benchmarks ${new Date().getUTCFullYear()} · ${eur(comp.emeaMedian)} EMEA median` },
-      description: `Real salary benchmarks from live job ads across Europe, the Middle East and Africa: an EMEA median advertised base of ${eur(comp.emeaMedian)} from ${comp.salaried.toLocaleString("en-IE")} salaried ads. Search by role, level and city.`,
+      title: { absolute: `SalaryRadar: Europe salary benchmarks ${new Date().getUTCFullYear()} · ${eur(comp.emeaMedian)} European median` },
+      description: `Real salary benchmarks from live job ads across Europe: an European median advertised base of ${eur(comp.emeaMedian)} from ${comp.salaried.toLocaleString("en-IE")} salaried ads. Search by role, level and city.`,
     };
   }
   const r = await searchSalaries({ role: searchParams.role, level: searchParams.level, city: searchParams.city });
@@ -69,7 +69,7 @@ export async function generateMetadata({
     // On-site search results: not indexed (they duplicate the real role×city
     // pages), but links are followed.
     robots: { index: false, follow: true },
-    description: `${slice}: ${figure} base, from ${r.n} live job postings. Real EMEA salary benchmarks.`,
+    description: `${slice}: ${figure} base, from ${r.n} live job postings. Real European salary benchmarks.`,
     openGraph: { title, images: [og] },
     twitter: { card: "summary_large_image", title, images: [og] },
   };
@@ -146,7 +146,7 @@ export default async function Home({
             <span className="accent-italic">actually</span> pays.
           </h1>
           <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">
-            Real base salaries from live job postings across Europe, the Middle East and Africa.
+            Real base salaries from live job postings across Europe.
           </p>
 
           <div className="mt-7">
@@ -269,7 +269,7 @@ export default async function Home({
       {/* Lens cards — the mockup's primary navigation row. Every count is live:
           nothing here is a placeholder. */}
       <section className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5 md:mt-10">
-        <LensCard href="/roles" kicker="Roles" title="Salaries by role" line={`${roleIdx.filter((r) => r.name !== "Other" && r.median != null).length} role families benchmarked across EMEA.`} accent />
+        <LensCard href="/roles" kicker="Roles" title="Salaries by role" line={`${roleIdx.filter((r) => r.name !== "Other" && r.median != null).length} role families benchmarked across Europe.`} accent />
         <LensCard href="/locations" kicker="Cities" title="Salaries by city" line={`${mapData.cities.length} cities with enough live ads to rank.`} />
         <LensCard href="/locations/countries" kicker="Countries" title="Salaries by country" line={`${countryNames.length} markets, compared on median base.`} />
         <LensCard href="/companies" kicker="Companies" title="The Pay Index" line={`${board.length} employers scored against their sector.`} />
@@ -302,7 +302,7 @@ export default async function Home({
             <div className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
               {[
                 { label: "Top-paying employer", value: result.topPayers[0]?.company ?? "—" },
-                { label: "EMEA median advertised base", value: eur(roleRp.emeaMedian) },
+                { label: "European median advertised base", value: eur(roleRp.emeaMedian) },
                 { label: "Sample size", value: `${result.advertisedN} salaried ads` },
               ].map((f) => (
                 <div key={f.label}>
@@ -416,7 +416,7 @@ export default async function Home({
               icon={<Icon.pin size={15} />}
               kicker="Cities"
               title="Top-paying cities"
-              sub="Median advertised base salary, city by city, against the EMEA median."
+              sub="Median advertised base salary, city by city, against the European median."
             />
             <span className="hidden md:block"><ArrowLink href="/locations">Explore cities</ArrowLink></span>
           </div>

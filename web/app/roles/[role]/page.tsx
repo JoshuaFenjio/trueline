@@ -40,11 +40,11 @@ export async function generateMetadata({ params }: { params: { role: string } })
     alternates: { canonical: `/roles/${params.role}` },
     robots: robotsFor(!!sp),
     description: sp
-      ? `Median advertised base salary for ${plural} across EMEA: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By level, country, city and company.`
-      : `${plural} across EMEA: ${hub.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
+      ? `Median advertised base salary for ${plural} across Europe: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By level, country, city and company.`
+      : `${plural} across Europe: ${hub.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
     openGraph: {
       title,
-      images: [`/og?kicker=${encodeURIComponent(label + " · EMEA")}&title=${encodeURIComponent(label + " salaries")}&value=${encodeURIComponent(hub.overall.spread ? "Median " + med : "Live from job boards")}`],
+      images: [`/og?kicker=${encodeURIComponent(label + " · Europe")}&title=${encodeURIComponent(label + " salaries")}&value=${encodeURIComponent(hub.overall.spread ? "Median " + med : "Live from job boards")}`],
     },
   };
 }
@@ -103,7 +103,7 @@ export default async function RolePage({ params }: { params: { role: string } })
     board,
     leader: hub.topCountries[0] ? { kind: "country", name: hub.topCountries[0].label, median: hub.topCountries[0].value } : null,
   }) : [];
-  const pctCaption = rs ? `Annual advertised base salary percentiles for ${plural} across EMEA, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
+  const pctCaption = rs ? `Annual advertised base salary percentiles for ${plural} across Europe, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
 
   return (
     <div className="pb-4">
@@ -119,7 +119,7 @@ export default async function RolePage({ params }: { params: { role: string } })
           <p className="mt-3 max-w-xl text-ink-muted">{roleBlurb(role)}</p>
           <div className="mt-3 flex flex-wrap gap-2">
             <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>{familyCategory(role)}</span>
-            <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>EMEA</span>
+            <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>Europe</span>
             <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>Advertised base</span>
           </div>
         </div>
@@ -131,7 +131,7 @@ export default async function RolePage({ params }: { params: { role: string } })
       {lead && <AnswerLead text={lead} />}
 
       {!sp ? (
-        <section className="mt-8"><GatedState n={hub.overall.n} what={`${label} across EMEA`} tracked={hub.trackedN} /></section>
+        <section className="mt-8"><GatedState n={hub.overall.n} what={`${label} across Europe`} tracked={hub.trackedN} /></section>
       ) : (
         <>
           {/* Stat cards */}

@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `Salary Transparency Statistics ${y}: ${s.pct}% of job ads state pay`,
-    description: `${s.pct}% of ${fmt(s.tracked)} live job ads on employers' own job boards across EMEA tracked by ${BRAND} state a salary. Disclosure rates by country and job-board platform, medians by country, and EU Pay Transparency Directive context.`,
+    description: `${s.pct}% of ${fmt(s.tracked)} live job ads on employers' own job boards across Europe tracked by ${BRAND} state a salary. Disclosure rates by country and job-board platform, medians by country, and EU Pay Transparency Directive context.`,
   };
 }
 
@@ -132,7 +132,7 @@ export default async function TransparencyStatsPage() {
         description: stats.join(" "),
         path: PATH, dateModified: refreshed,
         variableMeasured: ["Share of job ads on employers' own job boards stating a salary", "Live job ads tracked", "Median advertised annual base salary (EUR)"],
-        spatialCoverage: "Europe, the Middle East and Africa (EMEA)",
+        spatialCoverage: "Europe",
         keywords: ["pay transparency", "salary disclosure", "EU Pay Transparency Directive", "job ads"],
       })} />
     </div>

@@ -92,7 +92,7 @@ export function EuropePayMap({
           </button>
         ))}
       </div>
-      <span className="tnum ml-auto text-xs text-ink-faint">{eurOnly ? "EUR-only" : "EMEA"} median {eur(emeaMed)}</span>
+      <span className="tnum ml-auto text-xs text-ink-faint">{eurOnly ? "EUR-only" : "European"} median {eur(emeaMed)}</span>
     </div>
   );
 
@@ -172,7 +172,7 @@ export function EuropePayMap({
 
   const legendEl = (
     <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2">
-      <span className="text-[11px] text-ink-faint">vs EMEA median</span>
+      <span className="text-[11px] text-ink-faint">vs European median</span>
       <PayScaleLegend />
       <span className="flex items-center gap-1.5 text-[11px]">
         <i className="inline-block h-2.5 w-2.5 rounded-[3px]" style={{ background: NO_DATA_FILL }} />
@@ -224,7 +224,7 @@ export function EuropePayMap({
   // Legend as a row of coloured dots (sits under the map on the band).
   const dotsLegend = (
     <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-      <span className="text-[11px] text-ink-faint">vs EMEA median</span>
+      <span className="text-[11px] text-ink-faint">vs European median</span>
       <PayScaleLegend />
       <span className="flex items-center gap-1.5 text-[11px]">
         <i className="inline-block h-2.5 w-2.5 rounded-[3px]" style={{ background: NO_DATA_FILL }} />
@@ -249,11 +249,11 @@ export function EuropePayMap({
             <span className="tnum" style={{ color: finding.deltaPct >= 0 ? "var(--mint)" : "var(--ember)" }}>
               {finding.deltaPct >= 0 ? "+" : ""}{finding.deltaPct}%
             </span>{" "}
-            {finding.deltaPct >= 0 ? "above" : "below"} the EMEA median for {role === "All roles" ? "all role families" : familyLabel(role)}.
+            {finding.deltaPct >= 0 ? "above" : "below"} the European median for {role === "All roles" ? "all role families" : familyLabel(role)}.
           </p>
           <p className="mt-2 text-sm text-ink-muted">
             Median <span className="tnum text-ink">{eur(finding.median)}</span> base here versus{" "}
-            <span className="tnum text-ink">{eur(rp.emeaMedian)}</span> across EMEA.
+            <span className="tnum text-ink">{eur(rp.emeaMedian)}</span> across Europe.
           </p>
           <p className="mt-1 text-sm text-ink-muted">From <span className="tnum text-ink">{finding.n}</span> salaried postings that clear the gate.</p>
           <div className="mt-5">

@@ -54,8 +54,8 @@ export async function generateMetadata({ params }: { params: { role: string; lev
     alternates: { canonical: `/roles/${params.role}/${params.level}` },
     robots: robotsFor(!!sp),
     description: sp
-      ? `Median advertised base salary for ${levelPhrase(level, plural)} across EMEA: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By country and company.`
-      : `${levelPhrase(level, plural)} across EMEA: ${hub.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads with a stated level to publish a median.`,
+      ? `Median advertised base salary for ${levelPhrase(level, plural)} across Europe: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By country and company.`
+      : `${levelPhrase(level, plural)} across Europe: ${hub.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads with a stated level to publish a median.`,
     openGraph: {
       title,
       images: [`/og?kicker=${encodeURIComponent(level + " · " + label)}&title=${encodeURIComponent(levelHeading(level, label))}&value=${encodeURIComponent(hub.overall.spread ? "Median " + med : "Live from job boards")}`],
@@ -127,7 +127,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
     board,
     leader: hub.topCountries[0] ? { kind: "country", name: hub.topCountries[0].label, median: hub.topCountries[0].value } : null,
   }) : [];
-  const pctCaption = rs ? `Annual advertised base salary percentiles for ${levelPhrase(level, plural)} across EMEA, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
+  const pctCaption = rs ? `Annual advertised base salary percentiles for ${levelPhrase(level, plural)} across Europe, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
 
   return (
     <div className="pb-4">
@@ -143,7 +143,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
             <h1 className="t-h2">{levelHeading(level, label)}</h1>
           </div>
           <p className="mt-3 max-w-xl text-ink-muted">
-            Advertised base pay for {levelRolesPhrase(level, label)} across EMEA, live from company job boards.
+            Advertised base pay for {levelRolesPhrase(level, label)} across Europe, live from company job boards.
           </p>
         </div>
       </header>
@@ -157,7 +157,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
       {!sp ? (
         /* Honest empty state — no invented number under the gate. */
         <section className="mt-8 space-y-4">
-          <GatedState n={hub.overall.n} what={`${levelHeading(level, label)} across EMEA`} tracked={hub.trackedN} />
+          <GatedState n={hub.overall.n} what={`${levelHeading(level, label)} across Europe`} tracked={hub.trackedN} />
           {liveSiblings.length > 0 && (
             <div className="card">
               <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.bars size={15} /></span><span className="text-[15px] font-semibold">Levels we can show for {label}</span></div>

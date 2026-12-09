@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: { params: { city: string } })
     description: d.median != null
       ? `Median advertised base salary in ${city} across all tracked roles: ${eurExact(d.median)}, from ${d.n.toLocaleString("en-IE")} salaried live job ads. Pay by role family, top-paying employers${d.country ? ` and how ${city} compares with ${d.country}` : ""}.`
       : `${city}: ${d.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
-    openGraph: { title, images: [`/og?kicker=${encodeURIComponent(city + " · EMEA")}&title=${encodeURIComponent("Salaries in " + city)}&value=${encodeURIComponent(d.median ? "Median " + med : "Live from job boards")}`] },
+    openGraph: { title, images: [`/og?kicker=${encodeURIComponent(city + " · Europe")}&title=${encodeURIComponent("Salaries in " + city)}&value=${encodeURIComponent(d.median ? "Median " + med : "Live from job boards")}`] },
   };
 }
 

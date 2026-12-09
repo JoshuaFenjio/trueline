@@ -35,7 +35,7 @@ export function CountryRoleRanker({ data }: { data: EuropePayData }) {
         <span className="text-xs text-ink-faint">
           Ranked by median base for {role === "All roles" ? "all role families" : familyLabel(role)} · gated at 8 salaried job ads
         </span>
-        <span className="tnum ml-auto text-xs text-ink-faint">EMEA median {eur(rp.emeaMedian)}</span>
+        <span className="tnum ml-auto text-xs text-ink-faint">European median {eur(rp.emeaMedian)}</span>
       </div>
       <ol className="mt-4">
         {ranked.map((c, i) => (

@@ -18,7 +18,7 @@ async function loadFont(family: string, weight: number): Promise<ArrayBuffer | n
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
-  const kicker = (searchParams.get("kicker") || "EMEA salary intelligence").slice(0, 64);
+  const kicker = (searchParams.get("kicker") || "European salary intelligence").slice(0, 64);
   const title = (searchParams.get("title") || "Know what Europe actually pays").slice(0, 40);
   const value = (searchParams.get("value") || "Live from company job boards").slice(0, 70);
 

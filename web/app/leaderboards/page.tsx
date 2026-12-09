@@ -27,9 +27,9 @@ export async function generateMetadata({
   else if (searchParams.crole) { kicker = "By country · " + searchParams.crole; title = "Which countries pay most"; value = searchParams.crole; }
   const og = `/og?kicker=${encodeURIComponent(kicker)}&title=${encodeURIComponent(title)}&value=${encodeURIComponent(value)}`;
   return {
-    title: `${title} · EMEA salary leaderboards`,
+    title: `${title} · European salary leaderboards`,
     alternates: { canonical: "/leaderboards" },
-    description: "Live leaderboards of the top-paying tech companies in EMEA, by sector, role and country, plus the most transparent employers.",
+    description: "Live leaderboards of the top-paying tech companies in Europe, by sector, role and country, plus the most transparent employers.",
     openGraph: { title, images: [og] },
     twitter: { card: "summary_large_image", images: [og] },
   };
@@ -54,7 +54,7 @@ const VALUE_PROPS = [
   { icon: Icon.shield, t: "Gated medians", d: "No median below 8 postings. Below the gate we say so." },
   { icon: Icon.bars, t: "Base pay, not TC", d: "Advertised base salary only. No guessed bonus or equity." },
   { icon: Icon.refresh, t: "Refreshed 6-hourly", d: "Re-scraped around the clock, not an annual survey." },
-  { icon: Icon.globe, t: "EMEA-wide", d: "Europe, the Middle East and Africa, city by city." },
+  { icon: Icon.globe, t: "Europe-wide", d: "Europe, city by city." },
 ];
 
 function transparencyTone(p: number | null): string {
@@ -98,13 +98,13 @@ export default async function Leaderboards({
             Europe&rsquo;s real pay.<br /><span className="accent-italic">Ranked with transparency.</span>
           </h1>
           <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">
-            Live rankings from real EMEA job-board data. Every company, role and country here is a link. Medians need 8+ postings; company midpoints need 3+.
+            Live rankings from real European job-board data. Every company, role and country here is a link. Medians need 8+ postings; company midpoints need 3+.
           </p>
         </div>
         {comp.emeaMedian > 0 && (
           <div className="hidden min-[900px]:block">
             <div className="card-float mx-auto max-w-xs p-6">
-              <div className="text-[12px] text-ink-faint">EMEA median advertised base</div>
+              <div className="text-[12px] text-ink-faint">European median advertised base</div>
               <div className="tnum mt-2 text-3xl font-semibold">{eur(comp.emeaMedian)}</div>
               <div className="tnum mt-1 text-[12px] text-ink-faint">{comp.salaried.toLocaleString()} salaried job ads</div>
               {comp.spark.length >= 2 && <div className="mt-4"><Sparkline values={comp.spark} width={260} height={44} className="w-full" /></div>}

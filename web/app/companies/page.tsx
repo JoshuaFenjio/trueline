@@ -19,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `The Pay Index ${y}: ${board.length.toLocaleString("en-IE")} companies ranked on pay`,
-    description: `${board.length.toLocaleString("en-IE")} EMEA employers that disclose salaries, ranked 0–100 on how their median advertised base compares with sector peers. Each needs 3+ salaried live job ads.`,
+    description: `${board.length.toLocaleString("en-IE")} European employers that disclose salaries, ranked 0–100 on how their median advertised base compares with sector peers. Each needs 3+ salaried live job ads.`,
   };
 }
 
@@ -95,7 +95,7 @@ export default async function CompaniesPage({
       <header className="mt-6 max-w-3xl">
         <span className="eyebrow-pill"><span className="eyebrow">The Pay Index · {board.length} companies</span></span>
         <h1 className="t-h1 mt-5">The Pay Index.</h1>
-        <p className="mt-4 text-lg leading-relaxed text-ink-muted">Every EMEA company we track that discloses salaries, scored 0–100 on how its median advertised base compares to sector peers.</p>
+        <p className="mt-4 text-lg leading-relaxed text-ink-muted">Every company we track in Europe that discloses salaries, scored 0–100 on how its median advertised base compares to sector peers.</p>
       </header>
 
       {/* How it works — CLOSED by default so the ranking is the first thing on

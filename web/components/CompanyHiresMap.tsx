@@ -163,7 +163,7 @@ export function CompanyHiresMap({
       <div className="mt-4 flex flex-wrap items-start gap-2 text-[12px] text-ink-faint">
         <span className="shrink-0 text-[var(--accent)]"><Icon.globe size={14} /></span>
         <p className="max-w-prose">
-          We track job ads in Europe, the Middle East and Africa only — markets outside EMEA are not benchmarked here
+          We benchmark European markets only — markets outside Europe are not benchmarked here
           {alsoOperates.length > 0 ? (
             <>
               . {company} also names <span className="text-ink">{alsoOperates.join(", ")}</span> in its own

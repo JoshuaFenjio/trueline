@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `Salaries by Country in Europe ${y}: ${board.length} countries ranked`,
-    description: `Median advertised base salary in ${board.length} EMEA countries, each with at least 8 salaried ads, ranked, from ${n.toLocaleString("en-IE")} salaried live job ads.`,
+    description: `Median advertised base salary in ${board.length} European countries, each with at least 8 salaried ads, ranked, from ${n.toLocaleString("en-IE")} salaried live job ads.`,
   };
 }
 
@@ -39,7 +39,7 @@ export default async function CountriesIndex() {
         <div>
           <span className="eyebrow-pill"><span className="eyebrow">{countries.length} countries · live</span></span>
           <h1 className="t-h1 mt-5">Explore pay<br /><span className="accent-italic">by country across Europe.</span></h1>
-          <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">How tech pay compares across EMEA markets, live from company job boards. A country median needs 8 salaried postings before it shows.</p>
+          <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">How tech pay compares across European markets, live from company job boards. A country median needs 8 salaried postings before it shows.</p>
         </div>
         <div className="card-float p-6">
           <div className="text-[12px] text-ink-faint">Countries with live job ads</div>

@@ -199,7 +199,7 @@ function FullFooter({ refreshed, year }: { refreshed: string | null; year: numbe
           <div>
             <Logo size={30} tagline />
             <p className="mt-3 max-w-xs text-sm text-ink-muted">
-              Real base salaries from live job postings across Europe, the Middle East and Africa. Honest samples, no invented numbers.
+              Real base salaries from live job postings across Europe. Honest samples, no invented numbers.
             </p>
             <div className="mt-4 flex gap-2">
               <Social label="SalaryRadar on X" href="#">
@@ -228,7 +228,7 @@ function FullFooter({ refreshed, year }: { refreshed: string | null; year: numbe
         {/* Newsletter card */}
         <div className="card mt-12 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div>
-            <div className="text-[15px] font-semibold">Get the monthly EMEA pay brief</div>
+            <div className="text-[15px] font-semibold">Get the monthly European pay brief</div>
             <div className="mt-1 text-sm text-ink-muted">What moved, which roles heated up, where pay is rising. One email a month, no spam.</div>
           </div>
           <div className="w-full md:w-96"><EmailCapture source="newsletter" cta="Subscribe" placeholder="you@email.com" /></div>

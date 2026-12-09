@@ -14,7 +14,7 @@ import type { Spread } from "./stats";
 
 export const BRAND = "SalaryRadar";
 export const BRAND_DESCRIPTION =
-  "SalaryRadar publishes salary estimates for Europe, the Middle East and Africa, computed from the base pay advertised in live job postings on company job boards. It is a salary-estimate provider, not a job board or application site.";
+  "SalaryRadar publishes salary estimates for Europe, computed from the base pay advertised in live job postings on company job boards. It is a salary-estimate provider, not a job board or application site.";
 
 /** Calendar year for titles — computed at render, so it rolls over on its own. */
 export function currentYear(): number {
@@ -71,7 +71,7 @@ function placeNode(loc: LdLocation) {
   }
   // EMEA-wide pages. Not a City/State/Country, so we say exactly what the
   // page covers rather than pretend it is one market.
-  return { "@type": "Place", name: "Europe, the Middle East and Africa (EMEA)" };
+  return { "@type": "Place", name: "Europe" };
 }
 
 /**

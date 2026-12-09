@@ -69,7 +69,7 @@ export async function GET(req: NextRequest) {
       if (p.level) notes.push(`Showing all levels in ${place} — ${levelHeading(p.level, label)} pay isn't broken out per market`);
       return go(`/roles/${slug}/${placeKind}/${slugify(place!)}`, { sq: full, m, x, note: notes.join(". ") });
     }
-    if (place) notes.push(`${label} in ${place} has n=${rp?.n ?? 0} salaried ads (needs 8) — showing all of EMEA`);
+    if (place) notes.push(`${label} in ${place} has n=${rp?.n ?? 0} salaried ads (needs 8) — showing all of Europe`);
     if (p.level) {
       const rl = sliceOf(rows, (r) => r.roleFamily === role && r.level === p.level && r.levelExplicit);
       if (!rl.gated) return go(`/roles/${slug}/${levelSlug(p.level)}`, { sq: full, m, x, note: notes.join(". ") });
