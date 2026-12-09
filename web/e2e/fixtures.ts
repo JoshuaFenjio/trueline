@@ -2,13 +2,22 @@ import { test as base, expect, type Page } from "@playwright/test";
 
 // Every journey fails on a console error or an uncaught page exception.
 // Known third-party noise can be listed here with a reason; it is empty today.
-const IGNORE: RegExp[] = [];
+const IGNORE: RegExp[] = [
+  // Reported with its URL by the response listener below instead.
+  /^Failed to load resource: the server responded with a status of/,
+];
 
 export const test = base.extend<{ consoleErrors: string[] }>({
   consoleErrors: [async ({ page }, use) => {
     const errors: string[] = [];
     page.on("console", (m) => { if (m.type() === "error" && !IGNORE.some((r) => r.test(m.text()))) errors.push(m.text()); });
     page.on("pageerror", (e) => errors.push(`Uncaught: ${e.message}`));
+    // Chrome's "Failed to load resource" console line omits the URL, so record
+    // failed same-origin requests ourselves — the summary then names the file.
+    page.on("response", (r) => {
+      const u = new URL(r.url());
+      if (r.status() >= 400 && u.origin === new URL(page.url() || "http://x").origin) errors.push(`HTTP ${r.status()} for ${u.pathname}${u.search}`);
+    });
     await use(errors);
     expect(errors, "console errors on the page").toEqual([]);
   }, { auto: true }],
