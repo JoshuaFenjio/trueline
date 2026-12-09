@@ -177,7 +177,7 @@ export function organizationLd() {
 }
 
 /** WebSite + SearchAction. The homepage parses ?q= into a role/city search
- *  (lib/parseQuery), so the target is a real, working search URL. */
+ *  (lib/parseQuery) in /search, so the target is a real, working search URL. */
 export function websiteLd() {
   return {
     "@context": "https://schema.org",
@@ -188,7 +188,7 @@ export function websiteLd() {
     publisher: { "@id": absoluteUrl("/#organization") },
     potentialAction: {
       "@type": "SearchAction",
-      target: { "@type": "EntryPoint", urlTemplate: `${absoluteUrl("/")}?q={search_term_string}` },
+      target: { "@type": "EntryPoint", urlTemplate: `${absoluteUrl("/search")}?q={search_term_string}` },
       "query-input": "required name=search_term_string",
     },
   };

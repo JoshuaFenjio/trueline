@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import {
   getLiveStats, getFilterOptions, getSectors, getCompaniesBoard,
   getCityMapData, getSectorCounts, getRoleIndex,
@@ -104,6 +105,9 @@ export default async function Home({
   const topSectors = sectorCounts.filter((s) => s.sector !== "Other").slice(0, 6);
   const topRoles = [...roleIdx].filter((r) => r.name !== "Other").sort((a, b) => b.n - a.n).slice(0, 5);
 
+  // Free-text ?q= (old links, the WebSite SearchAction) goes through the one
+  // resolver, which applies the gates and reports what matched.
+  if (searchParams.q) redirect(`/search?q=${encodeURIComponent(searchParams.q)}`);
   // Free-text nav search (?q=) → parse to role/city, else fall through.
   const parsed = searchParams.q ? parseQuery(searchParams.q, { roles: options.roles, cities: options.cities, companies: companyList }) : null;
   const role = searchParams.role ?? parsed?.role;
