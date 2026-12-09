@@ -81,7 +81,7 @@ export default async function CityPage({ params }: { params: { city: string } })
             <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried job ads`} />
             <StatCard icon={<Icon.briefcase size={15} />} label="Live job ads tracked" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
             <StatCard icon={<Icon.target size={15} />} label="Salaried job ads" value={d.n.toLocaleString()} sub="the sample behind the median" />
-            <StatCard icon={<Icon.shield size={15} />} label="Job ads that disclose pay" value={`${d.disclosurePct}%`} sub="of all live ads here" />
+            <StatCard icon={<Icon.shield size={15} />} label="Job ads that disclose pay" value={d.disclosurePct == null ? "—" : `${d.disclosurePct}%`} sub={d.disclosurePct == null ? "no employer-board ads here" : `of ${d.disclosureBase.toLocaleString()} ads on employers' own job boards`} />
           </section>
 
           {/* How city compares */}

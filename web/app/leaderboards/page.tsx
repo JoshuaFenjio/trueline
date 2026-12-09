@@ -57,7 +57,8 @@ const VALUE_PROPS = [
   { icon: Icon.globe, t: "EMEA-wide", d: "Europe, the Middle East and Africa, city by city." },
 ];
 
-function transparencyTone(p: number): string {
+function transparencyTone(p: number | null): string {
+  if (p == null) return "var(--ink-faint)";
   return p >= 50 ? "var(--mint)" : p >= 25 ? "var(--accent)" : "var(--ember)";
 }
 
@@ -83,7 +84,7 @@ export default async function Leaderboards({
   const cur = { sector: searchParams.sector, role: searchParams.role };
 
   const maxMed = Math.max(1, ...countries.map((c) => c.median));
-  const topTransparency = [...countries].filter((c) => c.trackedN >= 10).sort((a, b) => b.disclosurePct - a.disclosurePct).slice(0, 6);
+  const topTransparency = [...countries].filter((c) => c.disclosurePct != null && c.disclosureBase >= 10).sort((a, b) => b.disclosurePct! - a.disclosurePct!).slice(0, 6);
 
   return (
     <div className="pb-4">
@@ -122,7 +123,7 @@ export default async function Leaderboards({
 
       {/* Countries — primary */}
       <section className="mt-10 scroll-mt-24" id="countries">
-        <SectionHeader kicker="By country" title="Top paying countries in Europe" sub="Median advertised base salary, with each market's transparency — the share of tracked ads that publish pay." />
+        <SectionHeader kicker="By country" title="Top paying countries in Europe" sub="Median advertised base salary, with each market's transparency — the share of ads on employers' own job boards that publish pay (boards that only list salaried roles are left out of the rate)." />
         <div className="mt-6 card overflow-hidden !p-0">
           <div className="flex items-center gap-3 border-b px-4 py-3 text-[12px] text-ink-faint" style={{ borderColor: "var(--border)" }}>
             <span className="w-6 text-right">#</span><span className="ml-1 flex-1">Country</span>
@@ -184,7 +185,7 @@ export default async function Leaderboards({
 
       {/* Transparency */}
       <section className="mt-16 scroll-mt-24" id="transparent">
-        <SectionHeader kicker="Transparency" title="Most transparent employers" sub="What share of each company's tracked ads publish pay — we monitor the disclosed and the silent. Companies with 10+ live postings." />
+        <SectionHeader kicker="Transparency" title="Most transparent employers" sub="What share of each company's ads on its own job board publish pay — we monitor the disclosed and the silent. Companies with 10+ live ads on their own board." />
         <div className="mt-6 card overflow-hidden !p-0">
           <ol>
             {lb.bestDisclosure.map((d, i) => {

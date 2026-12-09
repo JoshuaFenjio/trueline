@@ -80,7 +80,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
 
   const thinRoles = c.roles.filter((r) => r.companyMedian === null).map((r) => familyLabel(r.role));
   const gaps: string[] = [];
-  if (c.disclosurePct < 40) gaps.push(`Most ${c.company} ads don't state pay; only ${pct(c.disclosurePct)} do, so this is a partial picture.`);
+  if (c.disclosurePct != null && c.disclosurePct < 40) gaps.push(`Most ${c.company} ads don't state pay; only ${pct(c.disclosurePct)} do, so this is a partial picture.`);
   if (thinRoles.length) gaps.push(`Not enough salaried postings yet to publish a median for: ${thinRoles.slice(0, 6).join(", ")}.`);
   if (c.latest.length === 0) gaps.push("No advertised salary ranges we could verify right now.");
   gaps.push("No bonus, equity, benefits or headcount — we only read advertised base pay.");
@@ -138,8 +138,8 @@ export default async function CompanyPage({ params }: { params: { slug: string }
             <div className="mt-1 text-[11px] text-ink-faint">Sector rank{topPct ? ` · Top ${topPct}%` : ""}</div>
           </div>
           <div className="card !p-4">
-            <div className="tnum text-2xl font-semibold" style={{ color: c.disclosurePct >= 50 ? "var(--mint)" : c.disclosurePct < 25 ? "var(--ember)" : undefined }}>{pct(c.disclosurePct)}</div>
-            <div className="mt-1 text-[11px] text-ink-faint">Job ads that disclose pay · of {c.activeN} live</div>
+            <div className="tnum text-2xl font-semibold" style={{ color: c.disclosurePct == null ? undefined : c.disclosurePct >= 50 ? "var(--mint)" : c.disclosurePct < 25 ? "var(--ember)" : undefined }}>{pct(c.disclosurePct)}</div>
+            <div className="mt-1 text-[11px] text-ink-faint">{c.disclosurePct == null ? "Disclosure rate · only seen on salaried-only boards" : `Job ads that disclose pay · of ${c.disclosureBase} on its own job board`}</div>
           </div>
         </div>
       </header>

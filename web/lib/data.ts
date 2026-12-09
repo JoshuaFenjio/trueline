@@ -64,6 +64,18 @@ const EMEA_CURRENCIES = new Set([
 // Personio) only: there we read every ad a company publishes.
 export const SALARY_FILTERED_FEEDS = new Set(["germantechjobs", "himalayas", "landing_jobs", "itjobs", "adzuna", "reed"]);
 
+/**
+ * THE disclosure rate, everywhere on the site: share of ads that state a
+ * salary, counted over complete employer feeds only. Null when the slice has
+ * no such ads (e.g. a company we only see through a salaried-only board) —
+ * a rate we can't measure is shown as "—", never as 100%.
+ */
+export function disclosureRate(rows: { fullFeed: boolean; disclosed: boolean }[]): { pct: number | null; base: number } {
+  const full = rows.filter((p) => p.fullFeed);
+  if (full.length === 0) return { pct: null, base: 0 };
+  return { pct: Math.round((full.filter((p) => p.disclosed).length / full.length) * 100), base: full.length };
+}
+
 function mapRow(r: any): Posting | null {
   // region / multi_market are tagged by the pipeline (see classify_region)
   // and stored in Supabase — read them directly, no recompute.
@@ -218,7 +230,8 @@ export const getLiveStats = async () => {
 // ---------------------------------------------------------------------------
 export interface CompanyStat {
   company: string; slug: string; sector: Sector;
-  midpoint: number; n: number; activeN: number; disclosedN: number; disclosurePct: number;
+  midpoint: number; n: number; activeN: number; disclosedN: number;
+  disclosurePct: number | null; disclosureBase: number; // rate over employer-board ads (see disclosureRate)
   payScore: number; sectorRank: number; sectorTotal: number; trend: Trend;
 }
 
@@ -250,13 +263,14 @@ export const getCompaniesBoard = async (): Promise<CompanyStat[]> => {
     .map(([company, v]) => {
       const active = activeByCompany.get(company) || [];
       const disclosedN = active.filter((p) => p.disclosed).length;
+      const rate = disclosureRate(active);
       const trend = computeTrend(
         usable(active).map((p) => ({ dateMs: p.dateMs, value: p.annual })), now
       );
       return {
         company, slug: slugify(company), sector: sectorOf(company),
         midpoint: median(v), n: v.length, activeN: active.length, disclosedN,
-        disclosurePct: active.length ? Math.round((disclosedN / active.length) * 100) : 0,
+        disclosurePct: rate.pct, disclosureBase: rate.base,
         trend,
       };
     });
@@ -520,7 +534,7 @@ export interface Leaderboards {
   topCompanies: RankRow[];
   bySector: { sector: Sector; rows: RankRow[] }[];
   byRole: { role: string; rows: RankRow[] }[];
-  bestDisclosure: { company: string; slug: string; pct: number; activeN: number; hasPage: boolean }[];
+  bestDisclosure: { company: string; slug: string; pct: number; activeN: number; hasPage: boolean }[]; // activeN = employer-board ads
   roles: string[];
 }
 
@@ -546,11 +560,11 @@ export const getLeaderboards = async (): Promise<Leaderboards> => {
   const activeByCompany = new Map<string, Posting[]>();
   for (const r of rows) { const a = activeByCompany.get(r.company) || []; a.push(r); activeByCompany.set(r.company, a); }
   const bestDisclosure = [...activeByCompany.entries()]
-    .filter(([, v]) => v.length >= 10)
-    .map(([company, v]) => ({
+    .map(([company, v]) => ({ company, rate: disclosureRate(v) }))
+    .filter(({ rate }) => rate.base >= 10)
+    .map(({ company, rate }) => ({
       company, slug: slugify(company),
-      pct: Math.round((v.filter((p) => p.disclosed).length / v.length) * 100),
-      activeN: v.length, hasPage: pageSlugs.has(slugify(company)),
+      pct: rate.pct!, activeN: rate.base, hasPage: pageSlugs.has(slugify(company)),
     }))
     .sort((a, b) => b.pct - a.pct)
     .slice(0, 15);
@@ -566,7 +580,7 @@ export async function countriesForRole(role: string): Promise<RankRow[]> {
 
 // Country leaderboard — median base (gated n>=8) + transparency % (disclosed of
 // tracked, at country level) + flag code. Sorted by median. All live-derived.
-export interface CountryRank { country: string; code: string | null; median: number; n: number; disclosurePct: number; trackedN: number }
+export interface CountryRank { country: string; code: string | null; median: number; n: number; disclosurePct: number | null; disclosureBase: number; trackedN: number }
 export const getCountryLeaderboard = async (): Promise<CountryRank[]> => {
   const rows = await getData();
   const byCountry = new Map<string, Posting[]>();
@@ -575,11 +589,11 @@ export const getCountryLeaderboard = async (): Promise<CountryRank[]> => {
   for (const [country, rs] of byCountry) {
     const sal = rs.filter((p) => p.annual !== null) as (Posting & { annual: number })[];
     if (sal.length < N_MEDIAN) continue;
-    const disclosed = rs.filter((p) => p.disclosed).length;
+    const rate = disclosureRate(rs);
     out.push({
       country, code: iso2(country), median: Math.round(median(sal.map((r) => r.annual))),
       n: sal.length, trackedN: rs.length,
-      disclosurePct: rs.length ? Math.round((disclosed / rs.length) * 100) : 0,
+      disclosurePct: rate.pct, disclosureBase: rate.base,
     });
   }
   return out.sort((a, b) => b.median - a.median);
@@ -818,7 +832,7 @@ export const getCountryHub = (name: string) => locationHub(name, "country");
 // by median, and computed insight findings (dropped when they don't compute).
 export interface CountryDetail {
   name: string; slug: string; code: string | null;
-  median: number | null; n: number; trackedN: number; disclosurePct: number;
+  median: number | null; n: number; trackedN: number; disclosurePct: number | null; disclosureBase: number;
   rolesBenchmarked: number; medianRank: number | null; total: number;
   companyCount: number;
   companies: RankRow[];
@@ -837,7 +851,7 @@ export const getCountryDetail = async (name: string): Promise<CountryDetail> => 
   const sal = usable(rows).filter(inC);
   const self = board.find((c) => c.country === name);
   const rankIdx = board.findIndex((c) => c.country === name);
-  const disclosed = all.filter((p) => p.disclosed).length;
+  const rate = disclosureRate(all);
 
   // Cities in-country (gated).
   const byCity = new Map<string, number[]>();
@@ -888,16 +902,17 @@ export const getCountryDetail = async (name: string): Promise<CountryDetail> => 
     const top = [...compCount.entries()].sort((a, b) => b[1] - a[1])[0];
     if (top && all.length) insights.push({ icon: "building", text: `${top[0]} accounts for ${Math.round((top[1] / all.length) * 100)}% of tracked postings here.` });
   }
-  if (self) {
-    const tRank = [...board].sort((a, b) => b.disclosurePct - a.disclosurePct).findIndex((c) => c.country === name) + 1;
-    insights.push({ icon: "shield", text: `${self.disclosurePct}% of ads disclose pay — #${tRank} of ${board.length} for transparency.` });
+  if (self && self.disclosurePct != null) {
+    const ranked = board.filter((c) => c.disclosurePct != null).sort((a, b) => b.disclosurePct! - a.disclosurePct!);
+    const tRank = ranked.findIndex((c) => c.country === name) + 1;
+    insights.push({ icon: "shield", text: `${self.disclosurePct}% of ads on employers' own job boards disclose pay — #${tRank} of ${ranked.length} for transparency.` });
   }
 
   return {
     name, slug: slugify(name), code: iso2(name),
     median: self?.median ?? (sal.length >= N_MEDIAN ? Math.round(median(sal.map((r) => r.annual))) : null),
     n: sal.length, trackedN: all.length,
-    disclosurePct: all.length ? Math.round((disclosed / all.length) * 100) : 0,
+    disclosurePct: rate.pct, disclosureBase: rate.base,
     rolesBenchmarked, medianRank: rankIdx >= 0 ? rankIdx + 1 : null, total: board.length,
     companyCount: new Set(all.map((p) => p.company)).size,
     companies: rankCompaniesBy(rows, inC).slice(0, 8),
@@ -915,7 +930,7 @@ export const getCountryDetail = async (name: string): Promise<CountryDetail> => 
 // City detail — everything the redesigned city page renders, all live.
 export interface CityDetail {
   name: string; slug: string; country: string | null; code: string | null;
-  median: number | null; n: number; trackedN: number; disclosurePct: number; rolesBenchmarked: number;
+  median: number | null; n: number; trackedN: number; disclosurePct: number | null; disclosureBase: number; rolesBenchmarked: number;
   countryMedian: number | null; rankInCountry: { pos: number; total: number } | null;
   topRoles: { role: string; slug: string; median: number; n: number }[];
   topCompanies: RankRow[];
@@ -931,7 +946,7 @@ export const getCityDetail = async (name: string): Promise<CityDetail> => {
   const cc = new Map<string, number>();
   for (const p of all) if (p.country) cc.set(p.country, (cc.get(p.country) || 0) + 1);
   const country = [...cc.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
-  const disclosed = all.filter((p) => p.disclosed).length;
+  const rate = disclosureRate(all);
 
   // Cities in the same country, by median (gated) — for rank + related tiles.
   const countrySal = country ? usable(rows).filter((p) => p.country === country) : [];
@@ -962,7 +977,7 @@ export const getCityDetail = async (name: string): Promise<CityDetail> => {
   return {
     name, slug: slugify(name), country, code: iso2(country),
     median: sal.length >= N_MEDIAN ? Math.round(median(sal.map((p) => p.annual))) : null,
-    n: sal.length, trackedN: all.length, disclosurePct: all.length ? Math.round((disclosed / all.length) * 100) : 0,
+    n: sal.length, trackedN: all.length, disclosurePct: rate.pct, disclosureBase: rate.base,
     rolesBenchmarked, countryMedian, rankInCountry, topRoles,
     topCompanies: rankCompaniesBy(rows, inCity).slice(0, 8), history, related,
   };
@@ -976,7 +991,7 @@ export const getCityDetail = async (name: string): Promise<CityDetail> => {
 export interface LatestPosting {
   title: string; city: string; lo: number; hi: number; postedAt: string | null; url: string | null;
 }
-export interface PeerStat { company: string; slug: string; payScore: number; midpoint: number; disclosurePct: number; }
+export interface PeerStat { company: string; slug: string; payScore: number; midpoint: number; disclosurePct: number | null; }
 export interface CompanyDetail extends CompanyStat {
   // EVERY family the company has ACTIVE postings in — not only the ones with a
   // usable salary. activeN is the honest "how many roles are open here" count;
@@ -1167,7 +1182,7 @@ export async function getAllCompanySlugs(): Promise<string[]> {
 // ---------------------------------------------------------------------------
 export interface CompareCompany {
   company: string; slug: string; sector: Sector; payScore: number;
-  disclosurePct: number; midpoint: number; sectorRank: number; sectorTotal: number;
+  disclosurePct: number | null; midpoint: number; sectorRank: number; sectorTotal: number;
   roleMedians: Record<string, number>;
 }
 export async function getCompare(slugs: string[]): Promise<CompareCompany[]> {
@@ -1736,7 +1751,9 @@ function disc(name: string, rows: Posting[]): DisclosureRow {
 }
 /** Disclosure over complete employer feeds only, for any slice. */
 export async function getBoardDisclosure(pred: (p: Posting) => boolean): Promise<DisclosureRow> {
-  return disc("", (await getData()).filter((p) => p.fullFeed && pred(p)));
+  const rows = (await getData()).filter(pred);
+  const r = disclosureRate(rows);
+  return { name: "", tracked: r.base, disclosed: rows.filter((p) => p.fullFeed && p.disclosed).length, pct: r.pct ?? 0 };
 }
 export const getTransparencyStats = async (): Promise<TransparencyStats> => {
   const rows = await getData();
