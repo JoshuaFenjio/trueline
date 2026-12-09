@@ -129,17 +129,27 @@ const _fetchShard = unstable_cache(
     const out: Posting[] = [];
     const PAGE = 1000;
     for (let from = base; from < base + SHARD_ROWS; from += PAGE) {
-      const { data, error } = await sb
-        .from("job_postings").select(SELECT_COLS).eq("status", "active")
-        .order("company", { ascending: true }).order("url", { ascending: true })
-        .range(from, from + PAGE - 1);
-      if (error || !data || data.length === 0) break;
+      // A failed page must NEVER be cached as if it were data: returning a
+      // short shard here once cached 2,972 of 32,972 rows for an hour. Retry,
+      // then throw — unstable_cache stores nothing on a throw, so production
+      // keeps serving the last good shard and a cold cache fails loudly.
+      let data: any[] | null = null, lastErr: unknown = null;
+      for (let attempt = 0; attempt < 3 && data === null; attempt++) {
+        if (attempt) await new Promise((r) => setTimeout(r, 400 * attempt));
+        const res = await sb
+          .from("job_postings").select(SELECT_COLS).eq("status", "active")
+          .order("company", { ascending: true }).order("url", { ascending: true })
+          .range(from, from + PAGE - 1);
+        if (res.error) lastErr = res.error; else data = res.data ?? [];
+      }
+      if (data === null) throw new Error(`[data] shard ${shard} rows ${from}+ failed after 3 attempts: ${(lastErr as any)?.message ?? lastErr}`);
+      if (data.length === 0) break;
       for (const r of data) { const p = mapRow(r); if (p) out.push(p); }
       if (data.length < PAGE) break;
     }
     return out;
   },
-  ["trueline-shard-v32"],
+  ["trueline-shard-v33"],
   { revalidate: 3600 }
 );
 
