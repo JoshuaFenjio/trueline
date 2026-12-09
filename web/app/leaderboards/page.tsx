@@ -186,14 +186,14 @@ export default async function Leaderboards({
 
       {/* Transparency */}
       <section className="mt-16 scroll-mt-24" id="transparent">
-        <SectionHeader kicker="Transparency" title="Most transparent employers" sub="What share of each company's ads on its own job board publish pay — we monitor the disclosed and the silent. Companies with 10+ live ads on their own board." />
+        <SectionHeader kicker="Transparency" title="Most transparent employers" sub="Share of each company's own-job-board ads from the last 90 days that state pay. Companies with 10+ such ads; ties go to the larger sample." />
         <RowFilter label="employers"><div className="mt-6 card overflow-hidden !p-0">
           <ol>
             {lb.bestDisclosure.map((d, i) => {
               const inner = (
                 <div className="flex h-12 items-center gap-3 px-4">
                   <span className="tnum w-6 text-right text-sm text-ink-faint">{i + 1}</span>
-                  <span className="min-w-0 flex-1 truncate">{d.company} <span className="tnum ml-1 text-[11px] text-ink-faint">{d.activeN} ads</span></span>
+                  <span className="min-w-0 flex-1 truncate">{d.company} <span className="tnum ml-1 text-[11px] text-ink-faint">{d.shown} of {d.of} ads show pay</span></span>
                   <span className="mx-4 hidden w-40 sm:block"><span className="rank-track block"><span className="rank-fill" style={{ width: `${d.pct}%`, background: transparencyTone(d.pct) }} /></span></span>
                   <span className="tnum w-16 text-right font-semibold" style={{ color: transparencyTone(d.pct) }}>{pct(d.pct)}</span>
                 </div>

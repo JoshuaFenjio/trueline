@@ -564,7 +564,8 @@ export interface Leaderboards {
   topCompanies: RankRow[];
   bySector: { sector: Sector; rows: RankRow[] }[];
   byRole: { role: string; rows: RankRow[] }[];
-  bestDisclosure: { company: string; slug: string; pct: number; activeN: number; hasPage: boolean }[]; // activeN = employer-board ads
+  // Own-board ads posted in the last 90 days: shown = stating pay, of = all.
+  bestDisclosure: { company: string; slug: string; pct: number; shown: number; of: number; hasPage: boolean }[];
   roles: string[];
 }
 
@@ -589,15 +590,24 @@ export const getLeaderboards = async (): Promise<Leaderboards> => {
   // Best disclosure — companies with a meaningful number of active ads.
   const activeByCompany = new Map<string, Posting[]>();
   for (const r of rows) { const a = activeByCompany.get(r.company) || []; a.push(r); activeByCompany.set(r.company, a); }
+  // Most transparent: share of the company's OWN-board ads posted in the last
+  // 90 days that state pay. Sorted on the exact share (not the rounded %, so
+  // 99.6% can't tie with 100%), then by sample size, so a 48-ad 100% outranks
+  // a 10-ad 100%. Undated ads are left out: we can't place them in the window.
+  const since90 = Date.now() - 90 * 864e5;
   const bestDisclosure = [...activeByCompany.entries()]
-    .map(([company, v]) => ({ company, rate: disclosureRate(v) }))
-    .filter(({ rate }) => rate.base >= 10)
-    .map(({ company, rate }) => ({
-      company, slug: slugify(company),
-      pct: rate.pct!, activeN: rate.base, hasPage: pageSlugs.has(slugify(company)),
-    }))
-    .sort((a, b) => b.pct - a.pct)
-    .slice(0, 15);
+    .filter(([company]) => !ANON_EMPLOYERS.has(company))
+    .map(([company, v]) => {
+      const recent = v.filter((p) => p.fullFeed && p.dateMs >= since90);
+      return { company, of: recent.length, shown: recent.filter((p) => p.disclosed).length };
+    })
+    .filter((c) => c.of >= 10)
+    .sort((a, b) => b.shown / b.of - a.shown / a.of || b.of - a.of)
+    .slice(0, 15)
+    .map((c) => ({
+      company: c.company, slug: slugify(c.company), shown: c.shown, of: c.of,
+      pct: Math.round((c.shown / c.of) * 100), hasPage: pageSlugs.has(slugify(c.company)),
+    }));
 
   return { topCompanies, bySector, byRole, bestDisclosure, roles };
 };
