@@ -207,3 +207,15 @@ for (const [q, role, level, word] of THIN) {
     }
   });
 }
+
+test("Leaderboards: every table can be filtered", async ({ page }) => {
+  await open(page, "/leaderboards");
+  const filters = page.locator("[data-row-filter]");
+  expect(await filters.count()).toBeGreaterThanOrEqual(8);
+  // Filter the countries table to one country; the other rows hide.
+  const countries = page.getByRole("searchbox", { name: "Filter countries" }).first();
+  await countries.fill("Germany");
+  await expect(page.locator("#countries li:visible")).toHaveCount(1);
+  await expect(page.locator("#countries li:visible")).toContainText("Germany");
+  await expectNoSidewaysScroll(page);
+});

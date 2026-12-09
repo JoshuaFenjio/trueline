@@ -6,6 +6,7 @@ import {
 } from "@/lib/data";
 import { SectionHeader, RankTable, toPayVMs, Chip, Breadcrumbs, PillButton } from "@/components/blocks";
 import { JsonLd } from "@/components/Seo";
+import { RowFilter } from "@/components/RowFilter";
 import { itemListLd } from "@/lib/seo";
 import { PayIndexTable, IndexRow } from "@/components/PayIndex";
 import { TopCities } from "@/components/TopCities";
@@ -124,7 +125,7 @@ export default async function Leaderboards({
       {/* Countries — primary */}
       <section className="mt-10 scroll-mt-24" id="countries">
         <SectionHeader kicker="By country" title="Top paying countries in Europe" sub="Median advertised base salary, with each market's transparency — the share of ads on employers' own job boards that publish pay (boards that only list salaried roles are left out of the rate)." />
-        <div className="mt-6 card overflow-hidden !p-0">
+        <RowFilter label="countries"><div className="mt-6 card overflow-hidden !p-0">
           <div className="flex items-center gap-3 border-b px-4 py-3 text-[12px] text-ink-faint" style={{ borderColor: "var(--border)" }}>
             <span className="w-6 text-right">#</span><span className="ml-1 flex-1">Country</span>
             <span className="mx-4 hidden w-40 sm:block">Median base</span>
@@ -149,7 +150,7 @@ export default async function Leaderboards({
             ))}
           </ol>
           <div className="border-t px-4 py-2.5 text-[12px] text-ink-faint" style={{ borderColor: "var(--border)" }}>Source: SalaryRadar data · Updated {timeAgo(refreshed)}</div>
-        </div>
+        </div></RowFilter>
         <JsonLd data={itemListLd("Top paying countries in Europe", countries.slice(0, 15).map((c) => ({ name: c.country, href: `/locations/country/${slugify(c.country)}` })))} />
       </section>
 
@@ -161,32 +162,32 @@ export default async function Leaderboards({
             <Chip key={s.sector} href={href("/leaderboards", { sector: s.sector }, cur, "by-sector")} active={s.sector === sector}>{s.sector}</Chip>
           ))}
         </div>
-        <div className="mt-6"><PayIndexTable rows={toIndexRows(sectorRows)} valueHead="Median" variant="value" /></div>
+        <RowFilter label="companies"><div className="mt-6"><PayIndexTable rows={toIndexRows(sectorRows)} valueHead="Median" variant="value" /></div></RowFilter>
       </section>
 
       {/* By role */}
       <section className="mt-16 scroll-mt-24" id="by-role">
         <SectionHeader kicker="By role" title="Who pays this role most" />
-        <div className="mt-5 flex flex-wrap gap-2">
+        <RowFilter label="roles" selector="a" className="mt-5">        <div className="flex flex-wrap gap-2">
           {lb.byRole.map((r) => (
             <Chip key={r.role} href={href("/leaderboards", { role: r.role }, cur, "by-role")} active={r.role === role}>{r.role}</Chip>
           ))}
-        </div>
-        <div className="mt-6"><PayIndexTable rows={toIndexRows(roleRows)} valueHead="Median" variant="value" /></div>
+        </div></RowFilter>
+        <RowFilter label="companies"><div className="mt-6"><PayIndexTable rows={toIndexRows(roleRows)} valueHead="Median" variant="value" /></div></RowFilter>
         {role && <p className="mt-3 text-sm text-ink-faint">See the full <a className="underline hover:text-ink" href={`/roles/${slugify(role)}`}>{role} role hub →</a></p>}
       </section>
 
       {/* Overall companies */}
       <section className="mt-16 scroll-mt-24" id="overall">
         <SectionHeader kicker="Overall" title="Top-paying companies" sub="Highest median advertised base across every sector. Company midpoints need 3+ salaried postings." />
-        <div className="mt-6"><RankTable rows={toPayVMs(lb.topCompanies, (s) => `/companies/${s}`)} /></div>
+        <RowFilter label="companies"><div className="mt-6"><RankTable rows={toPayVMs(lb.topCompanies, (s) => `/companies/${s}`)} /></div></RowFilter>
         <JsonLd data={itemListLd("Top-paying companies", lb.topCompanies.map((c) => ({ name: c.label, href: `/companies/${c.slug}` })))} />
       </section>
 
       {/* Transparency */}
       <section className="mt-16 scroll-mt-24" id="transparent">
         <SectionHeader kicker="Transparency" title="Most transparent employers" sub="What share of each company's ads on its own job board publish pay — we monitor the disclosed and the silent. Companies with 10+ live ads on their own board." />
-        <div className="mt-6 card overflow-hidden !p-0">
+        <RowFilter label="employers"><div className="mt-6 card overflow-hidden !p-0">
           <ol>
             {lb.bestDisclosure.map((d, i) => {
               const inner = (
@@ -206,7 +207,7 @@ export default async function Leaderboards({
               );
             })}
           </ol>
-        </div>
+        </div></RowFilter>
       </section>
 
       {/* Three-column band. #cities is the anchor the homepage's "Top-paying
@@ -215,11 +216,11 @@ export default async function Leaderboards({
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <div className="card">
             <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.pin size={15} /></span><span className="text-[15px] font-semibold">Top paying cities</span></div>
-            <div className="mt-4"><TopCities cities={mapData.cities} emeaMedian={mapData.emeaMedian} excludeConcentrated /></div>
+            <RowFilter label="cities"><div className="mt-4"><TopCities cities={mapData.cities} emeaMedian={mapData.emeaMedian} excludeConcentrated /></div></RowFilter>
           </div>
           <div className="card">
             <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.shield size={15} /></span><span className="text-[15px] font-semibold">Highest transparency</span></div>
-            <ol className="mt-4">
+            <RowFilter label="countries"><ol className="mt-4">
               {topTransparency.map((c, i) => (
                 <li key={c.country} className="flex h-10 items-center gap-3 border-t first:border-t-0" style={{ borderColor: "var(--border)" }}>
                   <span className="tnum w-5 text-right text-sm text-ink-faint">{i + 1}</span>
@@ -228,7 +229,7 @@ export default async function Leaderboards({
                 </li>
               ))}
               {topTransparency.length === 0 && <li className="py-4 text-sm text-ink-faint">Not enough tracked postings yet.</li>}
-            </ol>
+            </ol></RowFilter>
           </div>
           <div className="band-dark flex flex-col p-6">
             <span className="flex h-11 w-11 items-center justify-center rounded-full" style={{ background: "rgba(255,255,255,.12)" }}><Icon.briefcase size={20} className="text-white" /></span>
