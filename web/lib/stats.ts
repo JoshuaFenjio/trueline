@@ -40,9 +40,11 @@ export function annualMidpointEur(row: {
   } else if (p === "hour") {
     if (mid <= 400) mid = mid * 1720;
   }
-  // Plausibility band for a full-time EMEA annual BASE salary. Above €500k is
-  // sales OTE / mixed units; below €20k is parse noise or an intern stipend.
-  if (mid < 20_000 || mid > 500_000) return null;
+  // Plausibility band for a full-time EMEA annual BASE salary. €500k and up is
+  // sales OTE / mixed units / placeholder bands; below €20k is parse noise or
+  // an intern stipend. The ceiling is EXCLUSIVE: a round "€500,000–€500,000"
+  // band is a placeholder (e.g. co-founder ads), not an advertised base.
+  if (mid < 20_000 || mid >= 500_000) return null;
   return Math.round(mid);
 }
 
