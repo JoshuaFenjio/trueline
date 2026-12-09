@@ -15,6 +15,8 @@ import { levelSlug, isManagementLevel } from "@/lib/levels";
 import { eur, eurK, slugify, timeAgo } from "@/lib/format";
 import { familyLabel, isGroupFamily, familyCategory } from "@/lib/roleNames";
 import { JsonLd, PercentileStrip, AnswerLead, FaqBlock } from "@/components/Seo";
+import { OfficialStatsCard } from "@/components/OfficialStatsCard";
+import { officialForRole } from "@/lib/officialStats";
 import { occupationLd, roundSpread, monthYear, currentYear, eurExact, robotsFor } from "@/lib/seo";
 import { withArticle } from "@/lib/seoCopy";
 import { occupationEligible, answerSentence, roleFaqs, roleNoun, rolePlural, EMEA_PLACE } from "@/lib/seoCopy";
@@ -254,6 +256,8 @@ export default async function RolePage({ params }: { params: { role: string } })
           )}
         </>
       )}
+
+      {(() => { const fig = officialForRole(role); return fig ? <OfficialStatsCard fig={fig} /> : null; })()}
 
       {faqs.length > 0 && <FaqBlock faqs={faqs} />}
 

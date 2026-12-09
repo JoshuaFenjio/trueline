@@ -1,0 +1,4603 @@
+{
+ "ashe": {
+  "classification": "SOC 2020 (4-digit unit group)",
+  "currency": "GBP",
+  "download": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14/2026provisional/ashetable142026provisional.zip",
+  "edition": "2026provisional",
+  "geo": "United Kingdom",
+  "measure": "Gross annual pay, full-time employee jobs (median)",
+  "occupations": {
+   "1111": {
+    "jobsThousand": 145.0,
+    "mean": 174391.2,
+    "median": 95516.4,
+    "name": "Chief executives and senior officials",
+    "p25": 54045.5,
+    "p75": 163110.8
+   },
+   "1112": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Elected officers and representatives",
+    "p25": null,
+    "p75": null
+   },
+   "1121": {
+    "jobsThousand": 351.0,
+    "mean": 73173.8,
+    "median": 59695.2,
+    "name": "Production managers and directors in manufacturing",
+    "p25": 43012.7,
+    "p75": 87192.3
+   },
+   "1122": {
+    "jobsThousand": 87.0,
+    "mean": 64789.5,
+    "median": 59993.6,
+    "name": "Production managers and directors in construction",
+    "p25": 44710.3,
+    "p75": 76108.6
+   },
+   "1123": {
+    "jobsThousand": 10.0,
+    "mean": 84218.2,
+    "median": 64765.0,
+    "name": "Production managers and directors in mining and energy",
+    "p25": 51874.7,
+    "p75": null
+   },
+   "1131": {
+    "jobsThousand": 343.0,
+    "mean": 138043.8,
+    "median": 80000.0,
+    "name": "Financial managers and directors",
+    "p25": 52043.1,
+    "p75": 133538.8
+   },
+   "1132": {
+    "jobsThousand": 193.0,
+    "mean": 125570.8,
+    "median": 96392.9,
+    "name": "Marketing, sales and advertising directors",
+    "p25": 68287.8,
+    "p75": 140017.7
+   },
+   "1133": {
+    "jobsThousand": 14.0,
+    "mean": 95792.2,
+    "median": 79560.0,
+    "name": "Public relations and communications directors",
+    "p25": 63212.4,
+    "p75": null
+   },
+   "1134": {
+    "jobsThousand": 51.0,
+    "mean": 66326.5,
+    "median": 59191.9,
+    "name": "Purchasing managers and directors",
+    "p25": 43778.1,
+    "p75": 81397.8
+   },
+   "1135": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": 54834.1,
+    "name": "Charitable organisation managers and directors",
+    "p25": null,
+    "p75": null
+   },
+   "1136": {
+    "jobsThousand": 157.0,
+    "mean": 75399.7,
+    "median": 61445.2,
+    "name": "Human resource managers and directors",
+    "p25": 46053.2,
+    "p75": 86079.4
+   },
+   "1137": {
+    "jobsThousand": 60.0,
+    "mean": 116758.7,
+    "median": 98127.0,
+    "name": "Information technology directors",
+    "p25": 73235.0,
+    "p75": 138191.7
+   },
+   "1139": {
+    "jobsThousand": 119.0,
+    "mean": 101001.4,
+    "median": 84438.9,
+    "name": "Functional managers and directors n.e.c.",
+    "p25": 57794.5,
+    "p75": 119576.5
+   },
+   "1140": {
+    "jobsThousand": null,
+    "mean": 101169.5,
+    "median": 95897.9,
+    "name": "Directors in logistics, warehousing and transport",
+    "p25": null,
+    "p75": null
+   },
+   "1150": {
+    "jobsThousand": 253.0,
+    "mean": 49803.8,
+    "median": 39123.2,
+    "name": "Managers and directors in retail and wholesale",
+    "p25": 30798.3,
+    "p75": 53565.5
+   },
+   "1161": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Officers in armed forces",
+    "p25": null,
+    "p75": null
+   },
+   "1162": {
+    "jobsThousand": 15.0,
+    "mean": 75814.8,
+    "median": 70572.9,
+    "name": "Senior police officers",
+    "p25": null,
+    "p75": null
+   },
+   "1163": {
+    "jobsThousand": null,
+    "mean": 77585.0,
+    "median": 63683.9,
+    "name": "Senior officers in fire, ambulance, prison and related services",
+    "p25": null,
+    "p75": null
+   },
+   "1171": {
+    "jobsThousand": 59.0,
+    "mean": 76386.1,
+    "median": 63573.5,
+    "name": "Health services and public health managers and directors",
+    "p25": 49264.8,
+    "p75": 87287.8
+   },
+   "1172": {
+    "jobsThousand": 10.0,
+    "mean": 53368.7,
+    "median": 49459.7,
+    "name": "Social services managers and directors",
+    "p25": 38376.8,
+    "p75": null
+   },
+   "1211": {
+    "jobsThousand": 11.0,
+    "mean": 45868.5,
+    "median": 39185.3,
+    "name": "Managers and proprietors in agriculture and horticulture",
+    "p25": 31695.0,
+    "p75": null
+   },
+   "1212": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": 38725.5,
+    "name": "Managers and proprietors in forestry, fishing and related services",
+    "p25": 28887.8,
+    "p75": null
+   },
+   "1221": {
+    "jobsThousand": 17.0,
+    "mean": 44122.2,
+    "median": 35932.9,
+    "name": "Hotel and accommodation managers and proprietors",
+    "p25": 30255.6,
+    "p75": null
+   },
+   "1222": {
+    "jobsThousand": 40.0,
+    "mean": 38213.1,
+    "median": 33972.3,
+    "name": "Restaurant and catering establishment managers and proprietors",
+    "p25": 29601.8,
+    "p75": 43085.4
+   },
+   "1223": {
+    "jobsThousand": 9.0,
+    "mean": 44610.4,
+    "median": 46123.7,
+    "name": "Publicans and managers of licensed premises",
+    "p25": 34320.3,
+    "p75": null
+   },
+   "1224": {
+    "jobsThousand": 33.0,
+    "mean": 40482.8,
+    "median": 34748.5,
+    "name": "Leisure and sports managers",
+    "p25": 27972.6,
+    "p75": null
+   },
+   "1225": {
+    "jobsThousand": null,
+    "mean": 36596.6,
+    "median": null,
+    "name": "Travel agency managers and proprietors",
+    "p25": null,
+    "p75": null
+   },
+   "1231": {
+    "jobsThousand": 10.0,
+    "mean": 46709.7,
+    "median": 41884.0,
+    "name": "Health care practice managers",
+    "p25": 35686.6,
+    "p75": null
+   },
+   "1232": {
+    "jobsThousand": 46.0,
+    "mean": 46505.7,
+    "median": 44437.9,
+    "name": "Residential, day and domiciliary care managers and proprietors",
+    "p25": 35112.2,
+    "p75": 53901.1
+   },
+   "1233": {
+    "jobsThousand": null,
+    "mean": 50857.8,
+    "median": null,
+    "name": "Early education and childcare services proprietors",
+    "p25": null,
+    "p75": null
+   },
+   "1241": {
+    "jobsThousand": 57.0,
+    "mean": 56424.6,
+    "median": 50264.7,
+    "name": "Managers in transport and distribution",
+    "p25": 41275.2,
+    "p75": 66520.5
+   },
+   "1242": {
+    "jobsThousand": 83.0,
+    "mean": 42531.4,
+    "median": 39033.6,
+    "name": "Managers in storage and warehousing",
+    "p25": 32036.9,
+    "p75": 47393.8
+   },
+   "1243": {
+    "jobsThousand": 28.0,
+    "mean": 55427.5,
+    "median": 50163.3,
+    "name": "Managers in logistics",
+    "p25": 37858.8,
+    "p75": 64306.9
+   },
+   "1251": {
+    "jobsThousand": 99.0,
+    "mean": 55849.6,
+    "median": 46067.6,
+    "name": "Property, housing and estate managers",
+    "p25": 35623.6,
+    "p75": 64753.9
+   },
+   "1252": {
+    "jobsThousand": null,
+    "mean": 57648.8,
+    "median": 48903.3,
+    "name": "Garage managers and proprietors",
+    "p25": null,
+    "p75": null
+   },
+   "1253": {
+    "jobsThousand": null,
+    "mean": 34914.4,
+    "median": 30810.6,
+    "name": "Hairdressing and beauty salon managers and proprietors",
+    "p25": null,
+    "p75": null
+   },
+   "1254": {
+    "jobsThousand": 6.0,
+    "mean": 64343.1,
+    "median": 57819.7,
+    "name": "Waste disposal and environmental services managers",
+    "p25": 43124.8,
+    "p75": null
+   },
+   "1255": {
+    "jobsThousand": 21.0,
+    "mean": null,
+    "median": 61634.1,
+    "name": "Managers and directors in the creative industries",
+    "p25": 46604.3,
+    "p75": null
+   },
+   "1256": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Betting shop and gambling establishment managers",
+    "p25": null,
+    "p75": null
+   },
+   "1257": {
+    "jobsThousand": null,
+    "mean": 57674.4,
+    "median": 42497.8,
+    "name": "Hire services managers and proprietors",
+    "p25": null,
+    "p75": null
+   },
+   "1258": {
+    "jobsThousand": 10.0,
+    "mean": 142144.0,
+    "median": 87192.1,
+    "name": "Directors in consultancy services",
+    "p25": 58765.5,
+    "p75": null
+   },
+   "1259": {
+    "jobsThousand": 25.0,
+    "mean": 61014.8,
+    "median": 53428.7,
+    "name": "Managers and proprietors in other services n.e.c.",
+    "p25": 41995.4,
+    "p75": 73204.1
+   },
+   "2111": {
+    "jobsThousand": 13.0,
+    "mean": 54666.5,
+    "median": 42153.3,
+    "name": "Chemical scientists",
+    "p25": 34480.9,
+    "p75": null
+   },
+   "2112": {
+    "jobsThousand": 12.0,
+    "mean": 53177.0,
+    "median": 49001.0,
+    "name": "Biological scientists",
+    "p25": 34092.6,
+    "p75": null
+   },
+   "2113": {
+    "jobsThousand": 49.0,
+    "mean": 51284.3,
+    "median": 49121.0,
+    "name": "Biochemists and biomedical scientists",
+    "p25": 38621.1,
+    "p75": 58247.2
+   },
+   "2114": {
+    "jobsThousand": 11.0,
+    "mean": null,
+    "median": 52044.2,
+    "name": "Physical scientists",
+    "p25": 35607.4,
+    "p75": null
+   },
+   "2115": {
+    "jobsThousand": 11.0,
+    "mean": 45465.1,
+    "median": 45837.3,
+    "name": "Social and humanities scientists",
+    "p25": 32056.4,
+    "p75": null
+   },
+   "2119": {
+    "jobsThousand": 31.0,
+    "mean": 61141.3,
+    "median": 44644.1,
+    "name": "Natural and social science professionals n.e.c.",
+    "p25": 36157.2,
+    "p75": 58975.3
+   },
+   "2121": {
+    "jobsThousand": 61.0,
+    "mean": 58859.8,
+    "median": 52456.3,
+    "name": "Civil engineers",
+    "p25": 41252.1,
+    "p75": 69429.4
+   },
+   "2122": {
+    "jobsThousand": 67.0,
+    "mean": 56538.9,
+    "median": 52527.3,
+    "name": "Mechanical engineers",
+    "p25": 41938.4,
+    "p75": 64855.9
+   },
+   "2123": {
+    "jobsThousand": 33.0,
+    "mean": 68146.7,
+    "median": 63136.2,
+    "name": "Electrical engineers",
+    "p25": 47732.0,
+    "p75": 83995.4
+   },
+   "2124": {
+    "jobsThousand": null,
+    "mean": 66277.6,
+    "median": null,
+    "name": "Electronics engineers",
+    "p25": 48774.0,
+    "p75": null
+   },
+   "2125": {
+    "jobsThousand": 53.0,
+    "mean": 51971.9,
+    "median": 48700.1,
+    "name": "Production and process engineers",
+    "p25": 39390.3,
+    "p75": 59569.0
+   },
+   "2126": {
+    "jobsThousand": null,
+    "mean": 72436.3,
+    "median": 59529.1,
+    "name": "Aerospace engineers",
+    "p25": null,
+    "p75": null
+   },
+   "2127": {
+    "jobsThousand": 65.0,
+    "mean": 59949.7,
+    "median": 53959.2,
+    "name": "Engineering project managers and project engineers",
+    "p25": 43176.2,
+    "p75": 71223.4
+   },
+   "2129": {
+    "jobsThousand": 146.0,
+    "mean": 56978.4,
+    "median": 50307.4,
+    "name": "Engineering professionals n.e.c.",
+    "p25": 39740.8,
+    "p75": 63946.4
+   },
+   "2131": {
+    "jobsThousand": 31.0,
+    "mean": 64563.5,
+    "median": 59647.4,
+    "name": "IT project managers",
+    "p25": 46165.9,
+    "p75": 73689.6
+   },
+   "2132": {
+    "jobsThousand": 205.0,
+    "mean": 68367.2,
+    "median": 58085.8,
+    "name": "IT managers",
+    "p25": 44525.5,
+    "p75": 79584.6
+   },
+   "2133": {
+    "jobsThousand": 184.0,
+    "mean": 73232.1,
+    "median": 64325.7,
+    "name": "IT business analysts, architects and systems designers",
+    "p25": 47284.7,
+    "p75": 86010.0
+   },
+   "2134": {
+    "jobsThousand": 362.0,
+    "mean": 69120.6,
+    "median": 59862.5,
+    "name": "Programmers and software development professionals",
+    "p25": 43509.4,
+    "p75": 82148.7
+   },
+   "2135": {
+    "jobsThousand": 42.0,
+    "mean": 65521.6,
+    "median": 55372.7,
+    "name": "Cyber security professionals",
+    "p25": 45758.3,
+    "p75": 74299.1
+   },
+   "2136": {
+    "jobsThousand": 20.0,
+    "mean": 47938.1,
+    "median": 45165.4,
+    "name": "IT quality and testing professionals",
+    "p25": null,
+    "p75": null
+   },
+   "2137": {
+    "jobsThousand": 25.0,
+    "mean": 64051.4,
+    "median": 56590.9,
+    "name": "IT network professionals",
+    "p25": 45627.9,
+    "p75": 71353.6
+   },
+   "2139": {
+    "jobsThousand": 64.0,
+    "mean": 66137.4,
+    "median": 59048.1,
+    "name": "Information technology professionals n.e.c.",
+    "p25": 44568.6,
+    "p75": 77227.5
+   },
+   "2141": {
+    "jobsThousand": 11.0,
+    "mean": 54533.2,
+    "median": 50962.6,
+    "name": "Web design professionals",
+    "p25": 38633.5,
+    "p75": null
+   },
+   "2142": {
+    "jobsThousand": 48.0,
+    "mean": 39894.9,
+    "median": 35702.8,
+    "name": "Graphic and multimedia designers",
+    "p25": 28826.6,
+    "p75": 44916.3
+   },
+   "2151": {
+    "jobsThousand": null,
+    "mean": 42558.3,
+    "median": null,
+    "name": "Conservation professionals",
+    "p25": null,
+    "p75": null
+   },
+   "2152": {
+    "jobsThousand": 46.0,
+    "mean": 50794.5,
+    "median": 46042.3,
+    "name": "Environment professionals",
+    "p25": 36229.6,
+    "p75": 55339.6
+   },
+   "2161": {
+    "jobsThousand": 77.0,
+    "mean": 66583.1,
+    "median": 57454.5,
+    "name": "Research and development (R&D) managers",
+    "p25": 46682.5,
+    "p75": 77661.3
+   },
+   "2162": {
+    "jobsThousand": 17.0,
+    "mean": 51252.0,
+    "median": 45521.8,
+    "name": "Other researchers, unspecified discipline",
+    "p25": 40040.2,
+    "p75": null
+   },
+   "2211": {
+    "jobsThousand": 48.0,
+    "mean": 62244.4,
+    "median": 59325.2,
+    "name": "Generalist medical practitioners",
+    "p25": 46540.6,
+    "p75": 73421.3
+   },
+   "2212": {
+    "jobsThousand": 171.0,
+    "mean": 112572.5,
+    "median": 108281.2,
+    "name": "Specialist medical practitioners",
+    "p25": 74080.7,
+    "p75": 145061.0
+   },
+   "2221": {
+    "jobsThousand": 43.0,
+    "mean": 46834.6,
+    "median": 46302.8,
+    "name": "Physiotherapists",
+    "p25": 39341.9,
+    "p75": 53486.4
+   },
+   "2222": {
+    "jobsThousand": 27.0,
+    "mean": 43901.6,
+    "median": 43823.2,
+    "name": "Occupational therapists",
+    "p25": 38299.4,
+    "p75": 50213.1
+   },
+   "2223": {
+    "jobsThousand": 8.0,
+    "mean": 43255.6,
+    "median": 40499.2,
+    "name": "Speech and language therapists",
+    "p25": 34049.3,
+    "p75": null
+   },
+   "2224": {
+    "jobsThousand": null,
+    "mean": 49509.5,
+    "median": 45511.7,
+    "name": "Psychotherapists and cognitive behaviour therapists",
+    "p25": null,
+    "p75": null
+   },
+   "2225": {
+    "jobsThousand": 9.0,
+    "mean": 55861.2,
+    "median": 53163.5,
+    "name": "Clinical psychologists",
+    "p25": 41244.3,
+    "p75": null
+   },
+   "2226": {
+    "jobsThousand": 13.0,
+    "mean": 50549.6,
+    "median": 40393.5,
+    "name": "Other psychologists",
+    "p25": 29060.2,
+    "p75": null
+   },
+   "2229": {
+    "jobsThousand": 17.0,
+    "mean": 41006.4,
+    "median": 36421.7,
+    "name": "Therapy professionals n.e.c.",
+    "p25": 31131.5,
+    "p75": 49752.4
+   },
+   "2231": {
+    "jobsThousand": 26.0,
+    "mean": 48056.9,
+    "median": 47551.8,
+    "name": "Midwifery nurses",
+    "p25": 40663.2,
+    "p75": 53836.7
+   },
+   "2232": {
+    "jobsThousand": 42.0,
+    "mean": 43325.5,
+    "median": 42504.1,
+    "name": "Community nurses",
+    "p25": 36713.7,
+    "p75": 48904.9
+   },
+   "2233": {
+    "jobsThousand": 59.0,
+    "mean": 46576.1,
+    "median": 46580.0,
+    "name": "Specialist nurses",
+    "p25": 39170.8,
+    "p75": 53198.8
+   },
+   "2234": {
+    "jobsThousand": 80.0,
+    "mean": 47663.1,
+    "median": 47673.3,
+    "name": "Nurse practitioners",
+    "p25": 39371.9,
+    "p75": 55181.4
+   },
+   "2235": {
+    "jobsThousand": 19.0,
+    "mean": 44664.3,
+    "median": 43901.9,
+    "name": "Mental health nurses",
+    "p25": 37472.4,
+    "p75": 50812.5
+   },
+   "2236": {
+    "jobsThousand": 10.0,
+    "mean": 40937.5,
+    "median": 41798.8,
+    "name": "Children's nurses",
+    "p25": 35300.6,
+    "p75": null
+   },
+   "2237": {
+    "jobsThousand": 469.0,
+    "mean": 45615.5,
+    "median": 44600.9,
+    "name": "Other nursing professionals",
+    "p25": 37955.5,
+    "p75": 51933.9
+   },
+   "2240": {
+    "jobsThousand": 12.0,
+    "mean": 52115.6,
+    "median": 51112.9,
+    "name": "Veterinarians",
+    "p25": 37405.0,
+    "p75": null
+   },
+   "2251": {
+    "jobsThousand": 46.0,
+    "mean": 55195.7,
+    "median": 55409.9,
+    "name": "Pharmacists",
+    "p25": 44992.2,
+    "p75": 64792.5
+   },
+   "2252": {
+    "jobsThousand": null,
+    "mean": 66455.5,
+    "median": null,
+    "name": "Optometrists",
+    "p25": null,
+    "p75": null
+   },
+   "2253": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Dental practitioners",
+    "p25": null,
+    "p75": null
+   },
+   "2254": {
+    "jobsThousand": 40.0,
+    "mean": 49260.2,
+    "median": 49713.4,
+    "name": "Medical radiographers",
+    "p25": 40358.6,
+    "p75": 56585.9
+   },
+   "2255": {
+    "jobsThousand": 39.0,
+    "mean": 52966.9,
+    "median": 52874.7,
+    "name": "Paramedics",
+    "p25": 43501.3,
+    "p75": 60794.0
+   },
+   "2256": {
+    "jobsThousand": null,
+    "mean": 45208.7,
+    "median": null,
+    "name": "Podiatrists",
+    "p25": null,
+    "p75": null
+   },
+   "2259": {
+    "jobsThousand": 72.0,
+    "mean": 44901.6,
+    "median": 43317.2,
+    "name": "Other health professionals n.e.c.",
+    "p25": 35106.0,
+    "p75": 51592.3
+   },
+   "2311": {
+    "jobsThousand": 241.0,
+    "mean": 56382.7,
+    "median": 53158.8,
+    "name": "Higher education teaching professionals",
+    "p25": 41724.0,
+    "p75": 67157.6
+   },
+   "2312": {
+    "jobsThousand": 45.0,
+    "mean": 43559.0,
+    "median": 43938.2,
+    "name": "Further education teaching professionals",
+    "p25": 36291.7,
+    "p75": 50177.3
+   },
+   "2313": {
+    "jobsThousand": 344.0,
+    "mean": 48962.4,
+    "median": 49491.8,
+    "name": "Secondary education teaching professionals",
+    "p25": 40183.8,
+    "p75": 56330.5
+   },
+   "2314": {
+    "jobsThousand": 255.0,
+    "mean": 47034.3,
+    "median": 47206.7,
+    "name": "Primary education teaching professionals",
+    "p25": 39451.3,
+    "p75": 52931.7
+   },
+   "2315": {
+    "jobsThousand": 8.0,
+    "mean": 38925.3,
+    "median": 33451.8,
+    "name": "Nursery education teaching professionals",
+    "p25": 27366.1,
+    "p75": null
+   },
+   "2316": {
+    "jobsThousand": 28.0,
+    "mean": 45496.7,
+    "median": 49334.8,
+    "name": "Special needs education teaching professionals",
+    "p25": 36234.8,
+    "p75": 53700.2
+   },
+   "2317": {
+    "jobsThousand": null,
+    "mean": 43477.9,
+    "median": null,
+    "name": "Teachers of English as a foreign language",
+    "p25": null,
+    "p75": null
+   },
+   "2319": {
+    "jobsThousand": 20.0,
+    "mean": 38269.8,
+    "median": 35289.9,
+    "name": "Teaching professionals n.e.c.",
+    "p25": 28906.7,
+    "p75": 46831.6
+   },
+   "2321": {
+    "jobsThousand": 49.0,
+    "mean": 78754.6,
+    "median": 73110.4,
+    "name": "Head teachers and principals",
+    "p25": 61538.1,
+    "p75": 88718.6
+   },
+   "2322": {
+    "jobsThousand": 42.0,
+    "mean": 53808.5,
+    "median": 48632.9,
+    "name": "Education managers",
+    "p25": 36890.4,
+    "p75": 62683.6
+   },
+   "2323": {
+    "jobsThousand": 16.0,
+    "mean": 50855.4,
+    "median": 46994.4,
+    "name": "Education advisers and school inspectors",
+    "p25": 39433.5,
+    "p75": 59258.5
+   },
+   "2324": {
+    "jobsThousand": 20.0,
+    "mean": 34295.3,
+    "median": 33136.4,
+    "name": "Early education and childcare services managers",
+    "p25": 28618.6,
+    "p75": 39426.4
+   },
+   "2329": {
+    "jobsThousand": 19.0,
+    "mean": 44935.0,
+    "median": 37646.4,
+    "name": "Other educational professionals n.e.c",
+    "p25": 29928.9,
+    "p75": null
+   },
+   "2411": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": 55412.4,
+    "name": "Barristers and judges",
+    "p25": 30425.2,
+    "p75": null
+   },
+   "2412": {
+    "jobsThousand": 108.0,
+    "mean": 74738.3,
+    "median": 57197.9,
+    "name": "Solicitors and lawyers",
+    "p25": 41653.8,
+    "p75": 80733.7
+   },
+   "2419": {
+    "jobsThousand": 67.0,
+    "mean": 77862.9,
+    "median": 40000.0,
+    "name": "Legal professionals n.e.c.",
+    "p25": 28116.1,
+    "p75": null
+   },
+   "2421": {
+    "jobsThousand": 57.0,
+    "mean": 54781.8,
+    "median": 50744.7,
+    "name": "Chartered and certified accountants",
+    "p25": 36209.6,
+    "p75": 68619.2
+   },
+   "2422": {
+    "jobsThousand": 183.0,
+    "mean": 71474.5,
+    "median": 53939.5,
+    "name": "Finance and investment analysts and advisers",
+    "p25": 39666.2,
+    "p75": 75790.4
+   },
+   "2423": {
+    "jobsThousand": 23.0,
+    "mean": 62123.2,
+    "median": 50355.2,
+    "name": "Taxation experts",
+    "p25": 35814.3,
+    "p75": null
+   },
+   "2431": {
+    "jobsThousand": 208.0,
+    "mean": 66163.3,
+    "median": 56203.0,
+    "name": "Management consultants and business analysts",
+    "p25": 42734.2,
+    "p75": 74276.5
+   },
+   "2432": {
+    "jobsThousand": 102.0,
+    "mean": 62462.9,
+    "median": 55215.3,
+    "name": "Marketing and commercial managers",
+    "p25": 40907.6,
+    "p75": 72159.8
+   },
+   "2433": {
+    "jobsThousand": 50.0,
+    "mean": 69736.3,
+    "median": 60263.1,
+    "name": "Actuaries, economists and statisticians",
+    "p25": 45004.3,
+    "p75": 81466.8
+   },
+   "2434": {
+    "jobsThousand": 83.0,
+    "mean": 58349.2,
+    "median": 42561.4,
+    "name": "Business and related research professionals",
+    "p25": 35746.7,
+    "p75": 52668.6
+   },
+   "2435": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Professional/Chartered company secretaries",
+    "p25": null,
+    "p75": null
+   },
+   "2439": {
+    "jobsThousand": 86.0,
+    "mean": 59802.3,
+    "median": 58846.7,
+    "name": "Business, research and administrative professionals n.e.c.",
+    "p25": 46495.8,
+    "p75": 70516.4
+   },
+   "2440": {
+    "jobsThousand": 283.0,
+    "mean": 74796.3,
+    "median": 63046.4,
+    "name": "Business and financial project management professionals",
+    "p25": 48091.7,
+    "p75": 83712.3
+   },
+   "2451": {
+    "jobsThousand": 25.0,
+    "mean": 52664.8,
+    "median": 47664.8,
+    "name": "Architects",
+    "p25": 38387.3,
+    "p75": null
+   },
+   "2452": {
+    "jobsThousand": 20.0,
+    "mean": 45427.3,
+    "median": 43306.9,
+    "name": "Chartered architectural technologists, planning officers and consultants",
+    "p25": 33742.1,
+    "p75": 52377.5
+   },
+   "2453": {
+    "jobsThousand": 43.0,
+    "mean": 55243.3,
+    "median": 52491.9,
+    "name": "Quantity surveyors",
+    "p25": 37701.8,
+    "p75": 68981.5
+   },
+   "2454": {
+    "jobsThousand": 55.0,
+    "mean": 51593.7,
+    "median": 48087.2,
+    "name": "Chartered surveyors",
+    "p25": 37641.7,
+    "p75": 62085.4
+   },
+   "2455": {
+    "jobsThousand": 30.0,
+    "mean": 54598.3,
+    "median": 49318.6,
+    "name": "Construction project managers and related professionals",
+    "p25": 37073.8,
+    "p75": null
+   },
+   "2461": {
+    "jobsThousand": 86.0,
+    "mean": 45569.5,
+    "median": 45911.7,
+    "name": "Social workers",
+    "p25": 39677.1,
+    "p75": 51478.5
+   },
+   "2462": {
+    "jobsThousand": null,
+    "mean": 45861.8,
+    "median": null,
+    "name": "Probation officers",
+    "p25": null,
+    "p75": null
+   },
+   "2463": {
+    "jobsThousand": 29.0,
+    "mean": 35316.2,
+    "median": 32568.6,
+    "name": "Clergy",
+    "p25": 31132.1,
+    "p75": 40318.7
+   },
+   "2464": {
+    "jobsThousand": null,
+    "mean": 36367.6,
+    "median": null,
+    "name": "Youth work professionals",
+    "p25": null,
+    "p75": null
+   },
+   "2469": {
+    "jobsThousand": 12.0,
+    "mean": 45950.9,
+    "median": 45656.1,
+    "name": "Welfare professionals n.e.c.",
+    "p25": 30347.8,
+    "p75": null
+   },
+   "2471": {
+    "jobsThousand": 8.0,
+    "mean": 43793.7,
+    "median": 38857.0,
+    "name": "Librarians",
+    "p25": 31709.8,
+    "p75": null
+   },
+   "2472": {
+    "jobsThousand": 8.0,
+    "mean": 38777.3,
+    "median": 37999.6,
+    "name": "Archivists and curators",
+    "p25": 31749.0,
+    "p75": null
+   },
+   "2481": {
+    "jobsThousand": 45.0,
+    "mean": 50176.2,
+    "median": 45127.0,
+    "name": "Quality control and planning engineers",
+    "p25": 36505.9,
+    "p75": 57640.2
+   },
+   "2482": {
+    "jobsThousand": 133.0,
+    "mean": 59950.9,
+    "median": 52072.9,
+    "name": "Quality assurance and regulatory professionals",
+    "p25": 40049.9,
+    "p75": 68583.3
+   },
+   "2483": {
+    "jobsThousand": 10.0,
+    "mean": 48028.9,
+    "median": 44906.5,
+    "name": "Environmental health professionals",
+    "p25": 38816.0,
+    "p75": null
+   },
+   "2491": {
+    "jobsThousand": 23.0,
+    "mean": 55511.9,
+    "median": 44792.4,
+    "name": "Newspaper and periodical editors",
+    "p25": 36289.0,
+    "p75": null
+   },
+   "2492": {
+    "jobsThousand": 14.0,
+    "mean": 51469.8,
+    "median": 48153.4,
+    "name": "Newspaper and periodical journalists and reporters",
+    "p25": 36247.2,
+    "p75": null
+   },
+   "2493": {
+    "jobsThousand": 36.0,
+    "mean": 43327.6,
+    "median": 40042.7,
+    "name": "Public relations professionals",
+    "p25": 32259.8,
+    "p75": 49619.7
+   },
+   "2494": {
+    "jobsThousand": 30.0,
+    "mean": 57580.5,
+    "median": 50121.1,
+    "name": "Advertising accounts managers and creative directors",
+    "p25": 40557.6,
+    "p75": 68790.5
+   },
+   "3111": {
+    "jobsThousand": 43.0,
+    "mean": 32913.3,
+    "median": 29333.8,
+    "name": "Laboratory technicians",
+    "p25": 26031.3,
+    "p75": 36454.3
+   },
+   "3112": {
+    "jobsThousand": 14.0,
+    "mean": 44008.2,
+    "median": 37625.3,
+    "name": "Electrical and electronics technicians",
+    "p25": 31761.5,
+    "p75": null
+   },
+   "3113": {
+    "jobsThousand": 73.0,
+    "mean": 48657.5,
+    "median": 45867.3,
+    "name": "Engineering technicians",
+    "p25": 35265.0,
+    "p75": 57765.3
+   },
+   "3114": {
+    "jobsThousand": 10.0,
+    "mean": 39070.5,
+    "median": 36360.2,
+    "name": "Building and civil engineering technicians",
+    "p25": 30133.3,
+    "p75": null
+   },
+   "3115": {
+    "jobsThousand": 43.0,
+    "mean": 40405.8,
+    "median": 36966.9,
+    "name": "Quality assurance technicians",
+    "p25": 30534.4,
+    "p75": 46209.5
+   },
+   "3116": {
+    "jobsThousand": 52.0,
+    "mean": 41165.8,
+    "median": 37290.1,
+    "name": "Planning, process and production technicians",
+    "p25": 30115.7,
+    "p75": 47589.4
+   },
+   "3119": {
+    "jobsThousand": 115.0,
+    "mean": 40534.8,
+    "median": 36630.2,
+    "name": "Science, engineering and production technicians n.e.c.",
+    "p25": 30135.6,
+    "p75": 47559.8
+   },
+   "3120": {
+    "jobsThousand": 37.0,
+    "mean": 38425.7,
+    "median": 35470.6,
+    "name": "CAD, drawing and architectural technicians",
+    "p25": 29320.1,
+    "p75": 43797.4
+   },
+   "3131": {
+    "jobsThousand": 62.0,
+    "mean": 42935.0,
+    "median": 38188.9,
+    "name": "IT operations technicians",
+    "p25": 30762.4,
+    "p75": 48947.1
+   },
+   "3132": {
+    "jobsThousand": 125.0,
+    "mean": 39395.7,
+    "median": 36320.0,
+    "name": "IT user support technicians",
+    "p25": 29908.2,
+    "p75": 45063.4
+   },
+   "3133": {
+    "jobsThousand": 32.0,
+    "mean": 48652.1,
+    "median": 40997.9,
+    "name": "Database administrators and web content technicians",
+    "p25": 33641.1,
+    "p75": 53600.7
+   },
+   "3211": {
+    "jobsThousand": null,
+    "mean": 32156.9,
+    "median": 30713.2,
+    "name": "Dispensing opticians",
+    "p25": null,
+    "p75": null
+   },
+   "3212": {
+    "jobsThousand": 18.0,
+    "mean": 32693.9,
+    "median": 30967.0,
+    "name": "Pharmaceutical technicians",
+    "p25": 27368.9,
+    "p75": 37776.5
+   },
+   "3213": {
+    "jobsThousand": 24.0,
+    "mean": 34455.0,
+    "median": 30808.0,
+    "name": "Medical and dental technicians",
+    "p25": 27804.8,
+    "p75": 40848.2
+   },
+   "3214": {
+    "jobsThousand": null,
+    "mean": 27809.3,
+    "median": null,
+    "name": "Complementary health associate professionals",
+    "p25": null,
+    "p75": null
+   },
+   "3219": {
+    "jobsThousand": null,
+    "mean": 33464.4,
+    "median": 31447.0,
+    "name": "Health associate professionals n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "3221": {
+    "jobsThousand": 57.0,
+    "mean": 35109.5,
+    "median": 33851.5,
+    "name": "Youth and community workers",
+    "p25": 28854.4,
+    "p75": 39707.7
+   },
+   "3222": {
+    "jobsThousand": 38.0,
+    "mean": 35165.3,
+    "median": 32546.0,
+    "name": "Child and early years officers",
+    "p25": 28436.5,
+    "p75": 37969.8
+   },
+   "3223": {
+    "jobsThousand": 40.0,
+    "mean": 35260.7,
+    "median": 34432.4,
+    "name": "Housing officers",
+    "p25": 29951.3,
+    "p75": 40008.7
+   },
+   "3224": {
+    "jobsThousand": 11.0,
+    "mean": 36810.0,
+    "median": 31420.7,
+    "name": "Counsellors",
+    "p25": 27258.4,
+    "p75": null
+   },
+   "3229": {
+    "jobsThousand": 98.0,
+    "mean": 32307.1,
+    "median": 31264.8,
+    "name": "Welfare and housing associate professionals n.e.c.",
+    "p25": 27061.2,
+    "p75": 36618.1
+   },
+   "3231": {
+    "jobsThousand": 20.0,
+    "mean": 25913.1,
+    "median": 26026.4,
+    "name": "Higher level teaching assistants",
+    "p25": 22597.7,
+    "p75": 29950.9
+   },
+   "3232": {
+    "jobsThousand": 68.0,
+    "mean": 25949.9,
+    "median": 25060.1,
+    "name": "Early education and childcare practitioners",
+    "p25": 21297.2,
+    "p75": 28120.8
+   },
+   "3240": {
+    "jobsThousand": 13.0,
+    "mean": 30809.7,
+    "median": 30192.1,
+    "name": "Veterinary nurses",
+    "p25": 26587.4,
+    "p75": 33896.8
+   },
+   "3311": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Non-commissioned officers and other ranks",
+    "p25": null,
+    "p75": null
+   },
+   "3312": {
+    "jobsThousand": 225.0,
+    "mean": 52607.1,
+    "median": 52568.8,
+    "name": "Police officers (sergeant and below)",
+    "p25": 42411.5,
+    "p75": 60591.2
+   },
+   "3313": {
+    "jobsThousand": 41.0,
+    "mean": 46326.4,
+    "median": 44844.1,
+    "name": "Fire service officers (watch manager and below)",
+    "p25": 39295.5,
+    "p75": 51397.2
+   },
+   "3314": {
+    "jobsThousand": 11.0,
+    "mean": 42943.4,
+    "median": 41014.7,
+    "name": "Prison service officers (below principal officer)",
+    "p25": 33678.7,
+    "p75": null
+   },
+   "3319": {
+    "jobsThousand": 36.0,
+    "mean": 50176.9,
+    "median": 44940.3,
+    "name": "Protective service associate professionals n.e.c.",
+    "p25": 35086.0,
+    "p75": 55610.6
+   },
+   "3411": {
+    "jobsThousand": null,
+    "mean": 40992.2,
+    "median": 40717.9,
+    "name": "Artists",
+    "p25": null,
+    "p75": null
+   },
+   "3412": {
+    "jobsThousand": 17.0,
+    "mean": 50582.1,
+    "median": 41250.3,
+    "name": "Authors, writers and translators",
+    "p25": 33583.5,
+    "p75": null
+   },
+   "3413": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Actors, entertainers and presenters",
+    "p25": null,
+    "p75": null
+   },
+   "3414": {
+    "jobsThousand": null,
+    "mean": 43881.2,
+    "median": null,
+    "name": "Dancers and choreographers",
+    "p25": null,
+    "p75": null
+   },
+   "3415": {
+    "jobsThousand": null,
+    "mean": 40167.0,
+    "median": null,
+    "name": "Musicians",
+    "p25": null,
+    "p75": null
+   },
+   "3416": {
+    "jobsThousand": 22.0,
+    "mean": 49832.8,
+    "median": 41983.7,
+    "name": "Arts officers, producers and directors",
+    "p25": 35076.0,
+    "p75": 54178.3
+   },
+   "3417": {
+    "jobsThousand": 20.0,
+    "mean": 37310.2,
+    "median": 34261.1,
+    "name": "Photographers, audio-visual and broadcasting equipment operators",
+    "p25": 29604.0,
+    "p75": 41583.9
+   },
+   "3421": {
+    "jobsThousand": 14.0,
+    "mean": 44979.1,
+    "median": 38947.0,
+    "name": "Interior designers",
+    "p25": 30000.0,
+    "p75": null
+   },
+   "3422": {
+    "jobsThousand": null,
+    "mean": 36838.1,
+    "median": null,
+    "name": "Clothing, fashion and accessories designers",
+    "p25": null,
+    "p75": null
+   },
+   "3429": {
+    "jobsThousand": 17.0,
+    "mean": 60289.5,
+    "median": 43850.4,
+    "name": "Design occupations n.e.c.",
+    "p25": 34995.9,
+    "p75": null
+   },
+   "3431": {
+    "jobsThousand": 7.0,
+    "mean": null,
+    "median": null,
+    "name": "Sports players",
+    "p25": null,
+    "p75": null
+   },
+   "3432": {
+    "jobsThousand": 20.0,
+    "mean": 38679.4,
+    "median": 29433.7,
+    "name": "Sports coaches, instructors and officials",
+    "p25": 24841.8,
+    "p75": 35225.3
+   },
+   "3433": {
+    "jobsThousand": 7.0,
+    "mean": 29801.1,
+    "median": 29052.8,
+    "name": "Fitness and wellbeing instructors",
+    "p25": 24622.1,
+    "p75": null
+   },
+   "3511": {
+    "jobsThousand": 7.0,
+    "mean": 111594.5,
+    "median": null,
+    "name": "Aircraft pilots and air traffic controllers",
+    "p25": 73170.6,
+    "p75": null
+   },
+   "3512": {
+    "jobsThousand": null,
+    "mean": 62478.7,
+    "median": 57956.4,
+    "name": "Ship and hovercraft officers",
+    "p25": null,
+    "p75": null
+   },
+   "3520": {
+    "jobsThousand": 33.0,
+    "mean": 50459.1,
+    "median": 37147.9,
+    "name": "Legal associate professionals",
+    "p25": 28387.2,
+    "p75": null
+   },
+   "3531": {
+    "jobsThousand": 18.0,
+    "mean": null,
+    "median": null,
+    "name": "Brokers",
+    "p25": 42198.5,
+    "p75": null
+   },
+   "3532": {
+    "jobsThousand": 23.0,
+    "mean": 77989.4,
+    "median": 51226.4,
+    "name": "Insurance underwriters",
+    "p25": 36187.2,
+    "p75": null
+   },
+   "3533": {
+    "jobsThousand": 32.0,
+    "mean": 66752.2,
+    "median": 60754.9,
+    "name": "Financial and accounting technicians",
+    "p25": 36537.1,
+    "p75": 84769.9
+   },
+   "3534": {
+    "jobsThousand": 109.0,
+    "mean": 67521.5,
+    "median": 49830.3,
+    "name": "Financial accounts managers",
+    "p25": 37791.8,
+    "p75": 70763.6
+   },
+   "3541": {
+    "jobsThousand": 44.0,
+    "mean": 49128.6,
+    "median": 41372.1,
+    "name": "Estimators, valuers and assessors",
+    "p25": 33517.8,
+    "p75": 54762.6
+   },
+   "3542": {
+    "jobsThousand": null,
+    "mean": 39792.2,
+    "median": 33488.7,
+    "name": "Importers and exporters",
+    "p25": null,
+    "p75": null
+   },
+   "3543": {
+    "jobsThousand": 64.0,
+    "mean": 39237.7,
+    "median": 36739.8,
+    "name": "Project support officers",
+    "p25": 29880.4,
+    "p75": 44340.0
+   },
+   "3544": {
+    "jobsThousand": 69.0,
+    "mean": 48474.7,
+    "median": 41246.8,
+    "name": "Data analysts",
+    "p25": 34078.5,
+    "p75": 50448.0
+   },
+   "3549": {
+    "jobsThousand": 83.0,
+    "mean": 47936.0,
+    "median": 39006.6,
+    "name": "Business associate professionals n.e.c.",
+    "p25": 31000.2,
+    "p75": 53223.9
+   },
+   "3551": {
+    "jobsThousand": 53.0,
+    "mean": 43729.6,
+    "median": 39405.4,
+    "name": "Buyers and procurement officers",
+    "p25": 32425.7,
+    "p75": 49181.9
+   },
+   "3552": {
+    "jobsThousand": 146.0,
+    "mean": 50661.8,
+    "median": 41693.6,
+    "name": "Business sales executives",
+    "p25": 32358.9,
+    "p75": 55620.2
+   },
+   "3553": {
+    "jobsThousand": 12.0,
+    "mean": 40351.6,
+    "median": 34205.2,
+    "name": "Merchandisers",
+    "p25": 29285.4,
+    "p75": null
+   },
+   "3554": {
+    "jobsThousand": 108.0,
+    "mean": 44118.6,
+    "median": 35000.0,
+    "name": "Marketing associate professionals",
+    "p25": 29000.0,
+    "p75": 45317.1
+   },
+   "3555": {
+    "jobsThousand": 17.0,
+    "mean": 36071.7,
+    "median": 31946.5,
+    "name": "Estate agents and auctioneers",
+    "p25": 27072.8,
+    "p75": 41973.8
+   },
+   "3556": {
+    "jobsThousand": 374.0,
+    "mean": 67844.3,
+    "median": 58743.1,
+    "name": "Sales accounts and business development managers",
+    "p25": 44138.9,
+    "p75": 80982.3
+   },
+   "3557": {
+    "jobsThousand": 34.0,
+    "mean": 38182.6,
+    "median": 33986.6,
+    "name": "Events managers and organisers",
+    "p25": 28303.2,
+    "p75": 42283.7
+   },
+   "3560": {
+    "jobsThousand": 83.0,
+    "mean": 43442.2,
+    "median": 41534.2,
+    "name": "Public services associate professionals",
+    "p25": 36344.7,
+    "p75": 48432.8
+   },
+   "3571": {
+    "jobsThousand": 124.0,
+    "mean": 42101.3,
+    "median": 36612.2,
+    "name": "Human resources and industrial relations officers",
+    "p25": 30291.8,
+    "p75": 46621.2
+   },
+   "3572": {
+    "jobsThousand": null,
+    "mean": 33844.9,
+    "median": 32890.9,
+    "name": "Careers advisers and vocational guidance specialists",
+    "p25": null,
+    "p75": null
+   },
+   "3573": {
+    "jobsThousand": null,
+    "mean": 38784.8,
+    "median": 37439.8,
+    "name": "Information technology trainers",
+    "p25": null,
+    "p75": null
+   },
+   "3574": {
+    "jobsThousand": 97.0,
+    "mean": 40674.0,
+    "median": 38379.8,
+    "name": "Other vocational and industrial trainers",
+    "p25": 30342.1,
+    "p75": 47576.2
+   },
+   "3581": {
+    "jobsThousand": 19.0,
+    "mean": 43104.9,
+    "median": 40174.8,
+    "name": "Inspectors of standards and regulations",
+    "p25": 33348.5,
+    "p75": 48603.8
+   },
+   "3582": {
+    "jobsThousand": 58.0,
+    "mean": 50969.4,
+    "median": 48105.3,
+    "name": "Health and safety managers and officers",
+    "p25": null,
+    "p75": 58914.4
+   },
+   "4111": {
+    "jobsThousand": 171.0,
+    "mean": 35281.5,
+    "median": 32551.6,
+    "name": "National government administrative occupations",
+    "p25": 29940.1,
+    "p75": 39286.6
+   },
+   "4112": {
+    "jobsThousand": 40.0,
+    "mean": 33373.0,
+    "median": 32063.8,
+    "name": "Local government administrative occupations",
+    "p25": 27209.0,
+    "p75": 38075.1
+   },
+   "4113": {
+    "jobsThousand": 6.0,
+    "mean": 33012.3,
+    "median": 29431.0,
+    "name": "Officers of non-governmental organisations",
+    "p25": 25379.9,
+    "p75": null
+   },
+   "4121": {
+    "jobsThousand": 16.0,
+    "mean": 33612.1,
+    "median": 30132.3,
+    "name": "Credit controllers",
+    "p25": 27228.4,
+    "p75": 35823.8
+   },
+   "4122": {
+    "jobsThousand": 160.0,
+    "mean": 36482.9,
+    "median": 32597.9,
+    "name": "Book-keepers, payroll managers and wages clerks",
+    "p25": 28277.0,
+    "p75": 42055.5
+   },
+   "4123": {
+    "jobsThousand": 54.0,
+    "mean": 35290.3,
+    "median": 32584.9,
+    "name": "Bank and post office clerks",
+    "p25": 28238.2,
+    "p75": 40044.0
+   },
+   "4124": {
+    "jobsThousand": 18.0,
+    "mean": 35263.7,
+    "median": 33423.1,
+    "name": "Finance officers",
+    "p25": 28404.1,
+    "p75": 38609.5
+   },
+   "4129": {
+    "jobsThousand": 62.0,
+    "mean": 32258.1,
+    "median": 29613.5,
+    "name": "Financial administrative occupations n.e.c.",
+    "p25": 26201.4,
+    "p75": 35339.8
+   },
+   "4131": {
+    "jobsThousand": 90.0,
+    "mean": 31486.7,
+    "median": 29679.1,
+    "name": "Records clerks and assistants",
+    "p25": 25877.8,
+    "p75": 35598.2
+   },
+   "4132": {
+    "jobsThousand": 29.0,
+    "mean": 32858.4,
+    "median": 30957.2,
+    "name": "Pensions and insurance clerks and assistants",
+    "p25": 27014.6,
+    "p75": 36421.9
+   },
+   "4133": {
+    "jobsThousand": 56.0,
+    "mean": 34502.6,
+    "median": 31956.4,
+    "name": "Stock control clerks and assistants",
+    "p25": 28357.9,
+    "p75": 37865.9
+   },
+   "4134": {
+    "jobsThousand": 52.0,
+    "mean": 37188.1,
+    "median": 35617.6,
+    "name": "Transport and distribution clerks and assistants",
+    "p25": 28807.6,
+    "p75": 42613.9
+   },
+   "4135": {
+    "jobsThousand": 8.0,
+    "mean": 30729.5,
+    "median": 29940.1,
+    "name": "Library clerks and assistants",
+    "p25": 26539.3,
+    "p75": null
+   },
+   "4136": {
+    "jobsThousand": 15.0,
+    "mean": 30379.4,
+    "median": 28635.3,
+    "name": "Human resources administrative occupations",
+    "p25": 25549.9,
+    "p75": 32426.0
+   },
+   "4141": {
+    "jobsThousand": 143.0,
+    "mean": 43185.9,
+    "median": 39221.4,
+    "name": "Office managers",
+    "p25": 31890.6,
+    "p75": 51423.9
+   },
+   "4142": {
+    "jobsThousand": 47.0,
+    "mean": 38242.0,
+    "median": 36035.9,
+    "name": "Office supervisors",
+    "p25": 30900.2,
+    "p75": 43314.7
+   },
+   "4143": {
+    "jobsThousand": 52.0,
+    "mean": 44344.5,
+    "median": 42096.7,
+    "name": "Customer service managers",
+    "p25": 32937.9,
+    "p75": 53447.3
+   },
+   "4151": {
+    "jobsThousand": 35.0,
+    "mean": 31759.8,
+    "median": 29894.4,
+    "name": "Sales administrators",
+    "p25": 26284.2,
+    "p75": 35754.0
+   },
+   "4152": {
+    "jobsThousand": 12.0,
+    "mean": 32218.0,
+    "median": 30162.0,
+    "name": "Data entry administrators",
+    "p25": 26841.7,
+    "p75": 36518.3
+   },
+   "4159": {
+    "jobsThousand": 333.0,
+    "mean": 31800.1,
+    "median": 29802.7,
+    "name": "Other administrative occupations n.e.c.",
+    "p25": 25846.0,
+    "p75": 36199.6
+   },
+   "4211": {
+    "jobsThousand": 26.0,
+    "mean": 28169.9,
+    "median": 27461.9,
+    "name": "Medical secretaries",
+    "p25": 25181.7,
+    "p75": 30593.3
+   },
+   "4212": {
+    "jobsThousand": 15.0,
+    "mean": 30394.6,
+    "median": 27824.0,
+    "name": "Legal secretaries",
+    "p25": 24736.6,
+    "p75": 33983.6
+   },
+   "4213": {
+    "jobsThousand": 11.0,
+    "mean": 28578.3,
+    "median": 28245.0,
+    "name": "School secretaries",
+    "p25": 24480.6,
+    "p75": 32874.2
+   },
+   "4214": {
+    "jobsThousand": null,
+    "mean": 45354.5,
+    "median": 37008.1,
+    "name": "Company secretaries and administrators",
+    "p25": null,
+    "p75": null
+   },
+   "4215": {
+    "jobsThousand": 74.0,
+    "mean": 40206.9,
+    "median": 36929.2,
+    "name": "Personal assistants and other secretaries",
+    "p25": 29561.1,
+    "p75": 48002.1
+   },
+   "4216": {
+    "jobsThousand": 72.0,
+    "mean": 26935.7,
+    "median": 25865.2,
+    "name": "Receptionists",
+    "p25": 23228.8,
+    "p75": 30077.3
+   },
+   "4217": {
+    "jobsThousand": null,
+    "mean": 29193.7,
+    "median": 27419.0,
+    "name": "Typists and related keyboard occupations",
+    "p25": null,
+    "p75": null
+   },
+   "5111": {
+    "jobsThousand": null,
+    "mean": 36404.5,
+    "median": 36312.4,
+    "name": "Farmers",
+    "p25": null,
+    "p75": null
+   },
+   "5112": {
+    "jobsThousand": null,
+    "mean": 29891.4,
+    "median": 27893.0,
+    "name": "Horticultural trades",
+    "p25": null,
+    "p75": null
+   },
+   "5113": {
+    "jobsThousand": 27.0,
+    "mean": 30467.0,
+    "median": 29589.3,
+    "name": "Gardeners and landscape gardeners",
+    "p25": 26724.6,
+    "p75": 33231.3
+   },
+   "5114": {
+    "jobsThousand": 35.0,
+    "mean": 30205.2,
+    "median": 28799.7,
+    "name": "Groundsmen and greenkeepers",
+    "p25": 26221.7,
+    "p75": 32856.7
+   },
+   "5119": {
+    "jobsThousand": 14.0,
+    "mean": 32075.6,
+    "median": 30167.4,
+    "name": "Agricultural and fishing trades n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "5211": {
+    "jobsThousand": 7.0,
+    "mean": 35103.8,
+    "median": 34652.9,
+    "name": "Sheet metal workers",
+    "p25": 28076.7,
+    "p75": null
+   },
+   "5212": {
+    "jobsThousand": null,
+    "mean": 39676.3,
+    "median": 35378.8,
+    "name": "Metal plate workers, smiths, moulders and related occupations",
+    "p25": null,
+    "p75": null
+   },
+   "5213": {
+    "jobsThousand": 35.0,
+    "mean": 37367.4,
+    "median": 35976.8,
+    "name": "Welding trades",
+    "p25": 30040.3,
+    "p75": 42629.5
+   },
+   "5214": {
+    "jobsThousand": null,
+    "mean": 44362.2,
+    "median": 42936.7,
+    "name": "Pipe fitters",
+    "p25": null,
+    "p75": null
+   },
+   "5221": {
+    "jobsThousand": 45.0,
+    "mean": 38194.4,
+    "median": 36342.0,
+    "name": "Metal machining setters and setter-operators",
+    "p25": 30413.5,
+    "p75": 43413.4
+   },
+   "5222": {
+    "jobsThousand": null,
+    "mean": 44632.2,
+    "median": null,
+    "name": "Tool makers, tool fitters and markers-out",
+    "p25": null,
+    "p75": null
+   },
+   "5223": {
+    "jobsThousand": 201.0,
+    "mean": 44391.1,
+    "median": 41942.5,
+    "name": "Metal working production and maintenance fitters",
+    "p25": 32443.4,
+    "p75": 53825.7
+   },
+   "5224": {
+    "jobsThousand": 10.0,
+    "mean": 47491.0,
+    "median": 39892.5,
+    "name": "Precision instrument makers and repairers",
+    "p25": 32219.0,
+    "p75": null
+   },
+   "5225": {
+    "jobsThousand": 7.0,
+    "mean": 44717.0,
+    "median": 42198.5,
+    "name": "Air-conditioning and refrigeration installers and repairers",
+    "p25": 35633.3,
+    "p75": null
+   },
+   "5231": {
+    "jobsThousand": 102.0,
+    "mean": 40051.6,
+    "median": 38041.7,
+    "name": "Vehicle technicians, mechanics and electricians",
+    "p25": 31203.3,
+    "p75": 47424.4
+   },
+   "5232": {
+    "jobsThousand": 16.0,
+    "mean": 38765.2,
+    "median": 36189.1,
+    "name": "Vehicle body builders and repairers",
+    "p25": 31739.3,
+    "p75": 44384.9
+   },
+   "5233": {
+    "jobsThousand": 6.0,
+    "mean": 40798.0,
+    "median": 37324.8,
+    "name": "Vehicle paint technicians",
+    "p25": 33190.4,
+    "p75": null
+   },
+   "5234": {
+    "jobsThousand": 9.0,
+    "mean": 52951.4,
+    "median": 48965.1,
+    "name": "Aircraft maintenance and related trades",
+    "p25": 39219.3,
+    "p75": null
+   },
+   "5235": {
+    "jobsThousand": null,
+    "mean": 36571.3,
+    "median": 34008.5,
+    "name": "Boat and ship builders and repairers",
+    "p25": null,
+    "p75": null
+   },
+   "5236": {
+    "jobsThousand": 6.0,
+    "mean": 69773.7,
+    "median": 68372.0,
+    "name": "Rail and rolling stock builders and repairers",
+    "p25": 49728.7,
+    "p75": null
+   },
+   "5241": {
+    "jobsThousand": 95.0,
+    "mean": 42186.3,
+    "median": 40717.1,
+    "name": "Electricians and electrical fitters",
+    "p25": 32273.6,
+    "p75": 50017.5
+   },
+   "5242": {
+    "jobsThousand": 41.0,
+    "mean": 44821.3,
+    "median": 41988.7,
+    "name": "Telecoms and related network installers and repairers",
+    "p25": 37294.4,
+    "p75": 50213.7
+   },
+   "5243": {
+    "jobsThousand": null,
+    "mean": 38435.9,
+    "median": null,
+    "name": "TV, video and audio servicers and repairers",
+    "p25": null,
+    "p75": null
+   },
+   "5244": {
+    "jobsThousand": 11.0,
+    "mean": 42467.1,
+    "median": 38492.0,
+    "name": "Computer system and equipment installers and servicers",
+    "p25": 29671.0,
+    "p75": null
+   },
+   "5245": {
+    "jobsThousand": 8.0,
+    "mean": 40624.4,
+    "median": 39007.3,
+    "name": "Security system installers and repairers",
+    "p25": 32524.3,
+    "p75": null
+   },
+   "5246": {
+    "jobsThousand": 37.0,
+    "mean": 45933.3,
+    "median": 44784.6,
+    "name": "Electrical service and maintenance mechanics and repairers",
+    "p25": 35096.2,
+    "p75": 53008.8
+   },
+   "5249": {
+    "jobsThousand": 24.0,
+    "mean": 54604.6,
+    "median": 49899.9,
+    "name": "Electrical and electronic trades n.e.c.",
+    "p25": 39175.6,
+    "p75": 66558.2
+   },
+   "5250": {
+    "jobsThousand": 62.0,
+    "mean": 49974.1,
+    "median": 47735.3,
+    "name": "Skilled metal, electrical and electronic trades supervisors",
+    "p25": 38816.0,
+    "p75": 57707.7
+   },
+   "5311": {
+    "jobsThousand": null,
+    "mean": 39224.1,
+    "median": null,
+    "name": "Steel erectors",
+    "p25": null,
+    "p75": null
+   },
+   "5312": {
+    "jobsThousand": null,
+    "mean": 32541.4,
+    "median": 31962.2,
+    "name": "Stonemasons and related trades",
+    "p25": null,
+    "p75": null
+   },
+   "5313": {
+    "jobsThousand": 8.0,
+    "mean": 35298.6,
+    "median": 33010.6,
+    "name": "Bricklayers",
+    "p25": 28903.1,
+    "p75": null
+   },
+   "5314": {
+    "jobsThousand": 12.0,
+    "mean": 34084.1,
+    "median": 31960.2,
+    "name": "Roofers, roof tilers and slaters",
+    "p25": 27247.2,
+    "p75": 39971.0
+   },
+   "5315": {
+    "jobsThousand": 51.0,
+    "mean": 40360.4,
+    "median": 39178.9,
+    "name": "Plumbers & heating and ventilating installers and repairers",
+    "p25": 32720.6,
+    "p75": 47095.9
+   },
+   "5316": {
+    "jobsThousand": 54.0,
+    "mean": 37975.1,
+    "median": 35579.0,
+    "name": "Carpenters and joiners",
+    "p25": 29888.4,
+    "p75": 43264.4
+   },
+   "5317": {
+    "jobsThousand": 15.0,
+    "mean": 33647.8,
+    "median": 31652.6,
+    "name": "Glaziers, window fabricators and fitters",
+    "p25": 27083.5,
+    "p75": 39349.7
+   },
+   "5319": {
+    "jobsThousand": 35.0,
+    "mean": 41700.9,
+    "median": 36620.2,
+    "name": "Construction and building trades n.e.c.",
+    "p25": 29961.1,
+    "p75": 46830.5
+   },
+   "5321": {
+    "jobsThousand": 7.0,
+    "mean": 35726.5,
+    "median": 34877.1,
+    "name": "Plasterers",
+    "p25": 31249.1,
+    "p75": null
+   },
+   "5322": {
+    "jobsThousand": 8.0,
+    "mean": 35374.9,
+    "median": 35850.1,
+    "name": "Floorers and wall tilers",
+    "p25": 28356.3,
+    "p75": null
+   },
+   "5323": {
+    "jobsThousand": 18.0,
+    "mean": 32995.7,
+    "median": 32421.0,
+    "name": "Painters and decorators",
+    "p25": 27185.6,
+    "p75": 36821.3
+   },
+   "5330": {
+    "jobsThousand": 44.0,
+    "mean": 47689.7,
+    "median": 45510.2,
+    "name": "Construction and building trades supervisors",
+    "p25": 37742.3,
+    "p75": 55251.9
+   },
+   "5411": {
+    "jobsThousand": null,
+    "mean": 35425.0,
+    "median": 33231.3,
+    "name": "Upholsterers",
+    "p25": null,
+    "p75": null
+   },
+   "5412": {
+    "jobsThousand": null,
+    "mean": 31075.5,
+    "median": 29034.6,
+    "name": "Footwear and leather working trades",
+    "p25": null,
+    "p75": null
+   },
+   "5413": {
+    "jobsThousand": null,
+    "mean": 30820.2,
+    "median": null,
+    "name": "Tailors and dressmakers",
+    "p25": null,
+    "p75": null
+   },
+   "5419": {
+    "jobsThousand": null,
+    "mean": 30825.7,
+    "median": null,
+    "name": "Textiles, garments and related trades n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "5421": {
+    "jobsThousand": null,
+    "mean": 31287.4,
+    "median": null,
+    "name": "Pre-press technicians",
+    "p25": null,
+    "p75": null
+   },
+   "5422": {
+    "jobsThousand": null,
+    "mean": 35002.6,
+    "median": null,
+    "name": "Printers",
+    "p25": null,
+    "p75": null
+   },
+   "5423": {
+    "jobsThousand": null,
+    "mean": 33138.4,
+    "median": 27453.5,
+    "name": "Print finishing and binding workers",
+    "p25": 24376.5,
+    "p75": null
+   },
+   "5431": {
+    "jobsThousand": 19.0,
+    "mean": 31442.5,
+    "median": 30806.1,
+    "name": "Butchers",
+    "p25": 26775.1,
+    "p75": null
+   },
+   "5432": {
+    "jobsThousand": 10.0,
+    "mean": 29764.1,
+    "median": 28767.7,
+    "name": "Bakers and flour confectioners",
+    "p25": 24825.4,
+    "p75": 34447.9
+   },
+   "5433": {
+    "jobsThousand": null,
+    "mean": 28896.2,
+    "median": null,
+    "name": "Fishmongers and poultry dressers",
+    "p25": null,
+    "p75": null
+   },
+   "5434": {
+    "jobsThousand": 90.0,
+    "mean": 34766.2,
+    "median": 33333.5,
+    "name": "Chefs",
+    "p25": 27433.4,
+    "p75": 40165.5
+   },
+   "5435": {
+    "jobsThousand": 19.0,
+    "mean": 27806.0,
+    "median": 26139.8,
+    "name": "Cooks",
+    "p25": 22770.3,
+    "p75": 31156.1
+   },
+   "5436": {
+    "jobsThousand": 34.0,
+    "mean": 32967.0,
+    "median": 31201.2,
+    "name": "Catering and bar managers",
+    "p25": 27284.3,
+    "p75": 38251.9
+   },
+   "5441": {
+    "jobsThousand": null,
+    "mean": 33190.5,
+    "median": 29280.7,
+    "name": "Glass and ceramics makers, decorators and finishers",
+    "p25": null,
+    "p75": null
+   },
+   "5442": {
+    "jobsThousand": 10.0,
+    "mean": 35501.6,
+    "median": 31443.5,
+    "name": "Furniture makers and other craft woodworkers",
+    "p25": 26003.3,
+    "p75": null
+   },
+   "5443": {
+    "jobsThousand": null,
+    "mean": 28390.3,
+    "median": null,
+    "name": "Florists",
+    "p25": null,
+    "p75": null
+   },
+   "5449": {
+    "jobsThousand": 11.0,
+    "mean": 34912.4,
+    "median": 31647.7,
+    "name": "Other skilled trades n.e.c.",
+    "p25": 27165.4,
+    "p75": null
+   },
+   "6111": {
+    "jobsThousand": 44.0,
+    "mean": 25850.7,
+    "median": 25557.7,
+    "name": "Early education and childcare assistants",
+    "p25": 22062.3,
+    "p75": 29321.5
+   },
+   "6112": {
+    "jobsThousand": 101.0,
+    "mean": 22838.0,
+    "median": 22018.1,
+    "name": "Teaching assistants",
+    "p25": 19591.9,
+    "p75": 25720.8
+   },
+   "6113": {
+    "jobsThousand": 54.0,
+    "mean": 23990.6,
+    "median": 22699.4,
+    "name": "Educational support assistants",
+    "p25": 19839.2,
+    "p75": 26806.6
+   },
+   "6114": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Childminders",
+    "p25": null,
+    "p75": null
+   },
+   "6116": {
+    "jobsThousand": null,
+    "mean": 42329.1,
+    "median": 38698.3,
+    "name": "Nannies and au pairs",
+    "p25": null,
+    "p75": null
+   },
+   "6117": {
+    "jobsThousand": null,
+    "mean": 24296.0,
+    "median": 23118.2,
+    "name": "Playworkers",
+    "p25": null,
+    "p75": null
+   },
+   "6121": {
+    "jobsThousand": null,
+    "mean": 33277.3,
+    "median": 31019.8,
+    "name": "Pest control officers",
+    "p25": null,
+    "p75": null
+   },
+   "6129": {
+    "jobsThousand": 17.0,
+    "mean": 27698.8,
+    "median": 26938.7,
+    "name": "Animal care services occupations n.e.c.",
+    "p25": 24726.8,
+    "p75": 30227.1
+   },
+   "6131": {
+    "jobsThousand": 249.0,
+    "mean": 30937.8,
+    "median": 30382.6,
+    "name": "Nursing auxiliaries and assistants",
+    "p25": 26598.0,
+    "p75": 34970.8
+   },
+   "6132": {
+    "jobsThousand": 22.0,
+    "mean": 35052.4,
+    "median": 33549.3,
+    "name": "Ambulance staff (excluding paramedics)",
+    "p25": 28872.0,
+    "p75": 40776.0
+   },
+   "6133": {
+    "jobsThousand": 30.0,
+    "mean": 26679.3,
+    "median": 26922.8,
+    "name": "Dental nurses",
+    "p25": 23273.0,
+    "p75": 30624.0
+   },
+   "6134": {
+    "jobsThousand": 10.0,
+    "mean": 31088.4,
+    "median": 30210.5,
+    "name": "Houseparents and residential wardens",
+    "p25": 26114.9,
+    "p75": 37486.7
+   },
+   "6135": {
+    "jobsThousand": 340.0,
+    "mean": 29128.8,
+    "median": 28737.8,
+    "name": "Care workers and home carers",
+    "p25": 24274.2,
+    "p75": 34110.7
+   },
+   "6136": {
+    "jobsThousand": 71.0,
+    "mean": 31870.7,
+    "median": 31340.9,
+    "name": "Senior care workers",
+    "p25": 27467.7,
+    "p75": 35887.2
+   },
+   "6137": {
+    "jobsThousand": null,
+    "mean": 29540.8,
+    "median": null,
+    "name": "Care escorts",
+    "p25": null,
+    "p75": null
+   },
+   "6138": {
+    "jobsThousand": 11.0,
+    "mean": 33613.5,
+    "median": 31341.7,
+    "name": "Undertakers, mortuary and crematorium assistants",
+    "p25": 27787.3,
+    "p75": null
+   },
+   "6211": {
+    "jobsThousand": 14.0,
+    "mean": 28650.0,
+    "median": 28272.2,
+    "name": "Sports and leisure assistants",
+    "p25": 24990.3,
+    "p75": null
+   },
+   "6212": {
+    "jobsThousand": 14.0,
+    "mean": 32602.0,
+    "median": 29362.1,
+    "name": "Travel agents",
+    "p25": 26100.3,
+    "p75": 36324.2
+   },
+   "6213": {
+    "jobsThousand": 8.0,
+    "mean": 31848.2,
+    "median": 30165.1,
+    "name": "Air travel assistants",
+    "p25": 26728.5,
+    "p75": null
+   },
+   "6214": {
+    "jobsThousand": 18.0,
+    "mean": 50568.9,
+    "median": 49395.4,
+    "name": "Rail travel assistants",
+    "p25": 39146.6,
+    "p75": 57261.6
+   },
+   "6219": {
+    "jobsThousand": null,
+    "mean": 28184.0,
+    "median": 28143.3,
+    "name": "Leisure and travel service occupations n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "6221": {
+    "jobsThousand": 14.0,
+    "mean": 25592.4,
+    "median": 25490.5,
+    "name": "Hairdressers and barbers",
+    "p25": 19935.9,
+    "p75": 29495.1
+   },
+   "6222": {
+    "jobsThousand": 9.0,
+    "mean": 26343.1,
+    "median": 26045.8,
+    "name": "Beauticians and related occupations",
+    "p25": 22594.4,
+    "p75": 28580.5
+   },
+   "6231": {
+    "jobsThousand": 17.0,
+    "mean": 26995.3,
+    "median": 26176.9,
+    "name": "Housekeepers and related occupations",
+    "p25": 23701.9,
+    "p75": 29533.6
+   },
+   "6232": {
+    "jobsThousand": 39.0,
+    "mean": 31071.7,
+    "median": 29482.8,
+    "name": "Caretakers",
+    "p25": 26300.2,
+    "p75": 34411.6
+   },
+   "6240": {
+    "jobsThousand": 34.0,
+    "mean": 32410.6,
+    "median": 30606.7,
+    "name": "Cleaning and housekeeping managers and supervisors",
+    "p25": 26428.2,
+    "p75": 35627.5
+   },
+   "6250": {
+    "jobsThousand": null,
+    "mean": 24245.1,
+    "median": null,
+    "name": "Bed and breakfast and guest house owners and proprietors",
+    "p25": null,
+    "p75": null
+   },
+   "6311": {
+    "jobsThousand": 8.0,
+    "mean": 36177.8,
+    "median": 36181.8,
+    "name": "Police community support officers",
+    "p25": 33834.5,
+    "p75": null
+   },
+   "6312": {
+    "jobsThousand": 10.0,
+    "mean": 30989.5,
+    "median": 29883.7,
+    "name": "Parking and civil enforcement occupations",
+    "p25": 26411.6,
+    "p75": 34427.0
+   },
+   "7111": {
+    "jobsThousand": 214.0,
+    "mean": 27838.6,
+    "median": 26123.6,
+    "name": "Sales and retail assistants",
+    "p25": 23065.9,
+    "p75": 30842.3
+   },
+   "7112": {
+    "jobsThousand": 23.0,
+    "mean": 25662.9,
+    "median": 25013.1,
+    "name": "Retail cashiers and check-out operators",
+    "p25": 21976.4,
+    "p75": 28541.0
+   },
+   "7113": {
+    "jobsThousand": 6.0,
+    "mean": 32598.7,
+    "median": 31308.5,
+    "name": "Telephone salespersons",
+    "p25": 26730.2,
+    "p75": null
+   },
+   "7114": {
+    "jobsThousand": 25.0,
+    "mean": 26571.1,
+    "median": 25380.3,
+    "name": "Pharmacy and optical dispensing assistants",
+    "p25": 23418.0,
+    "p75": 27330.5
+   },
+   "7115": {
+    "jobsThousand": 15.0,
+    "mean": 36455.2,
+    "median": 33907.0,
+    "name": "Vehicle and parts salespersons and advisers",
+    "p25": 29989.8,
+    "p75": 40523.6
+   },
+   "7121": {
+    "jobsThousand": null,
+    "mean": 34720.6,
+    "median": null,
+    "name": "Collector salespersons and credit agents",
+    "p25": null,
+    "p75": null
+   },
+   "7122": {
+    "jobsThousand": 7.0,
+    "mean": 33424.1,
+    "median": 30037.5,
+    "name": "Debt, rent and other cash collectors",
+    "p25": 26926.0,
+    "p75": null
+   },
+   "7123": {
+    "jobsThousand": null,
+    "mean": 33767.1,
+    "median": 29263.8,
+    "name": "Roundspersons and van salespersons",
+    "p25": null,
+    "p75": null
+   },
+   "7124": {
+    "jobsThousand": null,
+    "mean": 33085.6,
+    "median": null,
+    "name": "Market and street traders and assistants",
+    "p25": null,
+    "p75": null
+   },
+   "7125": {
+    "jobsThousand": null,
+    "mean": 32167.3,
+    "median": null,
+    "name": "Visual merchandisers and related occupations",
+    "p25": null,
+    "p75": null
+   },
+   "7129": {
+    "jobsThousand": 16.0,
+    "mean": 36349.5,
+    "median": 33717.8,
+    "name": "Sales related occupations n.e.c.",
+    "p25": 28043.4,
+    "p75": 40816.3
+   },
+   "7131": {
+    "jobsThousand": 5.0,
+    "mean": 41258.7,
+    "median": 35335.1,
+    "name": "Shopkeepers and owners - retail and wholesale",
+    "p25": 29186.4,
+    "p75": null
+   },
+   "7132": {
+    "jobsThousand": 62.0,
+    "mean": 32840.5,
+    "median": 31396.5,
+    "name": "Sales supervisors - retail and wholesale",
+    "p25": 27170.7,
+    "p75": 37630.2
+   },
+   "7211": {
+    "jobsThousand": 35.0,
+    "mean": 29964.9,
+    "median": 28911.7,
+    "name": "Call and contact centre occupations",
+    "p25": 25457.0,
+    "p75": 33916.3
+   },
+   "7212": {
+    "jobsThousand": null,
+    "mean": 34235.6,
+    "median": 33700.6,
+    "name": "Telephonists",
+    "p25": null,
+    "p75": null
+   },
+   "7213": {
+    "jobsThousand": 11.0,
+    "mean": 37292.2,
+    "median": 38695.6,
+    "name": "Communication operators",
+    "p25": 31658.7,
+    "p75": 43402.3
+   },
+   "7214": {
+    "jobsThousand": null,
+    "mean": 27705.7,
+    "median": null,
+    "name": "Market research interviewers",
+    "p25": null,
+    "p75": null
+   },
+   "7219": {
+    "jobsThousand": 171.0,
+    "mean": 30890.4,
+    "median": 28760.8,
+    "name": "Customer service occupations n.e.c.",
+    "p25": 25673.1,
+    "p75": 34165.5
+   },
+   "7220": {
+    "jobsThousand": 15.0,
+    "mean": 39388.5,
+    "median": 36439.6,
+    "name": "Customer service supervisors",
+    "p25": 30903.5,
+    "p75": 44431.8
+   },
+   "8111": {
+    "jobsThousand": 112.0,
+    "mean": 31626.6,
+    "median": 30400.4,
+    "name": "Food, drink and tobacco process operatives",
+    "p25": 26319.0,
+    "p75": 35711.5
+   },
+   "8112": {
+    "jobsThousand": 9.0,
+    "mean": 32580.0,
+    "median": 29313.6,
+    "name": "Textile process operatives",
+    "p25": 25683.3,
+    "p75": null
+   },
+   "8113": {
+    "jobsThousand": 20.0,
+    "mean": 38678.6,
+    "median": 34538.4,
+    "name": "Chemical and related process operatives",
+    "p25": 28214.7,
+    "p75": null
+   },
+   "8114": {
+    "jobsThousand": 11.0,
+    "mean": 34335.2,
+    "median": 32592.2,
+    "name": "Plastics process operatives",
+    "p25": null,
+    "p75": null
+   },
+   "8115": {
+    "jobsThousand": 11.0,
+    "mean": 35179.6,
+    "median": 33385.6,
+    "name": "Metal making and treating process operatives",
+    "p25": 28612.7,
+    "p75": 40407.2
+   },
+   "8119": {
+    "jobsThousand": null,
+    "mean": 35095.9,
+    "median": null,
+    "name": "Process operatives n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "8120": {
+    "jobsThousand": 15.0,
+    "mean": 34921.3,
+    "median": 33118.0,
+    "name": "Metal working machine operatives",
+    "p25": 26889.8,
+    "p75": 41095.7
+   },
+   "8131": {
+    "jobsThousand": 11.0,
+    "mean": 33193.6,
+    "median": 31497.5,
+    "name": "Paper and wood machine operatives",
+    "p25": 27574.6,
+    "p75": 38534.8
+   },
+   "8132": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Mining and quarry workers and related operatives",
+    "p25": null,
+    "p75": null
+   },
+   "8133": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Energy plant operatives",
+    "p25": null,
+    "p75": null
+   },
+   "8134": {
+    "jobsThousand": 12.0,
+    "mean": 39861.4,
+    "median": 39439.7,
+    "name": "Water and sewerage plant operatives",
+    "p25": null,
+    "p75": null
+   },
+   "8135": {
+    "jobsThousand": 9.0,
+    "mean": 32952.3,
+    "median": 29964.6,
+    "name": "Printing machine assistants",
+    "p25": 26899.7,
+    "p75": 36343.9
+   },
+   "8139": {
+    "jobsThousand": 10.0,
+    "mean": 34549.1,
+    "median": null,
+    "name": "Plant and machine operatives n.e.c.",
+    "p25": 27587.2,
+    "p75": null
+   },
+   "8141": {
+    "jobsThousand": 16.0,
+    "mean": 31740.4,
+    "median": 29863.0,
+    "name": "Assemblers (electrical and electronic products)",
+    "p25": 26059.4,
+    "p75": 35333.7
+   },
+   "8142": {
+    "jobsThousand": 47.0,
+    "mean": 35283.0,
+    "median": 33637.2,
+    "name": "Assemblers (vehicles and metal goods)",
+    "p25": 27338.9,
+    "p75": 41624.3
+   },
+   "8143": {
+    "jobsThousand": 32.0,
+    "mean": 36720.8,
+    "median": 33347.6,
+    "name": "Routine inspectors and testers",
+    "p25": 28804.1,
+    "p75": 42202.7
+   },
+   "8144": {
+    "jobsThousand": null,
+    "mean": 33901.1,
+    "median": 32075.4,
+    "name": "Weighers, graders and sorters",
+    "p25": null,
+    "p75": null
+   },
+   "8145": {
+    "jobsThousand": 11.0,
+    "mean": 33738.9,
+    "median": 31823.6,
+    "name": "Tyre, exhaust and windscreen fitters",
+    "p25": 28245.3,
+    "p75": 38508.0
+   },
+   "8146": {
+    "jobsThousand": 9.0,
+    "mean": 26262.3,
+    "median": 25441.9,
+    "name": "Sewing machinists",
+    "p25": 23154.7,
+    "p75": 28463.1
+   },
+   "8149": {
+    "jobsThousand": 40.0,
+    "mean": 32071.0,
+    "median": 30343.4,
+    "name": "Assemblers and routine operatives n.e.c.",
+    "p25": 26528.8,
+    "p75": 35979.8
+   },
+   "8151": {
+    "jobsThousand": 11.0,
+    "mean": 49508.1,
+    "median": 48764.2,
+    "name": "Scaffolders, stagers and riggers",
+    "p25": 37859.2,
+    "p75": 59285.8
+   },
+   "8152": {
+    "jobsThousand": 17.0,
+    "mean": 43586.0,
+    "median": 41450.7,
+    "name": "Road construction operatives",
+    "p25": 34053.2,
+    "p75": 49536.6
+   },
+   "8153": {
+    "jobsThousand": 9.0,
+    "mean": 50889.7,
+    "median": 49009.1,
+    "name": "Rail construction and maintenance operatives",
+    "p25": 41151.5,
+    "p75": 55893.1
+   },
+   "8159": {
+    "jobsThousand": 57.0,
+    "mean": 35719.9,
+    "median": 34006.4,
+    "name": "Construction operatives n.e.c.",
+    "p25": 27924.5,
+    "p75": 41124.2
+   },
+   "8160": {
+    "jobsThousand": 20.0,
+    "mean": 41488.4,
+    "median": 38302.6,
+    "name": "Production, factory and assembly supervisors",
+    "p25": 32039.0,
+    "p75": 49424.0
+   },
+   "8211": {
+    "jobsThousand": 183.0,
+    "mean": 42086.3,
+    "median": 41735.3,
+    "name": "Large goods vehicle drivers",
+    "p25": 34896.3,
+    "p75": 49026.7
+   },
+   "8212": {
+    "jobsThousand": 63.0,
+    "mean": 37500.7,
+    "median": 36488.0,
+    "name": "Bus and coach drivers",
+    "p25": 30965.0,
+    "p75": 44852.6
+   },
+   "8213": {
+    "jobsThousand": null,
+    "mean": 45942.4,
+    "median": 29887.0,
+    "name": "Taxi and cab drivers and chauffeurs",
+    "p25": null,
+    "p75": null
+   },
+   "8214": {
+    "jobsThousand": 85.0,
+    "mean": 31408.3,
+    "median": 29913.9,
+    "name": "Delivery drivers and couriers",
+    "p25": 25898.0,
+    "p75": 35161.0
+   },
+   "8215": {
+    "jobsThousand": null,
+    "mean": 59208.4,
+    "median": null,
+    "name": "Driving instructors",
+    "p25": null,
+    "p75": null
+   },
+   "8219": {
+    "jobsThousand": 65.0,
+    "mean": 35481.3,
+    "median": 32671.8,
+    "name": "Road transport drivers n.e.c.",
+    "p25": 27276.2,
+    "p75": 41546.5
+   },
+   "8221": {
+    "jobsThousand": 6.0,
+    "mean": 53027.3,
+    "median": 49106.1,
+    "name": "Crane drivers",
+    "p25": 41576.3,
+    "p75": null
+   },
+   "8222": {
+    "jobsThousand": 15.0,
+    "mean": 32907.8,
+    "median": 32307.8,
+    "name": "Fork-lift truck drivers",
+    "p25": 27341.5,
+    "p75": 37612.3
+   },
+   "8229": {
+    "jobsThousand": 33.0,
+    "mean": 40664.1,
+    "median": 39460.9,
+    "name": "Mobile machine drivers and operatives n.e.c.",
+    "p25": 31556.7,
+    "p75": 47714.2
+   },
+   "8231": {
+    "jobsThousand": 20.0,
+    "mean": 74750.5,
+    "median": 74375.5,
+    "name": "Train and tram drivers",
+    "p25": 67374.1,
+    "p75": 82880.4
+   },
+   "8232": {
+    "jobsThousand": null,
+    "mean": 46354.8,
+    "median": 44520.3,
+    "name": "Marine and waterways transport operatives",
+    "p25": null,
+    "p75": null
+   },
+   "8233": {
+    "jobsThousand": 10.0,
+    "mean": 37391.4,
+    "median": 34838.6,
+    "name": "Air transport operatives",
+    "p25": 29478.9,
+    "p75": 41803.0
+   },
+   "8234": {
+    "jobsThousand": 13.0,
+    "mean": 61077.0,
+    "median": 58369.9,
+    "name": "Rail transport operatives",
+    "p25": 44193.4,
+    "p75": 75292.4
+   },
+   "8239": {
+    "jobsThousand": 5.0,
+    "mean": 40059.2,
+    "median": 37235.2,
+    "name": "Other drivers and transport operatives n.e.c.",
+    "p25": 28450.6,
+    "p75": null
+   },
+   "9111": {
+    "jobsThousand": 21.0,
+    "mean": 31733.8,
+    "median": 30724.5,
+    "name": "Farm workers",
+    "p25": 25506.5,
+    "p75": 37822.1
+   },
+   "9112": {
+    "jobsThousand": null,
+    "mean": 36193.2,
+    "median": null,
+    "name": "Forestry and related workers",
+    "p25": null,
+    "p75": null
+   },
+   "9119": {
+    "jobsThousand": 11.0,
+    "mean": 28824.4,
+    "median": 27976.0,
+    "name": "Fishing and other elementary agriculture occupations n.e.c.",
+    "p25": 24840.7,
+    "p75": 31948.4
+   },
+   "9121": {
+    "jobsThousand": 11.0,
+    "mean": 41985.5,
+    "median": 42381.1,
+    "name": "Groundworkers",
+    "p25": 31426.8,
+    "p75": 49405.1
+   },
+   "9129": {
+    "jobsThousand": 33.0,
+    "mean": 31425.6,
+    "median": 29223.4,
+    "name": "Elementary construction occupations n.e.c.",
+    "p25": 25236.6,
+    "p75": 36247.1
+   },
+   "9131": {
+    "jobsThousand": 9.0,
+    "mean": 29902.6,
+    "median": 29312.6,
+    "name": "Industrial cleaning process occupations",
+    "p25": 26050.5,
+    "p75": null
+   },
+   "9132": {
+    "jobsThousand": 48.0,
+    "mean": 30117.4,
+    "median": 28522.8,
+    "name": "Packers, bottlers, canners and fillers",
+    "p25": 25526.4,
+    "p75": 33501.2
+   },
+   "9139": {
+    "jobsThousand": 37.0,
+    "mean": 33330.9,
+    "median": 31208.5,
+    "name": "Elementary process plant occupations n.e.c.",
+    "p25": 26632.4,
+    "p75": 37696.4
+   },
+   "9211": {
+    "jobsThousand": 82.0,
+    "mean": 33958.7,
+    "median": 32894.7,
+    "name": "Postal workers, mail sorters and messengers",
+    "p25": 29735.1,
+    "p75": 37735.4
+   },
+   "9219": {
+    "jobsThousand": 10.0,
+    "mean": 30463.5,
+    "median": 28030.8,
+    "name": "Elementary administration occupations n.e.c.",
+    "p25": 24676.6,
+    "p75": 32725.2
+   },
+   "9221": {
+    "jobsThousand": null,
+    "mean": 31575.7,
+    "median": null,
+    "name": "Window cleaners",
+    "p25": null,
+    "p75": null
+   },
+   "9222": {
+    "jobsThousand": 4.0,
+    "mean": 30249.7,
+    "median": 29638.0,
+    "name": "Street cleaners",
+    "p25": 26550.4,
+    "p75": null
+   },
+   "9223": {
+    "jobsThousand": 84.0,
+    "mean": 26305.2,
+    "median": 25732.2,
+    "name": "Cleaners and domestics",
+    "p25": 22766.4,
+    "p75": 29978.6
+   },
+   "9224": {
+    "jobsThousand": 9.0,
+    "mean": 26039.0,
+    "median": 25834.8,
+    "name": "Launderers, dry cleaners and pressers",
+    "p25": 23723.2,
+    "p75": 28886.8
+   },
+   "9225": {
+    "jobsThousand": 17.0,
+    "mean": 31421.2,
+    "median": 29832.4,
+    "name": "Refuse and salvage occupations",
+    "p25": 27335.9,
+    "p75": 33429.4
+   },
+   "9226": {
+    "jobsThousand": 8.0,
+    "mean": 28062.0,
+    "median": 28462.5,
+    "name": "Vehicle valeters and cleaners",
+    "p25": 25935.2,
+    "p75": 30828.8
+   },
+   "9229": {
+    "jobsThousand": null,
+    "mean": 29222.1,
+    "median": 27315.0,
+    "name": "Elementary cleaning occupations n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "9231": {
+    "jobsThousand": 81.0,
+    "mean": 35587.1,
+    "median": 35335.8,
+    "name": "Security guards and related occupations",
+    "p25": 30148.1,
+    "p75": 41040.0
+   },
+   "9232": {
+    "jobsThousand": null,
+    "mean": 26683.7,
+    "median": null,
+    "name": "School midday and crossing patrol occupations",
+    "p25": null,
+    "p75": null
+   },
+   "9233": {
+    "jobsThousand": null,
+    "mean": null,
+    "median": null,
+    "name": "Exam invigilators",
+    "p25": null,
+    "p75": null
+   },
+   "9241": {
+    "jobsThousand": null,
+    "mean": 29066.2,
+    "median": null,
+    "name": "Shelf fillers",
+    "p25": null,
+    "p75": null
+   },
+   "9249": {
+    "jobsThousand": null,
+    "mean": 26342.6,
+    "median": null,
+    "name": "Elementary sales occupations n.e.c.",
+    "p25": null,
+    "p75": null
+   },
+   "9251": {
+    "jobsThousand": 24.0,
+    "mean": 34421.8,
+    "median": 33564.0,
+    "name": "Elementary storage supervisors",
+    "p25": 28974.6,
+    "p75": 38348.4
+   },
+   "9252": {
+    "jobsThousand": 333.0,
+    "mean": 30758.5,
+    "median": 29379.2,
+    "name": "Warehouse operatives",
+    "p25": 26054.3,
+    "p75": 34619.2
+   },
+   "9253": {
+    "jobsThousand": 12.0,
+    "mean": 30838.2,
+    "median": 29488.2,
+    "name": "Delivery operatives",
+    "p25": 25897.8,
+    "p75": 35360.0
+   },
+   "9259": {
+    "jobsThousand": 5.0,
+    "mean": 43417.8,
+    "median": 40869.7,
+    "name": "Elementary storage occupations n.e.c.",
+    "p25": 35182.2,
+    "p75": null
+   },
+   "9261": {
+    "jobsThousand": 30.0,
+    "mean": 28258.2,
+    "median": 26997.7,
+    "name": "Bar and catering supervisors",
+    "p25": 24151.7,
+    "p75": 31322.6
+   },
+   "9262": {
+    "jobsThousand": 4.0,
+    "mean": 30696.0,
+    "median": 28680.9,
+    "name": "Hospital porters",
+    "p25": 26854.2,
+    "p75": null
+   },
+   "9263": {
+    "jobsThousand": 86.0,
+    "mean": 25046.5,
+    "median": 24949.5,
+    "name": "Kitchen and catering assistants",
+    "p25": 20310.7,
+    "p75": 29285.0
+   },
+   "9264": {
+    "jobsThousand": 39.0,
+    "mean": 24411.1,
+    "median": 24646.8,
+    "name": "Waiters and waitresses",
+    "p25": 19954.7,
+    "p75": 29241.3
+   },
+   "9265": {
+    "jobsThousand": 18.0,
+    "mean": 24385.3,
+    "median": 23676.2,
+    "name": "Bar staff",
+    "p25": 19219.6,
+    "p75": 29246.8
+   },
+   "9266": {
+    "jobsThousand": 5.0,
+    "mean": 20342.5,
+    "median": 21375.5,
+    "name": "Coffee shop workers",
+    "p25": null,
+    "p75": null
+   },
+   "9267": {
+    "jobsThousand": null,
+    "mean": 24971.6,
+    "median": 26159.0,
+    "name": "Leisure and theme park attendants",
+    "p25": null,
+    "p75": null
+   },
+   "9269": {
+    "jobsThousand": 6.0,
+    "mean": 26830.7,
+    "median": 26903.5,
+    "name": "Other elementary services occupations n.e.c.",
+    "p25": 23905.4,
+    "p75": null
+   }
+  },
+  "provisional": true,
+  "source": "ONS Annual Survey of Hours and Earnings (ASHE), Table 14.7a",
+  "title": "Table 14 .7a   Annual pay - Gross (£) - For full-time employee jobsa: United Kingdom 2026",
+  "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/occupation4digitsoc2010ashetable14",
+  "year": 2026
+ },
+ "retrieved": "2026-12-09",
+ "ses": {
+  "classification": "ISCO-08 major group (1-digit)",
+  "currency": "EUR",
+  "download": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/earn_ses22_49?format=JSON&lang=EN&sex=T&unit=EUR&indic_se=ERN&nace_r2=B-S",
+  "groups": {
+   "OC0": "Armed forces occupations",
+   "OC1": "Managers",
+   "OC1-5": "Non manual workers",
+   "OC2": "Professionals",
+   "OC3": "Technicians and associate professionals",
+   "OC4": "Clerical support workers",
+   "OC5": "Service and sales workers",
+   "OC6": "Skilled agricultural, forestry and fishery workers",
+   "OC6-8": "Skilled manual workers",
+   "OC7": "Craft and related trades workers",
+   "OC7-9": "Manual workers",
+   "OC8": "Plant and machine operators and assemblers",
+   "OC9": "Elementary occupations",
+   "TOTAL": "Total"
+  },
+  "measure": "Mean annual gross earnings (mean, not median)",
+  "source": "Eurostat Structure of Earnings Survey 2022, earn_ses22_49",
+  "title": "Mean annual earnings by sex, occupation and economic activity (2022)",
+  "updated": "2026-02-09T23:00:00+0100",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/earn_ses22_49/default/table",
+  "values": {
+   "OC0": {
+    "Latvia": {
+     "mean": 20388,
+     "scope": "all enterprises"
+    }
+   },
+   "OC1": {
+    "Bosnia and Herzegovina": {
+     "mean": 20210,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 25332,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 31131,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 69042,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 46360,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 120234,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 33453,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 110028,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 74167,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 110765,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 32626,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Ireland": {
+     "mean": 87810,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 127428,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 27601,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 34393,
+     "scope": "all enterprises"
+    },
+    "Malta": {
+     "mean": 54185,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 91312,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 15870,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 93544,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 31236,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 30657,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 19325,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 33887,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 48153,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 63233,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 79790,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 151319,
+     "scope": "all enterprises"
+    }
+   },
+   "OC1-5": {
+    "Bosnia and Herzegovina": {
+     "mean": 14007,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 13597,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 18692,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 29932,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 23555,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 68778,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 24225,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 51758,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 44206,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 53491,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 19855,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Ireland": {
+     "mean": 60124,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 40466,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 21661,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 25771,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 87650,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Malta": {
+     "mean": 34010,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 55468,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 11274,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 67699,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 19250,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 19904,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 13263,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 21252,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 32709,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 32637,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 49534,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 103353,
+     "scope": "all enterprises"
+    }
+   },
+   "OC2": {
+    "Bosnia and Herzegovina": {
+     "mean": 17869,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 17633,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 24530,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 38493,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 30259,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 76694,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 28965,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 61800,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 51417,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 72299,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 23837,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Ireland": {
+     "mean": 69355,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 45342,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 26668,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 29337,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 97764,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 67685,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 13760,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 73143,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 20965,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 25466,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 17107,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 24042,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 37914,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 42670,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 53358,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 119090,
+     "scope": "all enterprises"
+    }
+   },
+   "OC3": {
+    "Bosnia and Herzegovina": {
+     "mean": 12904,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 12614,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 18350,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 29694,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 22438,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 72437,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 23701,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 48683,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 38977,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 53037,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 17510,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Iceland": {
+     "mean": 80495,
+     "scope": "all enterprises"
+    },
+    "Ireland": {
+     "mean": 58791,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 42556,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 19683,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 21825,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 77085,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 54247,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 10405,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 73079,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 17277,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 17202,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 13006,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 20092,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 31208,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 33629,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 47346,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 99065,
+     "scope": "all enterprises"
+    }
+   },
+   "OC4": {
+    "Bosnia and Herzegovina": {
+     "mean": 11547,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 8667,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 15930,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 19118,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 16889,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 57585,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 18814,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 38676,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 29070,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 42810,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 14569,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Ireland": {
+     "mean": 40420,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 33883,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 15860,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 18789,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 62505,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 43788,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 9202,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 54747,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 13755,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 13055,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 10492,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 15628,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 26054,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 26255,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 37279,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 82626,
+     "scope": "all enterprises"
+    }
+   },
+   "OC5": {
+    "Bosnia and Herzegovina": {
+     "mean": 9511,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 6544,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 12753,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Czechia": {
+     "mean": 14884,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 46433,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 14263,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 35721,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 30031,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 34779,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 12988,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Iceland": {
+     "mean": 67769,
+     "scope": "all enterprises"
+    },
+    "Ireland": {
+     "mean": 40976,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 29194,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 11750,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 14823,
+     "scope": "all enterprises"
+    },
+    "Netherlands": {
+     "mean": 36926,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 8094,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 48196,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 10986,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 9981,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 7749,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 14671,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 23152,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 22130,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 39671,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 68033,
+     "scope": "all enterprises"
+    }
+   },
+   "OC6": {
+    "Albania": {
+     "mean": 4131,
+     "scope": "all enterprises"
+    },
+    "Iceland": {
+     "mean": 72322,
+     "scope": "all enterprises"
+    },
+    "Norway": {
+     "mean": 49873,
+     "scope": "all enterprises"
+    },
+    "Switzerland": {
+     "mean": 72571,
+     "scope": "all enterprises"
+    }
+   },
+   "OC6-8": {
+    "Cyprus": {
+     "mean": 19454,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 8089,
+     "scope": "enterprises with 10+ employees"
+    }
+   },
+   "OC7": {
+    "Albania": {
+     "mean": 4655,
+     "scope": "all enterprises"
+    },
+    "Bosnia and Herzegovina": {
+     "mean": 9207,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 8967,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 13170,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 18946,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 17843,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 61164,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Finland": {
+     "mean": 45882,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 29371,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 42567,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 14240,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Iceland": {
+     "mean": 84509,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 30261,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 15503,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 17684,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 46642,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Malta": {
+     "mean": 25553,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 42158,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 8019,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 56449,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 13580,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 12640,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 9466,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 16271,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 24424,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 25402,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 39675,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 77251,
+     "scope": "all enterprises"
+    }
+   },
+   "OC7-9": {
+    "Bosnia and Herzegovina": {
+     "mean": 8965,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 7835,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 12659,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 17771,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 16449,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 54496,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 16708,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 41626,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 28287,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 37050,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 12089,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Iceland": {
+     "mean": 75346,
+     "scope": "all enterprises"
+    },
+    "Ireland": {
+     "mean": 35951,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 28673,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 13514,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 16171,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 44887,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Malta": {
+     "mean": 21222,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 36259,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 7754,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 54585,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 13435,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 11365,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 8801,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 14738,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 23312,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 23509,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 37420,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 70782,
+     "scope": "all enterprises"
+    }
+   },
+   "OC8": {
+    "Bosnia and Herzegovina": {
+     "mean": 9367,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 8267,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 14044,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Czechia": {
+     "mean": 17129,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 59906,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 17862,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 45585,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 31224,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 40226,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 14289,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Iceland": {
+     "mean": 77003,
+     "scope": "all enterprises"
+    },
+    "Ireland": {
+     "mean": 43193,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 31571,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 14910,
+     "scope": "all enterprises"
+    },
+    "Malta": {
+     "mean": 22281,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 43352,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 8220,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 58337,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 14731,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 12158,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 9138,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 15605,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 24269,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 26582,
+     "scope": "all enterprises"
+    },
+    "Switzerland": {
+     "mean": 73599,
+     "scope": "all enterprises"
+    }
+   },
+   "OC9": {
+    "Bosnia and Herzegovina": {
+     "mean": 8253,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 6269,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 10611,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 15578,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 12048,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 47314,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 12876,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 32165,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 25020,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 29441,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 8907,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Iceland": {
+     "mean": 63028,
+     "scope": "all enterprises"
+    },
+    "Ireland": {
+     "mean": 33245,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 25213,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 10912,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 12217,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 40143,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 28714,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 7379,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 46079,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 10837,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 9419,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 7484,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 11438,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 20775,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 20155,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 32175,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 63332,
+     "scope": "all enterprises"
+    }
+   },
+   "TOTAL": {
+    "Bosnia and Herzegovina": {
+     "mean": 12311,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Bulgaria": {
+     "mean": 11688,
+     "scope": "all enterprises"
+    },
+    "Croatia": {
+     "mean": 16870,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Cyprus": {
+     "mean": 26881,
+     "scope": "all enterprises"
+    },
+    "Czechia": {
+     "mean": 21110,
+     "scope": "all enterprises"
+    },
+    "Denmark": {
+     "mean": 65794,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Estonia": {
+     "mean": 21986,
+     "scope": "all enterprises"
+    },
+    "Finland": {
+     "mean": 49696,
+     "scope": "enterprises with 10+ employees"
+    },
+    "France": {
+     "mean": 39833,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Germany": {
+     "mean": 48749,
+     "scope": "all enterprises"
+    },
+    "Hungary": {
+     "mean": 17005,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Ireland": {
+     "mean": 51955,
+     "scope": "all enterprises"
+    },
+    "Italy": {
+     "mean": 37302,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Latvia": {
+     "mean": 19292,
+     "scope": "all enterprises"
+    },
+    "Lithuania": {
+     "mean": 22669,
+     "scope": "all enterprises"
+    },
+    "Luxembourg": {
+     "mean": 75919,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Malta": {
+     "mean": 30960,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Netherlands": {
+     "mean": 51140,
+     "scope": "all enterprises"
+    },
+    "North Macedonia": {
+     "mean": 9964,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Norway": {
+     "mean": 64903,
+     "scope": "all enterprises"
+    },
+    "Poland": {
+     "mean": 17417,
+     "scope": "all enterprises"
+    },
+    "Romania": {
+     "mean": 16741,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Serbia": {
+     "mean": 11635,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Slovakia": {
+     "mean": 19274,
+     "scope": "all enterprises"
+    },
+    "Slovenia": {
+     "mean": 29458,
+     "scope": "all enterprises"
+    },
+    "Spain": {
+     "mean": 29856,
+     "scope": "all enterprises"
+    },
+    "Sweden": {
+     "mean": 46967,
+     "scope": "enterprises with 10+ employees"
+    },
+    "Switzerland": {
+     "mean": 95767,
+     "scope": "all enterprises"
+    }
+   }
+  },
+  "year": 2022
+ }
+}

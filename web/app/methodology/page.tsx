@@ -4,6 +4,8 @@ import { allPhotoCredits } from "@/lib/cityImages";
 import { getLiveStats, getCountryIndex, getCityIndex, getRoleIndex, getLastRefreshed, isConfigured } from "@/lib/data";
 import { JsonLd } from "@/components/Seo";
 import { datasetLd, monthYear } from "@/lib/seo";
+import { OFFICIAL, SOC_MAP, ISCO_MAP } from "@/lib/officialStats";
+import { familyLabel } from "@/lib/roleNames";
 
 export const revalidate = 3600;
 
@@ -117,6 +119,42 @@ export default async function MethodologyPage() {
           })} />
         </section>
       )}
+
+      <section id="official-statistics" className="card mt-8 scroll-mt-24">
+        <h2 className="text-[17px] font-semibold">Official statistics: actual pay, shown alongside — never mixed in</h2>
+        <div className="mt-2.5 space-y-3 leading-relaxed text-ink-muted">
+          <p>
+            Some role pages carry a separate, dashed card headed &ldquo;Official statistics&rdquo;. It shows what national statistics offices
+            measure: the <em>actual</em> gross pay of <em>all</em> employees in an official occupation group, from employer surveys. Everything
+            else on SalaryRadar is <em>advertised</em> base salary from live job ads.
+          </p>
+          <p>The two differ for real reasons, so neither is &ldquo;right&rdquo;:</p>
+          <ul className="list-disc space-y-1 pl-5">
+            <li><b>Advertised vs paid.</b> An ad states a range for a vacancy; a survey records what existing staff were paid.</li>
+            <li><b>Base vs gross.</b> Official annual pay includes bonuses, overtime and incentive pay; our figures are base salary only.</li>
+            <li><b>Who is covered.</b> Surveys cover every employer, public sector included; job ads over-represent companies that hire actively and publish pay.</li>
+            <li><b>Timing.</b> Official data lags by one to four years; ads are live.</li>
+            <li><b>Occupation codes are broader than job titles.</b> The UK&rsquo;s SOC 2020 groups are fairly close to a job; the EU survey only publishes ISCO-08 major groups, so one &ldquo;Professionals&rdquo; figure covers software engineers, lawyers and doctors alike — and as a mean, not a median.</li>
+          </ul>
+          <p>
+            Official figures are never blended into any SalaryRadar median, sample gate, ranking, Pay Score or structured data.
+            A role family gets a card only where the official occupation clearly is the same job; everything else stays unmapped.
+          </p>
+          <p className="text-[13px]">
+            Sources: <a className="underline" href={OFFICIAL.ashe.url} target="_blank" rel="noopener noreferrer">ONS ASHE Table 14.7a, {OFFICIAL.ashe.year}{OFFICIAL.ashe.provisional ? " provisional" : ""}</a> (UK, median gross annual pay, full-time employee jobs, SOC 2020 4-digit) and{" "}
+            <a className="underline" href={OFFICIAL.ses.url} target="_blank" rel="noopener noreferrer">Eurostat Structure of Earnings Survey {OFFICIAL.ses.year}, earn_ses22_49</a> (mean annual gross earnings, ISCO-08 major group, by country). Retrieved {OFFICIAL.retrieved}.
+          </p>
+          <details className="text-[13px]">
+            <summary className="cursor-pointer text-ink">Role-family mapping</summary>
+            <ul className="mt-2 space-y-0.5">
+              {Object.entries(SOC_MAP).map(([fam, m]) => (
+                <li key={fam}>{familyLabel(fam)} → SOC 2020 {m.code} ({(OFFICIAL.ashe.occupations as Record<string, { name: string }>)[m.code]?.name}){ISCO_MAP[fam] ? "; ISCO-08 major group 2 (Professionals)" : ""}</li>
+              ))}
+              <li>Every other role family: unmapped (no card).</li>
+            </ul>
+          </details>
+        </div>
+      </section>
 
       {allPhotoCredits().length > 0 && (
         <section className="mt-8">

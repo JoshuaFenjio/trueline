@@ -6,6 +6,8 @@ import { PostingList } from "@/components/PostingList";
 import { Flag } from "@/components/Flag";
 import { Icon } from "@/components/icons";
 import { JsonLd, PercentileStrip, AnswerLead, FaqBlock } from "@/components/Seo";
+import { OfficialStatsCard } from "@/components/OfficialStatsCard";
+import { officialForRoleCountry } from "@/lib/officialStats";
 import { familyLabel } from "@/lib/roleNames";
 import { isManagementLevel } from "@/lib/levels";
 import { eur, eurK, slugify } from "@/lib/format";
@@ -150,6 +152,8 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
               <div className="mt-3"><PostingList postings={hub.latest} sortable emptyNote="No dated ads right now." /></div>
             </div>
           </section>
+
+          {hub.kind === "country" && (() => { const fig = officialForRoleCountry(hub.role, hub.place); return fig ? <OfficialStatsCard fig={fig} /> : null; })()}
 
           {faqs.length > 0 && <FaqBlock faqs={faqs} />}
 
