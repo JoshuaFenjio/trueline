@@ -32,7 +32,7 @@ const searchLookup = unstable_cache(async () => {
     ],
     publishing: roleIdx.filter((r) => r.median != null).map((r) => r.name),
   };
-}, ["search-lookup-v2"], { revalidate: 3600 });
+}, ["search-lookup-v3"], { revalidate: 3600 });
 
 export async function GET(req: NextRequest) {
   const url = new URL(req.url);

@@ -154,7 +154,7 @@ const _fetchShard = unstable_cache(
     }
     return out;
   },
-  ["trueline-shard-v34"],
+  ["trueline-shard-v35"],
   { revalidate: 3600 }
 );
 
@@ -277,7 +277,7 @@ function midpointByCompany(rows: Posting[]) {
 // Cached for the data's hour: ~1,000 small rows (well under the 2 MB cache
 // item limit), but expensive to derive — company pages, leaderboards, compare
 // and search all start from it.
-export const getCompaniesBoard = unstable_cache(async (): Promise<CompanyStat[]> => _companiesBoard(), ["companies-board-v1"], { revalidate: 3600 });
+export const getCompaniesBoard = unstable_cache(async (): Promise<CompanyStat[]> => _companiesBoard(), ["companies-board-v2"], { revalidate: 3600 });
 const _companiesBoard = async (): Promise<CompanyStat[]> => {
   const rows = await getData();
   const now = Date.now();
@@ -484,7 +484,7 @@ export const getRecentSalaried = unstable_cache(
     }
     return out;
   },
-  ["trueline-recent-v6"],
+  ["trueline-recent-v7"],
   { revalidate: 1800 }
 );
 // Entities that exist in the data at all (>= threshold ACTIVE postings), even

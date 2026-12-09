@@ -42,6 +42,19 @@ const LEVEL_PHRASES = [
 // first so "data scientist" wins over "data".
 const SYNONYMS: [string, string][] = [
   // Most specific / longest phrases first so they win over the generic catches.
+  // Families added on the 2026-12 audit.
+  ["technical program manager", "Program Manager"], ["tpm", "Program Manager"],
+  ["program manager", "Program Manager"], ["programme manager", "Program Manager"],
+  ["project manager", "Project Manager"], ["projektmanager", "Project Manager"], ["projektleiter", "Project Manager"],
+  ["site reliability", "Site Reliability Engineer"], ["sre", "Site Reliability Engineer"],
+  ["solutions architect", "Solutions Architect"], ["solution architect", "Solutions Architect"],
+  ["it support", "IT Support"], ["helpdesk", "IT Support"], ["help desk", "IT Support"], ["service desk", "IT Support"],
+  ["revenue operations", "Revenue Operations"], ["revops", "Revenue Operations"], ["sales operations", "Revenue Operations"],
+  ["sales manager", "Sales Manager"],
+  ["growth marketing", "Growth"], ["growth marketer", "Growth"], ["growth manager", "Growth"],
+  ["fraud", "Fraud & Risk"], ["risk analyst", "Fraud & Risk"], ["credit risk", "Fraud & Risk"],
+  ["supply chain", "Supply Chain & Logistics"], ["logistics", "Supply Chain & Logistics"],
+  ["procurement", "Procurement"], ["purchasing", "Procurement"],
   ["engineering manager", "Engineering Manager"], ["eng manager", "Engineering Manager"],
   ["product marketing", "Product Marketing"],
   ["machine learning", "ML/AI Engineer"], ["ml engineer", "ML/AI Engineer"],
@@ -93,6 +106,12 @@ const SYNONYMS: [string, string][] = [
   ["engineering", "Engineering Manager"],
 ];
 
+const LEVELLED_ROLE_PHRASES: [string, string][] = [
+  ["head of sales", "Sales Manager"], ["sales director", "Sales Manager"], ["director of sales", "Sales Manager"],
+  ["vp sales", "Sales Manager"], ["vp of sales", "Sales Manager"], ["head of growth", "Growth"],
+  ["head of procurement", "Procurement"], ["head of supply chain", "Supply Chain & Logistics"],
+];
+
 // Generic job nouns that belong to whichever role keyword matched ("frontend
 // DEVELOPER", "devops ENGINEER") — consumed with the role, never "ignored".
 const ROLE_NOUNS = ["engineers", "engineer", "developers", "developer", "dev", "programmer", "specialist"];
@@ -136,9 +155,18 @@ export function parseQuery(raw: string, opts: ParseOpts): Parsed {
     }
   }
 
-  // Role via synonyms on what's left.
+  // Role via synonyms on what's left. A few role names contain a level word
+  // ("head of sales", "sales director") — matched on the raw query first so
+  // the level strip can't turn them into a plain "sales" role.
   let role: string | undefined, roleWord = "";
-  for (const [kw, rf] of SYNONYMS) {
+  for (const [ph, rf] of LEVELLED_ROLE_PHRASES) {
+    if (wordRe(ph).test(q) && opts.roles.includes(rf)) {
+      role = rf;
+      for (const w of ph.split(" ")) if (wordRe(w).test(rest.trim())) take(w);
+      break;
+    }
+  }
+  if (!role) for (const [kw, rf] of SYNONYMS) {
     if (wordRe(kw).test(rest.trim()) && opts.roles.includes(rf)) { role = rf; roleWord = kw; break; }
   }
   if (roleWord) {

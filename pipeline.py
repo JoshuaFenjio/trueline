@@ -364,6 +364,20 @@ def classify_role(title: str) -> str:
            "product director", "director, product"):
         return "Product Manager"
 
+    # --- Families split out on the 2026-12 audit of "Other" and its neighbours
+    #     (each >= 8 median-eligible ads; report in docs/role-families-2026-12.md).
+    #     Delivery titles were swept into the Operations group, architects into
+    #     Solutions Engineer. Technical Program Manager (5 eligible) is too thin
+    #     for its own family and merges into Program Manager as a synonym.
+    if has("technical program manager", "technical programme manager", " tpm ", " tpm,",
+           "program manager", "programme manager", "programmmanager"):
+        return "Program Manager"
+    if has("project manager", "projektmanager", "projektleiter", "projectleider",
+           "chef de projet", "project lead "):
+        return "Project Manager"
+    if has("solutions architect", "solution architect"):
+        return "Solutions Architect"
+
     # --- Research science (before Data Scientist / ML) ----------------------
     if has("research scientist", "applied scientist", "research fellow", "postdoc",
            "post-doc", "phd researcher", "principal scientist", "senior scientist",
@@ -408,6 +422,8 @@ def classify_role(title: str) -> str:
         return "Hardware/Embedded"
 
     # --- Infra / QA / mobile / web ------------------------------------------
+    if has("site reliability", " sre ", " sre,", "sre engineer"):
+        return "Site Reliability Engineer"
     if has("devops", " sre ", "site reliability", "platform engineer", "infrastructure",
            "cloud engineer", "reliability engineer", "systems engineer", "platform team",
            "cloud architect", "enterprise architect", "kubernetes", "observability"):
@@ -420,6 +436,10 @@ def classify_role(title: str) -> str:
     # Leading spaces on the "it …" phrases are load-bearing: t is space-padded, so
     # " it operations" / " it manager" match a real word "IT" but NOT the tail of
     # "audit operations" / "audit manager" (substring match would misfile them).
+    if has(" it support", "it-support", "helpdesk", "help desk", "service desk",
+           "desktop support", " it technician", "1st line support", "2nd line support",
+           "first line support", "second line support"):
+        return "IT Support"
     if has(" it administrator", "it-administrator", "system administrator",
            "systems administrator", "sysadmin", "systemadministrator",
            " it systemadministrator", " it operations", " it technician", " it techniker",
@@ -459,12 +479,17 @@ def classify_role(title: str) -> str:
 
     # --- Go-to-market: BizOps before the commercial split, so "sales operations"
     #     / "revenue operations" aren't swept up by the broad " sales " AE check --
+    if has("revops", "rev ops", "revenue operations", "sales operations", "sales ops"):
+        return "Revenue Operations"
     if has("business operations", "biz ops", "bizops", "revops", "rev ops",
            "revenue operations", "sales operations", "marketing operations",
            "gtm operations"):
         return "BizOps"
 
     # --- Go-to-market: commercial split -------------------------------------
+    if has("sales manager", "head of sales", "sales director", "director of sales",
+           "vp sales", "vp of sales", "vp, sales", "vertriebsleiter"):
+        return "Sales Manager"
     if has(" sdr ", " bdr ", " sdr,", " bdr,", "sales development",
            "business development representative", "sales development representative",
            "inside sales", "lead generation", "outbound rep"):
@@ -475,12 +500,16 @@ def classify_role(title: str) -> str:
     if has("account manager", "key account", "account director", "client manager",
            "relationship manager", "account management"):
         return "Account Manager"
-    if has("account executive", " ae ", " ae,", "sales representative", "sales manager",
+    if has("account executive", " ae ", " ae,", "sales representative",
            "sales rep", "field sales", "new business", "enterprise sales", "commercial",
            "commerciale", "closing", " sales ", "sales specialist", "sales lead",
            "vertrieb", "außendienst", "aussendienst", "vendas", "ventas", "sales consultant",
            "territory manager", "télévente", "consultor de vend", "consultor de vent"):
         return "Account Executive"
+
+    if has("growth manager", "growth marketer", "growth marketing", "growth lead",
+           "head of growth", "growth hacker", "growth analyst"):
+        return "Growth"
 
     # --- Marketing split ----------------------------------------------------
     if has("content", "copywriter", "copywriting", " editor ", "editorial",
@@ -510,6 +539,10 @@ def classify_role(title: str) -> str:
     if has("customer success", "customer experience", "client success", "onboarding",
            "implementation", "csm", "account health", "customer onboarding", "client value"):
         return "Customer Success"
+
+    if has("fraud", "risk analyst", "credit risk", "risk manager", "risk specialist",
+           "risk officer"):
+        return "Fraud & Risk"
 
     # --- Finance split ------------------------------------------------------
     if has("payroll"):
@@ -555,6 +588,15 @@ def classify_role(title: str) -> str:
            "administrative assistant", "receptionist", "workplace", "facilities",
            "office coordinator", "admin assistant", "office administrator", "front desk"):
         return "Office/EA"
+    if has("supply chain", "logistics manager", "logistics coordinator", "logistics specialist",
+           "logistics analyst", "logistics planner", "logistics lead", "logistik",
+           "demand planner", "supply planner", "s&op", "inventory planner",
+           "inventory manager", "inventory analyst"):
+        return "Supply Chain & Logistics"
+    if has("procurement", "purchasing manager", "purchasing specialist", "purchasing agent",
+           "purchasing lead", "strategic buyer", "einkäufer", "strategischer einkauf",
+           "sourcing manager"):
+        return "Procurement"
     if has("operations", "operational", " ops ", "program manager", "programme manager",
            "project manager", "projektleiter", "projektmanager", "projectleider",
            "projectcoördinator", "projectcoordinator", " pmo ", "chef de projet",
@@ -604,6 +646,11 @@ def classify_role(title: str) -> str:
            "professor", "enseignant", "erzieher", "kindergarten", "pädagog", "pedagog",
            "instructor"):
         return "Teaching/Education"
+    # Trust & Safety (content moderation / platform integrity) is not workplace
+    # health & safety — its "safety specialist" titles were misfiled there. Too
+    # thin for its own family (4 eligible on the 2026-12 audit), so it stays Other.
+    if has("trust & safety", "trust and safety", "trust & safety", "content moderat"):
+        return "Other"
     if has("arbeitssicherheit", "arbeitsschutz", "fachkraft für arbeitssicherheit",
            "health & safety", "health and safety", "safety officer", "safety manager",
            "safety coordinator", "safety specialist", " hse ", " hse,", "qhse", " ehs ",
