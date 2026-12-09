@@ -6,7 +6,7 @@ import {
 } from "./stats";
 import { levelBucket, levelHasSignal, isTrainee, Level, LEVELS, levelSlug } from "./levels";
 import { sectorOf, Sector } from "./sectors";
-import { resolvePlace } from "./geo";
+import { resolvePlace, isMultiCountry } from "./geo";
 import { iso2 } from "./flags";
 import { slugify, eur as eurFmt } from "./format";
 import { getServiceClient } from "./admin";
@@ -94,7 +94,11 @@ function mapRow(r: any): Posting | null {
   // (still counts as disclosed) but exclude it from salary medians.
   if (annual !== null && isTrainee(r.title)) annual = null;
 
-  const place = resolvePlace(r.city || r.location, r.country, r.currency);
+  // A location naming 2+ countries (or tagged multi_market by the pipeline)
+  // is a multi-market ad: no city, no single country — it stays in role,
+  // company and EMEA-wide figures but out of every city/country ranking.
+  const multi = multiMarket || isMultiCountry(r.location, r.city);
+  const place = multi ? { city: null, country: null, remote: true } : resolvePlace(r.city || r.location, r.country, r.currency);
   // Display band: same trust gate as `annual` (so a band never appears on a row
   // we wouldn't count), annualized as a pair so a monthly range can't invert.
   const band = annual !== null ? annualizeRange(r.salary_eur_min, r.salary_eur_max, r.salary_period) : null;
@@ -103,7 +107,7 @@ function mapRow(r: any): Posting | null {
     title: r.title || "", level: (r.level as Level) || levelBucket(r.title),
     levelExplicit: r.level_source ? r.level_source === "explicit" : levelHasSignal(r.title),
     city: place.city, country: place.country,
-    remote: place.remote || !!r.remote, annual, currency: r.currency || null, disclosed: !!disclosed, multiMarket,
+    remote: place.remote || !!r.remote, annual, currency: r.currency || null, disclosed: !!disclosed, multiMarket: multi,
     url: r.url || null, dateMs: parseDate(r.posted_at), band,
   };
 }
@@ -149,7 +153,7 @@ const _fetchShard = unstable_cache(
     }
     return out;
   },
-  ["trueline-shard-v33"],
+  ["trueline-shard-v34"],
   { revalidate: 3600 }
 );
 
@@ -451,6 +455,7 @@ export const getRecentSalaried = unstable_cache(
       if (!lo || lo <= 0) continue;
       if (seen.has(r.company)) continue; // one card per company for variety
       seen.add(r.company);
+      if (r.multi_market === true || isMultiCountry(r.location, r.city)) continue; // one card = one market
       const place = resolvePlace(r.city || r.location, r.country, r.currency);
       out.push({
         company: r.company, slug: slugify(r.company),
@@ -464,7 +469,7 @@ export const getRecentSalaried = unstable_cache(
     }
     return out;
   },
-  ["trueline-recent-v5"],
+  ["trueline-recent-v6"],
   { revalidate: 1800 }
 );
 // Entities that exist in the data at all (>= threshold ACTIVE postings), even

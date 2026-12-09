@@ -281,3 +281,37 @@ export function classifyRegion(location: string | null, city: string | null, cou
   if (hasN) return { region: "NONEMEA", multiMarket: false };
   return { region: "UNKNOWN", multiMarket: false };
 }
+
+// ---------------------------------------------------------------------------
+// Multi-country location strings.
+//
+// "Ireland; United Kingdom", "London / Berlin", "Germany, France, Spain" list
+// several markets. cleanCityRaw never split on ";" (so the whole list became
+// a 'city'), and on "," "/" "|" it kept only the first segment (so a
+// London+Berlin ad was credited to London). A posting that names 2+ countries
+// is multi-market: it must never resolve as a city — or be pinned to one
+// country — anywhere on the site.
+// ---------------------------------------------------------------------------
+const SPLIT_RE = /\s*(?:;|\||\/|·|,|\band\b|&)\s*/i;
+
+/** Distinct countries named in a raw location string (EMEA countries by name,
+ *  EMEA cities via their country, non-EMEA places collapsed to "non-EMEA"). */
+export function listedCountries(raw: string | null | undefined): Set<string> {
+  const out = new Set<string>();
+  if (!raw) return out;
+  for (const part of raw.replace(/\(.*?\)/g, " ").split(SPLIT_RE)) {
+    const seg = part.replace(/\b(main office|head office|office|hq|headquarters|remote|hybrid|on-?site)\b/gi, " ").replace(/\s+/g, " ").trim().toLowerCase();
+    // Two-letter tokens are ambiguous inside a list ("Frosinone, FR, Italy" —
+    // FR is the Italian province, not France), so they never count.
+    if (seg.length <= 2) continue;
+    const c = COUNTRY_ALIASES[seg] || CITY_COUNTRY[seg];
+    if (c) { out.add(c); continue; }
+    if (segRegion(seg) === "NONEMEA") out.add("non-EMEA");
+  }
+  return out;
+}
+
+/** True when a location lists two or more countries. */
+export function isMultiCountry(...raws: (string | null | undefined)[]): boolean {
+  return raws.some((r) => listedCountries(r).size >= 2);
+}
