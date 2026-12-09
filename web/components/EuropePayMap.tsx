@@ -8,7 +8,9 @@ import type { EuropePayData, CountryPay, CountryFinding } from "@/lib/data";
 import { payColor, scoreFromRatio, NO_DATA_FILL } from "@/lib/payScale";
 import { PayScaleLegend } from "@/components/PayIndex";
 import { Sparkline } from "@/components/Sparkline";
-import { Combobox } from "@/components/Combobox";
+import { RoleTypeahead } from "@/components/RoleTypeahead";
+import { searchHref } from "@/lib/parseQuery";
+import { levelHeading, type Level } from "@/lib/levels";
 import { Flag } from "@/components/Flag";
 import { eur, slugify } from "@/lib/format";
 import { familyLabel, familySuggestLabel } from "@/lib/roleNames";
@@ -42,6 +44,9 @@ export function EuropePayMap({
   const [mounted, setMounted] = useState(false);
   const [role, setRole] = useState(data.data[initialRole] ? initialRole : "All roles");
   const [eurOnly, setEurOnly] = useState(false);
+  // A level picked in the role search: the map has no level split, so say so
+  // and link to that level's own page (via the gated /search resolver).
+  const [levelHint, setLevelHint] = useState<Level | null>(null);
   const [tip, setTip] = useState<{ x: number; y: number; name: string; c: CountryPay | null } | null>(null);
   const router = useRouter();
   useEffect(() => setMounted(true), []);
@@ -75,7 +80,7 @@ export function EuropePayMap({
       {!hideRoleSelect && (
         <>
           <label className="text-[11px] text-ink-faint">Role family</label>
-          <Combobox options={data.roles} value={role} onChange={pickRole} labelOf={familyLabel} optionLabelOf={familySuggestLabel} placeholder="All role families" clearValue="All roles" className="w-52" inputClassName="filter-pill w-full" />
+          <RoleTypeahead roles={data.roles} value={role} onPick={(r, lv) => { pickRole(r); setLevelHint(lv ?? null); }} className="w-52" inputClassName="filter-pill w-full" />
         </>
       )}
       {/* Currency mode: normalized (FX→EUR) vs native-EUR only. Reveals the
@@ -93,6 +98,12 @@ export function EuropePayMap({
         ))}
       </div>
       <span className="tnum ml-auto text-xs text-ink-faint">{eurOnly ? "EUR-only" : "European"} median {eur(emeaMed)}</span>
+      {levelHint && role !== "All roles" && (
+        <p className="w-full text-[12px] text-ink-muted" data-level-hint>
+          The map shows all levels for {familyLabel(role)}.{" "}
+          <Link href={searchHref(levelHeading(levelHint, familyLabel(role)))} className="font-medium text-[var(--accent)]">See {levelHeading(levelHint, familyLabel(role))} pay →</Link>
+        </p>
+      )}
     </div>
   );
 

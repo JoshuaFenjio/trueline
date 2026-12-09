@@ -163,3 +163,20 @@ test("Every footer link resolves", async ({ page }) => {
     expect(r.status(), `footer link ${h}`).toBeLessThan(400);
   }
 });
+
+test("Pay map role search understands levels and offers Request / Add your salary", async ({ page }) => {
+  await open(page, "/");
+  const box = page.getByRole("combobox", { name: "Role family" }).first();
+  await box.scrollIntoViewIfNeeded();
+  await box.click();
+  await box.fill("lead data scientist");
+  const list = page.getByRole("listbox").filter({ has: page.getByRole("option", { name: /Data Scientist/ }) }).first();
+  const opt = list.getByRole("option", { name: /Staff\+ Data Scientist/ }).first();
+  await expect(opt).toBeVisible();
+  await opt.locator("button").dispatchEvent("mousedown");
+  await expect(page.locator("[data-level-hint]")).toContainText("Staff+ Data Scientist");
+  await box.click();
+  await box.fill("zzqx underwater basket weaver");
+  await expect(page.getByRole("link", { name: "Request it →" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Add your salary →" })).toBeVisible();
+});
