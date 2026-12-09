@@ -17,6 +17,8 @@ export interface ParseOpts {
 export interface Parsed {
   role?: string;
   level?: Level;
+  /** The seniority words as typed ("lead", "head of") — for user-facing notes. */
+  levelText?: string;
   city?: string;
   country?: string;
   companySlug?: string;
@@ -189,7 +191,7 @@ export function parseQuery(raw: string, opts: ParseOpts): Parsed {
   const matched = [
     ...(level ? [level] : []), ...(role ? [role] : []), ...(city ? [city] : []), ...(country ? [country] : []),
   ];
-  return { role, level, city, country, matched, ignored };
+  return { role, level, levelText: level ? levelWords.join(" ") : undefined, city, country, matched, ignored };
 }
 
 // Every free-text search goes through the server resolver, which applies the

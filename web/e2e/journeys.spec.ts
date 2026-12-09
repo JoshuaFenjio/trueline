@@ -180,3 +180,30 @@ test("Pay map role search understands levels and offers Request / Add your salar
   await expect(page.getByRole("link", { name: "Request it →" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Add your salary →" })).toBeVisible();
 });
+
+// Thin level + role searches: always the role x level page, or the role page
+// with the gate note in the user's own words ("Lead (Staff+) has n=X").
+const THIN: [string, string, string, string][] = [
+  ["lead data scientist", "data-scientist", "staff", "Lead"],
+  ["principal data scientist", "data-scientist", "staff", "Principal"],
+  ["senior data engineer", "data-engineer", "senior", "Senior"],
+  ["lead data engineer", "data-engineer", "staff", "Lead"],
+  ["junior data scientist", "data-scientist", "junior", "Junior"],
+  ["lead qa engineer", "qa-test", "staff", "Lead"],
+  ["senior research scientist", "research-scientist", "senior", "Senior"],
+  ["junior devops engineer", "devops-platform", "junior", "Junior"],
+  ["lead ml engineer", "ml-ai-engineer", "staff", "Lead"],
+  ["principal designer", "designer", "staff", "Principal"],
+];
+for (const [q, role, level, word] of THIN) {
+  test(`Thin level search "${q}" lands on ${role} (level page or noted role page)`, async ({ page }) => {
+    await open(page, `/search?q=${encodeURIComponent(q)}`);
+    const path = new URL(page.url()).pathname;
+    expect([`/roles/${role}/${level}`, `/roles/${role}`], `"${q}" landed on ${path}`).toContain(path);
+    if (path === `/roles/${role}`) {
+      await expect(page.locator("[data-search-echo]")).toContainText(`Showing all levels — ${word}`);
+    } else {
+      await expect(page.locator("[data-percentiles]")).toBeVisible();
+    }
+  });
+}

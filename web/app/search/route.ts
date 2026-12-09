@@ -73,7 +73,10 @@ export async function GET(req: NextRequest) {
     if (p.level) {
       const rl = sliceOf(rows, (r) => r.roleFamily === role && r.level === p.level && r.levelExplicit);
       if (!rl.gated) return go(`/roles/${slug}/${levelSlug(p.level)}`, { sq: full, m, x, note: notes.join(". ") });
-      notes.push(`Showing all levels — ${p.level} has n=${rl.n} salaried ads (needs 8)`);
+      // Say it in the user's words: "Lead (Staff+) has n=7", not just "Staff+".
+      const typed = p.levelText && p.levelText.toLowerCase() !== p.level.toLowerCase()
+        ? `${p.levelText.charAt(0).toUpperCase()}${p.levelText.slice(1)} (${p.level})` : p.level;
+      notes.push(`Showing all levels — ${typed} has n=${rl.n} salaried ads (needs 8)`);
     }
     return go(`/roles/${slug}`, { sq: full, m, x, note: notes.join(". ") });
   }
