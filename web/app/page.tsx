@@ -4,7 +4,7 @@ import {
   getLiveStats, getFilterOptions, getSectors, getCompaniesBoard,
   getCityMapData, getSectorCounts, getRoleIndex,
   getEuropePayData, getHomeComposition, getHeroBand, topCountryFinding, searchSalaries, isConfigured,
-  pickSpotlightRole, getWeeklyTrends, getCommunityActivity,
+  pickSpotlightRole, getWeeklyTrends, getCommunityActivity, SUBMISSION_COUNT_MIN,
 } from "@/lib/data";
 import type { Metadata } from "next";
 import { SearchForm } from "@/components/SearchForm";
@@ -490,15 +490,15 @@ function Results({ result }: { result: Awaited<ReturnType<typeof searchSalaries>
         {result.verifiedMedian && (
           <p className="mt-3 text-sm" style={{ color: "var(--mint)" }}>
             Verified <span className="tnum font-semibold">{eur(result.verifiedMedian)}</span> median from{" "}
-            <span className="tnum">{result.verifiedN}</span> submitted salaries
+            {result.verifiedN >= SUBMISSION_COUNT_MIN ? <><span className="tnum">{result.verifiedN}</span> submitted salaries</> : "employee submissions"}
           </p>
         )}
       </Card>
 
       <Card>
-        <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
+        <div className={`grid grid-cols-2 gap-5 ${result.verifiedN >= SUBMISSION_COUNT_MIN ? "md:grid-cols-4" : "md:grid-cols-3"}`}>
           <Stat label="Salaried job ads analysed" value={<span className="tnum">{result.advertisedN}</span>} />
-          <Stat label="Verified employee submissions" value={<span className="tnum">{result.verifiedN}</span>} />
+          {result.verifiedN >= SUBMISSION_COUNT_MIN && <Stat label="Verified employee submissions" value={<span className="tnum">{result.verifiedN}</span>} />}
           <Stat label="Middle 50% of ads (P25–P75)" value={<span className="tnum">{eurK(sp.p25)}–{eurK(sp.p75)}</span>} />
           <Stat label="Full range (P10–P90)" value={<span className="tnum">{eurK(sp.p10)}–{eurK(sp.p90)}</span>} />
         </div>

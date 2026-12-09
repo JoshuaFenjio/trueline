@@ -283,7 +283,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
               </div>
             ))}
           </div>
-          <p className="mt-3 text-[12px] text-ink-faint">Based on {c.activeN} live job ads. No verified employee submissions yet.</p>
+          <p className="mt-3 text-[12px] text-ink-faint">Based on {c.activeN} live job ads.</p>
         </div>
       </section>
 

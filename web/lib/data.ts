@@ -1673,6 +1673,11 @@ export async function getAlsoOperates(company: string): Promise<string[]> {
 // so it can never read as "the community" on the strength of one person.
 // ---------------------------------------------------------------------------
 export const MIN_COMMUNITY = 3;
+
+// A count of user submissions ("0 verified employee submissions") reads as an
+// empty room until there are enough of them to mean something. Below this,
+// no submission COUNT is shown anywhere — not as zero, not as a placeholder.
+export const SUBMISSION_COUNT_MIN = 25;
 const BAND = 5000;
 
 export interface CommunityEntry {
