@@ -165,7 +165,14 @@ export const getData = cache(async function getData(): Promise<Posting[]> {
   // Parallel cached shards, stitched. Warm requests hit N small cache entries
   // (no Supabase round-trip); a stable company/url ordering keeps shard windows
   // deterministic across requests so the same rows land in the same shard.
-  const shards = await Promise.all(Array.from({ length: SHARDS }, (_, i) => _fetchShard(i)));
+  // At most 5 shards in flight. A cold cache used to fire all 20 at once
+  // (40 PostgREST queries), which exhausted Supabase's small connection pool
+  // ("Timed out acquiring connection from connection pool") whenever several
+  // cold server instances filled at the same moment. Warm reads are cache hits.
+  const shards: Posting[][] = [];
+  for (let i = 0; i < SHARDS; i += 5) {
+    shards.push(...(await Promise.all(Array.from({ length: Math.min(5, SHARDS - i) }, (_, k) => _fetchShard(i + k)))));
+  }
   // A full last shard means rows beyond capacity were not fetched.
   if (shards[SHARDS - 1].length >= SHARD_ROWS * 0.9) console.error(`[data] shard capacity nearly exhausted: raise SHARDS (${SHARDS})`);
   return shards.flat();
@@ -267,7 +274,11 @@ function midpointByCompany(rows: Posting[]) {
   return m;
 }
 
-export const getCompaniesBoard = async (): Promise<CompanyStat[]> => {
+// Cached for the data's hour: ~1,000 small rows (well under the 2 MB cache
+// item limit), but expensive to derive — company pages, leaderboards, compare
+// and search all start from it.
+export const getCompaniesBoard = unstable_cache(async (): Promise<CompanyStat[]> => _companiesBoard(), ["companies-board-v1"], { revalidate: 3600 });
+const _companiesBoard = async (): Promise<CompanyStat[]> => {
   const rows = await getData();
   const now = Date.now();
   const midpoints = midpointByCompany(rows);

@@ -28,3 +28,4 @@ web/next-env.d.ts
 /census*.json
 /scrub_hero.py
 e2e-results/
+test-results/
