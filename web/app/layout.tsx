@@ -3,6 +3,8 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { NavBar, Footer } from "@/components/Chrome";
 import { SITE_URL } from "@/lib/site";
+import { Suspense } from "react";
+import { SearchEcho } from "@/components/SearchEcho";
 
 // Self-hosted (see app/fonts/README.md): next/font/google broke the build.
 // Same Schibsted Grotesk files Google serves; one variable file per style
@@ -47,7 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={schibsted.variable}>
       <body className="font-sans">
         <NavBar />
-        <main className="container-page">{children}</main>
+        <main className="container-page"><Suspense fallback={null}><SearchEcho /></Suspense>{children}</main>
         <Footer />
       </body>
     </html>

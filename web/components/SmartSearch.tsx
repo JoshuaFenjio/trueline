@@ -1,7 +1,8 @@
 "use client";
 import { useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { parseQuery, parsedHref } from "@/lib/parseQuery";
+import { parseQuery, searchHref } from "@/lib/parseQuery";
+import { levelHeading } from "@/lib/levels";
 import { Combobox } from "@/components/Combobox";
 import { slugify } from "@/lib/format";
 import { familySuggestLabel, familyLabel } from "@/lib/roleNames";
@@ -15,7 +16,7 @@ interface Props {
   countries?: string[];
   compact?: boolean; // nav variant: single input, no location select
 }
-type Sug = { kind: "role family" | "company" | "city"; label: string; href?: string; role?: string };
+type Sug = { kind: "role family" | "role · level" | "company" | "city"; label: string; href?: string; role?: string };
 
 export function SmartSearch({ roles, cities, companies, countries = [], compact = false }: Props) {
   const router = useRouter();
@@ -32,6 +33,16 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
     const s = q.toLowerCase().trim();
     if (s.length < 2) return [];
     const out: Sug[] = [];
+    // Parsed suggestion first: "senior software engineer berlin" -> the role at
+    // that level (and place). Resolved server-side by /search against the gates.
+    const parsed = parseQuery(q, { roles, cities, companies: [], countries });
+    if (parsed.role && (parsed.level || parsed.city || parsed.country)) {
+      const base = parsed.level ? levelHeading(parsed.level, familyLabel(parsed.role)) : familyLabel(parsed.role);
+      const where = parsed.city ?? parsed.country;
+      out.push({ kind: parsed.level ? "role · level" : "role family", label: where ? `${base} in ${where}` : base, href: searchHref(q, compact ? undefined : location) });
+    } else if (parsed.role && !`${parsed.role} ${familyLabel(parsed.role)}`.toLowerCase().includes(s)) {
+      out.push({ kind: "role family", label: familySuggestLabel(parsed.role), role: parsed.role });
+    }
     for (const c of companies) {
       if (c.name.toLowerCase().includes(s)) out.push({ kind: "company", label: c.name, href: `/companies/${c.slug}` });
       if (out.filter((x) => x.kind === "company").length >= 4) break;
@@ -51,36 +62,31 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
       }
     }
     return out.slice(0, 8);
-  }, [q, roles, cities, companies, compact]);
+  }, [q, roles, cities, companies, countries, compact, location]);
 
   // No role family matches the typed query → offer the request loop.
   const qt = q.trim();
-  const noRoleMatch = qt.length >= 2 && !roles.some((r) => `${r} ${familyLabel(r)}`.toLowerCase().includes(qt.toLowerCase()));
+  // Only when neither a substring nor the parser (role / level / place) finds anything.
+  const parsedNow = useMemo(() => parseQuery(qt, { roles, cities, companies: [], countries }), [qt, roles, cities, countries]);
+  const noRoleMatch = qt.length >= 2
+    && !roles.some((r) => `${r} ${familyLabel(r)}`.toLowerCase().includes(qt.toLowerCase()))
+    && !parsedNow.role && !parsedNow.city && !parsedNow.country;
 
   function requestRole() {
     router.push(`/request?q=${encodeURIComponent(qt.slice(0, 120))}`);
     setOpen(false);
   }
 
-  function goRoleLocation(role: string) {
-    const params = new URLSearchParams();
-    if (role) params.set("role", role);
-    if (location) params.set("city", location);
-    const qs = params.toString();
-    router.push(qs ? `/?${qs}#results` : "/#results");
-    setOpen(false);
-  }
-
+  // Everything resolves server-side in /search (gates + "what matched" note).
   function submit() {
-    const parsed = parseQuery(q, { roles, cities: compact ? cities : [], companies });
-    if (compact) { router.push(parsedHref(parsed)); setOpen(false); return; }
-    if (parsed.companySlug) { router.push(`/companies/${parsed.companySlug}`); setOpen(false); return; }
-    goRoleLocation(parsed.role || (roles.includes(q.trim()) ? q.trim() : ""));
+    if (!qt && !location) return;
+    router.push(searchHref(qt, compact ? undefined : location));
+    setOpen(false);
   }
 
   function pick(s: Sug) {
     if (s.href) { router.push(s.href); setOpen(false); return; }
-    if (s.role) { setQ(familyLabel(s.role)); goRoleLocation(s.role); }
+    if (s.role) { setQ(familyLabel(s.role)); router.push(searchHref(familyLabel(s.role), compact ? undefined : location)); setOpen(false); }
   }
 
   function onKey(e: React.KeyboardEvent) {
