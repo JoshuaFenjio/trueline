@@ -367,15 +367,14 @@ function WatchlistCompany({ w }: { w: WatchEntry }) {
     <div className="py-14">
       <Breadcrumbs items={[{ label: "Companies", href: "/companies" }, { label: w.name }]} />
       <div className="mt-5 flex items-center gap-4">
-        <CompanyLogo name={w.name} domain={w.domain} size={56} rounded="rounded-2xl" />
+        <CompanyLogo name={w.name} size={56} rounded="rounded-2xl" />
         <div>
           <h1 className="text-4xl font-extrabold tracking-tight md:text-5xl">{w.name}</h1>
           {w.description && <p className="mt-1.5 max-w-md text-[13px] leading-snug text-ink-muted">{w.description}</p>}
           <div className="mt-2 flex flex-wrap items-center gap-x-3 text-sm text-ink-muted">
             <span>{w.sector}</span>
             {w.hqCity && <><span className="text-ink-faint/60">·</span><span>{w.hqCity}</span></>}
-            <span className="text-ink-faint/60">·</span>
-            <a href={`https://${w.domain}`} target="_blank" rel="noopener noreferrer" className="hover:text-ink">{w.domain} ↗</a>
+            {w.domain && <><span className="text-ink-faint/60">·</span><a href={`https://${w.domain}`} target="_blank" rel="noopener noreferrer" className="hover:text-ink">{w.domain} ↗</a></>}
           </div>
         </div>
       </div>
@@ -393,6 +392,7 @@ function WatchlistCompany({ w }: { w: WatchEntry }) {
         <div className="text-[11px] text-ink-faint">Why no numbers</div>
         <h2 className="mt-2 text-2xl font-extrabold tracking-tight">We don&rsquo;t have {w.name}&rsquo;s pay yet.</h2>
         <p className="mt-3 text-ink-muted">{w.reason}</p>
+        {w.lists && w.lists.length > 0 && <p className="mt-2 text-[13px] text-ink-faint">On {w.lists.join(" and ")}.</p>}
         <p className="mt-3 text-ink-muted">
           Rather than invent a figure, we show nothing. If {w.name} starts posting salaried roles on a public
           board we read, this page fills in automatically. Until then, the honest answer is: unknown.

@@ -4,20 +4,24 @@
 // = unknown, no invented pay. If one later exposes a public board and appears
 // in the scraped board, the real page takes over (board wins over watchlist).
 import { slugify } from "@/lib/format";
+import generated from "@/lib/watchlistGenerated.json";
 
 export interface WatchEntry {
   name: string;
   sector: string;
-  domain: string;   // for the logo
+  domain?: string;  // official website (curated entries only; never guessed)
   hqCity?: string;
   reason: string;   // why we have no pay data
   // One factual line on what the company does. Present only where it is
   // uncontroversial and checkable in a second; left off otherwise. No funding
   // figures, no headcounts, no people facts.
   description?: string;
+  // Rankings the company appears on (Fortune Global 500 / Fortune 500 Europe),
+  // for entries added by coverage/audit_global500.py.
+  lists?: string[];
 }
 
-export const WATCHLIST: WatchEntry[] = [
+const CURATED: WatchEntry[] = [
   { name: "Uber", sector: "Mobility", domain: "uber.com", hqCity: "Amsterdam (EMEA HQ)", reason: "Hires across EMEA but posts through an enterprise system we don't read, and doesn't publish pay ranges.", description: "Ride-hailing and delivery platform." },
   { name: "Airbnb", sector: "Consumer", domain: "airbnb.com", hqCity: "Dublin (EMEA HQ)", reason: "No public salary ranges on the boards we track.", description: "Marketplace for short-term stays." },
   { name: "Netflix", sector: "Consumer", domain: "netflix.com", hqCity: "Amsterdam (EMEA HQ)", reason: "Publishes roles but not structured pay on a board we read.", description: "Subscription streaming service." },
@@ -77,6 +81,15 @@ export const WATCHLIST: WatchEntry[] = [
   { name: "Booksy", sector: "Consumer", domain: "booksy.com", hqCity: "Warsaw", reason: "No public salary ranges on the boards we track.", description: "Booking software for salons and barbers." },
   { name: "Feedzai", sector: "AI", domain: "feedzai.com", hqCity: "Coimbra", reason: "No public salary ranges on the boards we track.", description: "AI fraud and financial-crime prevention." },
   { name: "Sword Health", sector: "Health", domain: "swordhealth.com", hqCity: "Porto", reason: "No public salary ranges on the boards we track.", description: "Digital physical therapy." },
+];
+
+// Curated entries first; generated ones (coverage/audit_global500.py: on a
+// Fortune list, no verifiable board on a supported ATS, re-probed monthly)
+// never shadow a curated entry.
+const curatedSlugs = new Set(CURATED.map((w) => slugify(w.name)));
+export const WATCHLIST: WatchEntry[] = [
+  ...CURATED,
+  ...(generated as WatchEntry[]).filter((w) => !curatedSlugs.has(slugify(w.name))),
 ];
 
 export function watchlistBySlug(slug: string): WatchEntry | null {

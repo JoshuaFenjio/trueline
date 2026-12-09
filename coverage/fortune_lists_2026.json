@@ -1,0 +1,7014 @@
+{
+"global500": {
+"title": "Fortune Global 500 2026",
+"url": "https://fortune.com/ranking/global500/2026/",
+"companies": [
+{
+"rank": 1,
+"name": "Amazon",
+"country": "U.S.",
+"hqCity": "Seattle",
+"sector": "Retailing"
+},
+{
+"rank": 2,
+"name": "Walmart",
+"country": "U.S.",
+"hqCity": "Bentonville",
+"sector": "Retailing"
+},
+{
+"rank": 3,
+"name": "State Grid",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 4,
+"name": "UnitedHealth Group",
+"country": "U.S.",
+"hqCity": "Eden Prairie",
+"sector": "Health Care"
+},
+{
+"rank": 5,
+"name": "Saudi Aramco",
+"country": "Saudi Arabia",
+"hqCity": "Dhahran",
+"sector": "Energy"
+},
+{
+"rank": 6,
+"name": "Apple",
+"country": "U.S.",
+"hqCity": "Cupertino",
+"sector": "Technology"
+},
+{
+"rank": 7,
+"name": "McKesson",
+"country": "U.S.",
+"hqCity": "Irving",
+"sector": "Health Care"
+},
+{
+"rank": 8,
+"name": "Alphabet",
+"country": "U.S.",
+"hqCity": "Mountain View",
+"sector": "Technology"
+},
+{
+"rank": 9,
+"name": "CVS Health",
+"country": "U.S.",
+"hqCity": "Woonsocket",
+"sector": "Health Care"
+},
+{
+"rank": 10,
+"name": "China National Petroleum",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 11,
+"name": "Berkshire Hathaway",
+"country": "U.S.",
+"hqCity": "Omaha",
+"sector": "Financials"
+},
+{
+"rank": 12,
+"name": "Sinopec Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 13,
+"name": "Volkswagen",
+"country": "Germany",
+"hqCity": "Wolfsburg",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 14,
+"name": "Toyota Motor",
+"country": "Japan",
+"hqCity": "Toyota",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 15,
+"name": "Exxon Mobil Holdings",
+"country": "U.S.",
+"hqCity": "Spring",
+"sector": "Energy"
+},
+{
+"rank": 16,
+"name": "Cencora",
+"country": "U.S.",
+"hqCity": "Conshohocken",
+"sector": "Health Care"
+},
+{
+"rank": 17,
+"name": "China State Construction Engineering",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 18,
+"name": "Microsoft",
+"country": "U.S.",
+"hqCity": "Redmond",
+"sector": "Technology"
+},
+{
+"rank": 19,
+"name": "JPMorgan Chase",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 20,
+"name": "Costco Wholesale",
+"country": "U.S.",
+"hqCity": "Issaquah",
+"sector": "Retailing"
+},
+{
+"rank": 21,
+"name": "Cigna Group",
+"country": "U.S.",
+"hqCity": "Bloomfield",
+"sector": "Health Care"
+},
+{
+"rank": 22,
+"name": "Shell",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 23,
+"name": "Hon Hai Precision Industry",
+"country": "Taiwan",
+"hqCity": "New Taipei City",
+"sector": "Technology"
+},
+{
+"rank": 24,
+"name": "Glencore",
+"country": "Switzerland",
+"hqCity": "Baar",
+"sector": "Energy"
+},
+{
+"rank": 25,
+"name": "Trafigura Group",
+"country": "Singapore",
+"hqCity": "Singapore",
+"sector": "Wholesalers"
+},
+{
+"rank": 26,
+"name": "Samsung Electronics",
+"country": "South Korea",
+"hqCity": "Suwon, Gyeonggi-do",
+"sector": "Technology"
+},
+{
+"rank": 27,
+"name": "Cardinal Health",
+"country": "U.S.",
+"hqCity": "Dublin",
+"sector": "Health Care"
+},
+{
+"rank": 28,
+"name": "Nvidia",
+"country": "U.S.",
+"hqCity": "Santa Clara",
+"sector": "Technology"
+},
+{
+"rank": 29,
+"name": "Industrial & Commercial Bank of China",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 30,
+"name": "Meta Platforms",
+"country": "U.S.",
+"hqCity": "Menlo Park",
+"sector": "Technology"
+},
+{
+"rank": 31,
+"name": "Elevance Health",
+"country": "U.S.",
+"hqCity": "Indianapolis",
+"sector": "Health Care"
+},
+{
+"rank": 32,
+"name": "Centene",
+"country": "U.S.",
+"hqCity": "St. Louis",
+"sector": "Health Care"
+},
+{
+"rank": 33,
+"name": "BP",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 34,
+"name": "Bank of America",
+"country": "U.S.",
+"hqCity": "Charlotte",
+"sector": "Financials"
+},
+{
+"rank": 35,
+"name": "Agricultural Bank of China",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 36,
+"name": "Chevron",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Energy"
+},
+{
+"rank": 37,
+"name": "China Construction Bank",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 38,
+"name": "Ford Motor",
+"country": "U.S.",
+"hqCity": "Dearborn",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 39,
+"name": "General Motors",
+"country": "U.S.",
+"hqCity": "Detroit",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 40,
+"name": "TotalEnergies",
+"country": "France",
+"hqCity": "Courbevoie",
+"sector": "Energy"
+},
+{
+"rank": 41,
+"name": "JD.com",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Retailing"
+},
+{
+"rank": 42,
+"name": "China Life Insurance",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 43,
+"name": "Stellantis",
+"country": "Netherlands",
+"hqCity": "Hoofddorp",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 44,
+"name": "Bank of China",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 45,
+"name": "Citigroup",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 46,
+"name": "Home Depot",
+"country": "U.S.",
+"hqCity": "Atlanta",
+"sector": "Retailing"
+},
+{
+"rank": 47,
+"name": "Fannie Mae",
+"country": "U.S.",
+"hqCity": "Washington, D.C.",
+"sector": "Financials"
+},
+{
+"rank": 48,
+"name": "Ping An Insurance",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Financials"
+},
+{
+"rank": 49,
+"name": "China Railway Engineering Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 50,
+"name": "BMW Group",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 51,
+"name": "Mercedes-Benz Group",
+"country": "Germany",
+"hqCity": "Stuttgart",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 52,
+"name": "Kroger",
+"country": "U.S.",
+"hqCity": "Cincinnati",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 53,
+"name": "China Mobile Communications",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Telecommunications"
+},
+{
+"rank": 54,
+"name": "Banco Santander",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Financials"
+},
+{
+"rank": 55,
+"name": "Honda Motor",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 56,
+"name": "Alibaba Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Retailing"
+},
+{
+"rank": 57,
+"name": "China Railway Construction",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 58,
+"name": "BNP Paribas",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 59,
+"name": "CITIC Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 60,
+"name": "Verizon Communications",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Telecommunications"
+},
+{
+"rank": 61,
+"name": "Phillips 66",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Energy"
+},
+{
+"rank": 62,
+"name": "HSBC Holdings",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 63,
+"name": "Marathon Petroleum",
+"country": "U.S.",
+"hqCity": "Findlay",
+"sector": "Energy"
+},
+{
+"rank": 64,
+"name": "Sberbank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 65,
+"name": "Deutsche Telekom",
+"country": "Germany",
+"hqCity": "Bonn",
+"sector": "Telecommunications"
+},
+{
+"rank": 66,
+"name": "China Communications Construction",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 67,
+"name": "Allianz",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Financials"
+},
+{
+"rank": 68,
+"name": "China Resources",
+"country": "Mainland China",
+"hqCity": "Hong Kong",
+"sector": "Financials"
+},
+{
+"rank": 69,
+"name": "StoneX Group",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 70,
+"name": "State Farm Insurance",
+"country": "U.S.",
+"hqCity": "Bloomington",
+"sector": "Financials"
+},
+{
+"rank": 71,
+"name": "Freddie Mac",
+"country": "U.S.",
+"hqCity": "McLean",
+"sector": "Financials"
+},
+{
+"rank": 72,
+"name": "Hyundai Motor",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 73,
+"name": "Humana",
+"country": "U.S.",
+"hqCity": "Louisville",
+"sector": "Health Care"
+},
+{
+"rank": 74,
+"name": "Electricité de France",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Energy"
+},
+{
+"rank": 75,
+"name": "AT&T",
+"country": "U.S.",
+"hqCity": "Dallas",
+"sector": "Telecommunications"
+},
+{
+"rank": 76,
+"name": "Mitsubishi Corporation",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Wholesalers"
+},
+{
+"rank": 77,
+"name": "Goldman Sachs Group",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 78,
+"name": "Hengli Group",
+"country": "Mainland China",
+"hqCity": "Suzhou",
+"sector": "Industrials"
+},
+{
+"rank": 79,
+"name": "Comcast",
+"country": "U.S.",
+"hqCity": "Philadelphia",
+"sector": "Telecommunications"
+},
+{
+"rank": 80,
+"name": "Wells Fargo",
+"country": "U.S.",
+"hqCity": "San Francisco",
+"sector": "Financials"
+},
+{
+"rank": 81,
+"name": "Huawei Investment & Holding",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Technology"
+},
+{
+"rank": 82,
+"name": "Taiwan Semiconductor Manufacturing",
+"country": "Taiwan",
+"hqCity": "Hsinchu",
+"sector": "Technology"
+},
+{
+"rank": 83,
+"name": "China National Offshore Oil",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 84,
+"name": "Morgan Stanley",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 85,
+"name": "Reliance Industries",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Energy"
+},
+{
+"rank": 86,
+"name": "China Southern Power Grid",
+"country": "Mainland China",
+"hqCity": "Guangzhou",
+"sector": "Energy"
+},
+{
+"rank": 87,
+"name": "Shandong Energy Group",
+"country": "Mainland China",
+"hqCity": "Jinan",
+"sector": "Energy"
+},
+{
+"rank": 88,
+"name": "Valero Energy",
+"country": "U.S.",
+"hqCity": "San Antonio",
+"sector": "Energy"
+},
+{
+"rank": 89,
+"name": "Gazprom",
+"country": "Russia",
+"hqCity": "St. Petersburg",
+"sector": "Energy"
+},
+{
+"rank": 90,
+"name": "Dell Technologies",
+"country": "U.S.",
+"hqCity": "Round Rock",
+"sector": "Technology"
+},
+{
+"rank": 91,
+"name": "BYD",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 92,
+"name": "Life Insurance Corp. of India",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Financials"
+},
+{
+"rank": 93,
+"name": "Nestlé",
+"country": "Switzerland",
+"hqCity": "Vevey",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 94,
+"name": "AXA",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 95,
+"name": "Equinor",
+"country": "Norway",
+"hqCity": "Stavanger",
+"sector": "Energy"
+},
+{
+"rank": 96,
+"name": "Target",
+"country": "U.S.",
+"hqCity": "Minneapolis",
+"sector": "Retailing"
+},
+{
+"rank": 97,
+"name": "Tencent Holdings",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Technology"
+},
+{
+"rank": 98,
+"name": "Royal Ahold Delhaize",
+"country": "Netherlands",
+"hqCity": "Zaandam",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 99,
+"name": "China Minmetals",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Materials"
+},
+{
+"rank": 100,
+"name": "China Baowu Steel Group",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Materials"
+},
+{
+"rank": 101,
+"name": "REWE Group",
+"country": "Germany",
+"hqCity": "Cologne",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 102,
+"name": "Bosch Group",
+"country": "Germany",
+"hqCity": "Gerlingen-Schillerhöhe",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 103,
+"name": "Société Générale",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 104,
+"name": "PowerChina",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 105,
+"name": "Tesco",
+"country": "U.K.",
+"hqCity": "Welwyn Garden City",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 106,
+"name": "Carrefour",
+"country": "France",
+"hqCity": "Massy",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 107,
+"name": "ITOCHU",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Wholesalers"
+},
+{
+"rank": 108,
+"name": "China Energy Investment",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 109,
+"name": "Rosneft Oil",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 110,
+"name": "Royal Bank of Canada",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Financials"
+},
+{
+"rank": 111,
+"name": "Nippon Life Insurance",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Financials"
+},
+{
+"rank": 112,
+"name": "Xiamen C&D",
+"country": "Mainland China",
+"hqCity": "Xiamen",
+"sector": "Wholesalers"
+},
+{
+"rank": 113,
+"name": "Mitsubishi UFJ Financial Group",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 114,
+"name": "NTT",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Telecommunications"
+},
+{
+"rank": 115,
+"name": "Zhejiang Rongsheng Holding Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Chemicals"
+},
+{
+"rank": 116,
+"name": "Tesla",
+"country": "U.S.",
+"hqCity": "Austin",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 117,
+"name": "Walt Disney",
+"country": "U.S.",
+"hqCity": "Burbank",
+"sector": "Media"
+},
+{
+"rank": 118,
+"name": "ENI",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Energy"
+},
+{
+"rank": 119,
+"name": "China Post Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Transportation"
+},
+{
+"rank": 120,
+"name": "Johnson & Johnson",
+"country": "U.S.",
+"hqCity": "New Brunswick",
+"sector": "Health Care"
+},
+{
+"rank": 121,
+"name": "PepsiCo",
+"country": "U.S.",
+"hqCity": "Purchase",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 122,
+"name": "DHL Group",
+"country": "Germany",
+"hqCity": "Bonn",
+"sector": "Transportation"
+},
+{
+"rank": 123,
+"name": "People's Insurance Co. of China",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 124,
+"name": "Mitsui",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Wholesalers"
+},
+{
+"rank": 125,
+"name": "SAIC Motor",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 126,
+"name": "Christian Dior",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Apparel"
+},
+{
+"rank": 127,
+"name": "Enel",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Energy"
+},
+{
+"rank": 128,
+"name": "Boeing",
+"country": "U.S.",
+"hqCity": "Arlington",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 129,
+"name": "Sinopharm",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Health Care"
+},
+{
+"rank": 130,
+"name": "Indian Oil",
+"country": "India",
+"hqCity": "New Delhi",
+"sector": "Energy"
+},
+{
+"rank": 131,
+"name": "Petrobras",
+"country": "Brazil",
+"hqCity": "Rio de Janeiro",
+"sector": "Energy"
+},
+{
+"rank": 132,
+"name": "E.ON",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Energy"
+},
+{
+"rank": 133,
+"name": "UPS",
+"country": "U.S.",
+"hqCity": "Atlanta",
+"sector": "Transportation"
+},
+{
+"rank": 134,
+"name": "China Telecommunications",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Telecommunications"
+},
+{
+"rank": 135,
+"name": "RTX",
+"country": "U.S.",
+"hqCity": "Arlington",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 136,
+"name": "Rajesh Exports",
+"country": "India",
+"hqCity": "Bengaluru",
+"sector": "Wholesalers"
+},
+{
+"rank": 137,
+"name": "FedEx",
+"country": "U.S.",
+"hqCity": "Memphis",
+"sector": "Transportation"
+},
+{
+"rank": 138,
+"name": "Zhejiang Geely Holding Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 139,
+"name": "Progressive",
+"country": "U.S.",
+"hqCity": "Mayfield Village",
+"sector": "Financials"
+},
+{
+"rank": 140,
+"name": "Toronto-Dominion Bank",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Financials"
+},
+{
+"rank": 141,
+"name": "Sony",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Technology"
+},
+{
+"rank": 142,
+"name": "SK",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Energy"
+},
+{
+"rank": 143,
+"name": "Siemens",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Industrials"
+},
+{
+"rank": 144,
+"name": "Banco Bilbao Vizcaya Argentaria",
+"country": "Spain",
+"hqCity": "Bilbao",
+"sector": "Financials"
+},
+{
+"rank": 145,
+"name": "Lowe's",
+"country": "U.S.",
+"hqCity": "Mooresville",
+"sector": "Retailing"
+},
+{
+"rank": 146,
+"name": "JBS",
+"country": "Netherlands",
+"hqCity": "Amstelveen",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 147,
+"name": "Energy Transfer",
+"country": "U.S.",
+"hqCity": "Dallas",
+"sector": "Energy"
+},
+{
+"rank": 148,
+"name": "Lloyds Banking Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 149,
+"name": "Vinci",
+"country": "France",
+"hqCity": "Nanterre",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 150,
+"name": "Crédit Agricole",
+"country": "France",
+"hqCity": "Montrouge",
+"sector": "Financials"
+},
+{
+"rank": 151,
+"name": "Procter & Gamble",
+"country": "U.S.",
+"hqCity": "Cincinnati",
+"sector": "Household Products"
+},
+{
+"rank": 152,
+"name": "Albertsons",
+"country": "U.S.",
+"hqCity": "Boise",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 153,
+"name": "Lenovo Group",
+"country": "Mainland China",
+"hqCity": "Hong Kong",
+"sector": "Technology"
+},
+{
+"rank": 154,
+"name": "Wuchan Zhongda Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Wholesalers"
+},
+{
+"rank": 155,
+"name": "Airbus",
+"country": "Netherlands",
+"hqCity": "Leiden",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 156,
+"name": "Shandong Weiqiao Pioneering Group",
+"country": "Mainland China",
+"hqCity": "Binzhou",
+"sector": "Industrials"
+},
+{
+"rank": 157,
+"name": "COFCO",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Wholesalers"
+},
+{
+"rank": 158,
+"name": "Shenghong Holding Group",
+"country": "Mainland China",
+"hqCity": "Suzhou",
+"sector": "Chemicals"
+},
+{
+"rank": 159,
+"name": "Sysco",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Wholesalers"
+},
+{
+"rank": 160,
+"name": "Engie",
+"country": "France",
+"hqCity": "La Garenne-Colombes",
+"sector": "Energy"
+},
+{
+"rank": 161,
+"name": "PTT",
+"country": "Thailand",
+"hqCity": "Bangkok",
+"sector": "Energy"
+},
+{
+"rank": 162,
+"name": "State Bank of India",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Financials"
+},
+{
+"rank": 163,
+"name": "U.S. Postal Service",
+"country": "U.S.",
+"hqCity": "Washington, D.C.",
+"sector": "Transportation"
+},
+{
+"rank": 164,
+"name": "Jiangxi Copper",
+"country": "Mainland China",
+"hqCity": "Nanchang",
+"sector": "Materials"
+},
+{
+"rank": 165,
+"name": "American Express",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 166,
+"name": "Kia",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 167,
+"name": "Archer Daniels Midland",
+"country": "U.S.",
+"hqCity": "Chicago",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 168,
+"name": "Nissan Motor",
+"country": "Japan",
+"hqCity": "Yokohama",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 169,
+"name": "Pemex",
+"country": "Mexico",
+"hqCity": "Mexico City",
+"sector": "Energy"
+},
+{
+"rank": 170,
+"name": "Pacific Construction Group",
+"country": "Mainland China",
+"hqCity": "Urumqi",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 171,
+"name": "Groupe BPCE",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 172,
+"name": "UBS Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 173,
+"name": "MetLife",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 174,
+"name": "Itau Unibanco Holding",
+"country": "Brazil",
+"hqCity": "Sao Paulo",
+"sector": "Financials"
+},
+{
+"rank": 175,
+"name": "Toyota Tsusho",
+"country": "Japan",
+"hqCity": "Nagoya",
+"sector": "Wholesalers"
+},
+{
+"rank": 176,
+"name": "Roche Group",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Health Care"
+},
+{
+"rank": 177,
+"name": "Japan Post Holdings",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 178,
+"name": "HCA Healthcare",
+"country": "U.S.",
+"hqCity": "Nashville",
+"sector": "Health Care"
+},
+{
+"rank": 179,
+"name": "EP Group",
+"country": "Czech Republic",
+"hqCity": "Prague",
+"sector": "Energy"
+},
+{
+"rank": 180,
+"name": "Brookfield",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Financials"
+},
+{
+"rank": 181,
+"name": "Lockheed Martin",
+"country": "U.S.",
+"hqCity": "Bethesda",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 182,
+"name": "Daiichi Life Group",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 183,
+"name": "China FAW Group",
+"country": "Mainland China",
+"hqCity": "Changchun",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 184,
+"name": "New York Life Insurance",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 185,
+"name": "Alimentation Couche-Tard",
+"country": "Canada",
+"hqCity": "Laval, Quebec",
+"sector": "Retailing"
+},
+{
+"rank": 186,
+"name": "Barclays",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 187,
+"name": "ING Group",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Financials"
+},
+{
+"rank": 188,
+"name": "Bank of Communications",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Financials"
+},
+{
+"rank": 189,
+"name": "Deutsche Bank",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Financials"
+},
+{
+"rank": 190,
+"name": "Sumitomo Mitsui Financial Group",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 191,
+"name": "BASF",
+"country": "Germany",
+"hqCity": "Ludwigshafen",
+"sector": "Chemicals"
+},
+{
+"rank": 192,
+"name": "AEON",
+"country": "Japan",
+"hqCity": "Chiba",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 193,
+"name": "Orlen",
+"country": "Poland",
+"hqCity": "Plock",
+"sector": "Energy"
+},
+{
+"rank": 194,
+"name": "Pertamina",
+"country": "Indonesia",
+"hqCity": "Jakarta",
+"sector": "Energy"
+},
+{
+"rank": 195,
+"name": "Wilmar International",
+"country": "Singapore",
+"hqCity": "Singapore",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 196,
+"name": "Bunge Global",
+"country": "Switzerland",
+"hqCity": "Geneva",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 197,
+"name": "Hitachi",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Technology"
+},
+{
+"rank": 198,
+"name": "Wistron",
+"country": "Taiwan",
+"hqCity": "Taipei",
+"sector": "Technology"
+},
+{
+"rank": 199,
+"name": "VTB Bank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 200,
+"name": "Munich Re Group",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Financials"
+},
+{
+"rank": 201,
+"name": "Zhejiang Hengyi Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Chemicals"
+},
+{
+"rank": 202,
+"name": "Zurich Insurance Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 203,
+"name": "Koç Holding",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 204,
+"name": "Accenture",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Technology"
+},
+{
+"rank": 205,
+"name": "Seven & I Holdings",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 206,
+"name": "Capital One Financial",
+"country": "U.S.",
+"hqCity": "McLean",
+"sector": "Financials"
+},
+{
+"rank": 207,
+"name": "Aluminum Corp. of China",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Materials"
+},
+{
+"rank": 208,
+"name": "Oil & Natural Gas",
+"country": "India",
+"hqCity": "New Delhi",
+"sector": "Energy"
+},
+{
+"rank": 209,
+"name": "Uniper",
+"country": "Germany",
+"hqCity": "Düsseldorf",
+"sector": "Energy"
+},
+{
+"rank": 210,
+"name": "SK Hynix",
+"country": "South Korea",
+"hqCity": "Icheon-si, Gyeonggi-do",
+"sector": "Technology"
+},
+{
+"rank": 211,
+"name": "Quanta Computer",
+"country": "Taiwan",
+"hqCity": "Taoyuan City",
+"sector": "Technology"
+},
+{
+"rank": 212,
+"name": "China Poly Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 213,
+"name": "Jinchuan Group",
+"country": "Mainland China",
+"hqCity": "Jinchang City",
+"sector": "Materials"
+},
+{
+"rank": 214,
+"name": "Korea Electric Power",
+"country": "South Korea",
+"hqCity": "Naju, Jeollanam-do",
+"sector": "Energy"
+},
+{
+"rank": 215,
+"name": "Allstate",
+"country": "U.S.",
+"hqCity": "Northbrook",
+"sector": "Financials"
+},
+{
+"rank": 216,
+"name": "Caterpillar",
+"country": "U.S.",
+"hqCity": "Irving",
+"sector": "Industrials"
+},
+{
+"rank": 217,
+"name": "International Business Machines",
+"country": "U.S.",
+"hqCity": "Armonk",
+"sector": "Technology"
+},
+{
+"rank": 218,
+"name": "Assicurazioni Generali",
+"country": "Italy",
+"hqCity": "Trieste",
+"sector": "Financials"
+},
+{
+"rank": 219,
+"name": "Nippon Steel",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Materials"
+},
+{
+"rank": 220,
+"name": "Banco do Brasil",
+"country": "Brazil",
+"hqCity": "Brasilia",
+"sector": "Financials"
+},
+{
+"rank": 221,
+"name": "China Merchants Bank",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Financials"
+},
+{
+"rank": 222,
+"name": "Unilever",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Household Products"
+},
+{
+"rank": 223,
+"name": "Renault",
+"country": "France",
+"hqCity": "Boulogne-Billancourt",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 224,
+"name": "Eli Lilly",
+"country": "U.S.",
+"hqCity": "Indianapolis",
+"sector": "Health Care"
+},
+{
+"rank": 225,
+"name": "MSD",
+"country": "U.S.",
+"hqCity": "Rahway",
+"sector": "Health Care"
+},
+{
+"rank": 226,
+"name": "Nationwide",
+"country": "U.S.",
+"hqCity": "Columbus",
+"sector": "Financials"
+},
+{
+"rank": 227,
+"name": "XMXYG",
+"country": "Mainland China",
+"hqCity": "Xiamen",
+"sector": "Wholesalers"
+},
+{
+"rank": 228,
+"name": "ENEOS Holdings",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Energy"
+},
+{
+"rank": 229,
+"name": "Bouygues",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 230,
+"name": "Broadcom",
+"country": "U.S.",
+"hqCity": "Palo Alto",
+"sector": "Technology"
+},
+{
+"rank": 231,
+"name": "Midea Group",
+"country": "Mainland China",
+"hqCity": "Foshan",
+"sector": "Industrials"
+},
+{
+"rank": 232,
+"name": "Xiaomi",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Technology"
+},
+{
+"rank": 233,
+"name": "Edeka Zentrale",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Wholesalers"
+},
+{
+"rank": 234,
+"name": "China Energy Engineering Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 235,
+"name": "Delta Air Lines",
+"country": "U.S.",
+"hqCity": "Atlanta",
+"sector": "Transportation"
+},
+{
+"rank": 236,
+"name": "Publix Super Markets",
+"country": "U.S.",
+"hqCity": "Lakeland",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 237,
+"name": "COSCO Shipping",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Transportation"
+},
+{
+"rank": 238,
+"name": "LG Electronics",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Technology"
+},
+{
+"rank": 239,
+"name": "Lukoil",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 240,
+"name": "Pfizer",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Health Care"
+},
+{
+"rank": 241,
+"name": "TD Synnex",
+"country": "U.S.",
+"hqCity": "Fremont",
+"sector": "Wholesalers"
+},
+{
+"rank": 242,
+"name": "Petronas",
+"country": "Malaysia",
+"hqCity": "Kuala Lumpur",
+"sector": "Energy"
+},
+{
+"rank": 243,
+"name": "ConocoPhillips",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Energy"
+},
+{
+"rank": 244,
+"name": "Galaxy Digital",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Energy"
+},
+{
+"rank": 245,
+"name": "ArcelorMittal",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Materials"
+},
+{
+"rank": 246,
+"name": "AbbVie",
+"country": "U.S.",
+"hqCity": "North Chicago",
+"sector": "Health Care"
+},
+{
+"rank": 247,
+"name": "Prudential Financial",
+"country": "U.S.",
+"hqCity": "Newark",
+"sector": "Financials"
+},
+{
+"rank": 248,
+"name": "China Pacific Insurance (Group)",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Financials"
+},
+{
+"rank": 249,
+"name": "Shaanxi Coal & Chemical Industry",
+"country": "Mainland China",
+"hqCity": "Xi'an",
+"sector": "Energy"
+},
+{
+"rank": 250,
+"name": "Banco Bradesco",
+"country": "Brazil",
+"hqCity": "Osasco",
+"sector": "Financials"
+},
+{
+"rank": 251,
+"name": "TJX",
+"country": "U.S.",
+"hqCity": "Framingham",
+"sector": "Retailing"
+},
+{
+"rank": 252,
+"name": "Xiamen ITG Holding Group",
+"country": "Mainland China",
+"hqCity": "Xiamen",
+"sector": "Wholesalers"
+},
+{
+"rank": 253,
+"name": "Mizuho Financial Group",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 254,
+"name": "Tsingshan Holding Group",
+"country": "Mainland China",
+"hqCity": "Wenzhou",
+"sector": "Materials"
+},
+{
+"rank": 255,
+"name": "PDD Holdings",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Retailing"
+},
+{
+"rank": 256,
+"name": "Performance Food Group",
+"country": "U.S.",
+"hqCity": "Richmond",
+"sector": "Wholesalers"
+},
+{
+"rank": 257,
+"name": "Chubb",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 258,
+"name": "Anheuser-Busch InBev",
+"country": "Belgium",
+"hqCity": "Leuven",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 259,
+"name": "United Airlines Holdings",
+"country": "U.S.",
+"hqCity": "Chicago",
+"sector": "Transportation"
+},
+{
+"rank": 260,
+"name": "Contemporary Amperex Technology (CATL)",
+"country": "Mainland China",
+"hqCity": "Ningde",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 261,
+"name": "Tokio Marine Holdings",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 262,
+"name": "AstraZeneca",
+"country": "U.K.",
+"hqCity": "Cambridge",
+"sector": "Health Care"
+},
+{
+"rank": 263,
+"name": "Rio Tinto Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 264,
+"name": "Crédit Mutuel Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 265,
+"name": "Oracle",
+"country": "U.S.",
+"hqCity": "Austin",
+"sector": "Technology"
+},
+{
+"rank": 266,
+"name": "HBIS Group",
+"country": "Mainland China",
+"hqCity": "Shijiazhuang",
+"sector": "Materials"
+},
+{
+"rank": 267,
+"name": "Novartis",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Health Care"
+},
+{
+"rank": 268,
+"name": "Cisco Systems",
+"country": "U.S.",
+"hqCity": "San Jose",
+"sector": "Technology"
+},
+{
+"rank": 269,
+"name": "Talanx",
+"country": "Germany",
+"hqCity": "Hanover",
+"sector": "Financials"
+},
+{
+"rank": 270,
+"name": "ACS",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 271,
+"name": "State Power Investment",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 272,
+"name": "HDFC Bank",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Financials"
+},
+{
+"rank": 273,
+"name": "Bank of Montreal",
+"country": "Canada",
+"hqCity": "Montreal, Quebec",
+"sector": "Financials"
+},
+{
+"rank": 274,
+"name": "Daimler Truck Holding",
+"country": "Germany",
+"hqCity": "Leinfelden-Echterdingen",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 275,
+"name": "X5 Group",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Wholesalers"
+},
+{
+"rank": 276,
+"name": "HP",
+"country": "U.S.",
+"hqCity": "Palo Alto",
+"sector": "Technology"
+},
+{
+"rank": 277,
+"name": "Marubeni",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Wholesalers"
+},
+{
+"rank": 278,
+"name": "Charter Communications",
+"country": "U.S.",
+"hqCity": "Stamford",
+"sector": "Telecommunications"
+},
+{
+"rank": 279,
+"name": "Sanofi",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Health Care"
+},
+{
+"rank": 280,
+"name": "American Airlines Group",
+"country": "U.S.",
+"hqCity": "Fort Worth",
+"sector": "Transportation"
+},
+{
+"rank": 281,
+"name": "China United Network Communications",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Telecommunications"
+},
+{
+"rank": 282,
+"name": "Repsol",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Energy"
+},
+{
+"rank": 283,
+"name": "Tyson Foods",
+"country": "U.S.",
+"hqCity": "Springdale",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 284,
+"name": "Maersk Group",
+"country": "Denmark",
+"hqCity": "Copenhagen",
+"sector": "Transportation"
+},
+{
+"rank": 285,
+"name": "China Huaneng Group",
+"country": "Mainland China",
+"hqCity": "Xiongan",
+"sector": "Energy"
+},
+{
+"rank": 286,
+"name": "Panasonic Holdings",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Technology"
+},
+{
+"rank": 287,
+"name": "Louis Dreyfus",
+"country": "Netherlands",
+"hqCity": "Rotterdam",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 288,
+"name": "Industrial Bank",
+"country": "Mainland China",
+"hqCity": "Fuzhou",
+"sector": "Financials"
+},
+{
+"rank": 289,
+"name": "Intel",
+"country": "U.S.",
+"hqCity": "Santa Clara",
+"sector": "Technology"
+},
+{
+"rank": 290,
+"name": "Bank of Nova Scotia",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Financials"
+},
+{
+"rank": 291,
+"name": "Hanwha",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Financials"
+},
+{
+"rank": 292,
+"name": "Enterprise Products Partners",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Energy"
+},
+{
+"rank": 293,
+"name": "Ingram Micro Holding",
+"country": "U.S.",
+"hqCity": "Irvine",
+"sector": "Wholesalers"
+},
+{
+"rank": 294,
+"name": "General Dynamics",
+"country": "U.S.",
+"hqCity": "Reston",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 295,
+"name": "Saint-Gobain",
+"country": "France",
+"hqCity": "Courbevoie",
+"sector": "Materials"
+},
+{
+"rank": 296,
+"name": "Uber Technologies",
+"country": "U.S.",
+"hqCity": "San Francisco",
+"sector": "Technology"
+},
+{
+"rank": 297,
+"name": "Taikang Insurance Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 298,
+"name": "Bharat Petroleum",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Energy"
+},
+{
+"rank": 299,
+"name": "Guangzhou Automobile Industry Group",
+"country": "Mainland China",
+"hqCity": "Guangzhou",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 300,
+"name": "SoftBank Group",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Telecommunications"
+},
+{
+"rank": 301,
+"name": "United Services Automobile Assn.",
+"country": "U.S.",
+"hqCity": "San Antonio",
+"sector": "Financials"
+},
+{
+"rank": 302,
+"name": "Olam Group",
+"country": "Singapore",
+"hqCity": "Singapore",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 303,
+"name": "Intesa Sanpaolo",
+"country": "Italy",
+"hqCity": "Turin",
+"sector": "Financials"
+},
+{
+"rank": 304,
+"name": "Bayer",
+"country": "Germany",
+"hqCity": "Leverkusen",
+"sector": "Health Care"
+},
+{
+"rank": 305,
+"name": "Iberdrola",
+"country": "Spain",
+"hqCity": "Bilbao",
+"sector": "Energy"
+},
+{
+"rank": 306,
+"name": "Jingye Group",
+"country": "Mainland China",
+"hqCity": "Shijiazhuang",
+"sector": "Materials"
+},
+{
+"rank": 307,
+"name": "BHP Group",
+"country": "Australia",
+"hqCity": "Melbourne",
+"sector": "Energy"
+},
+{
+"rank": 308,
+"name": "Caixa Econômica Federal",
+"country": "Brazil",
+"hqCity": "Brasilia",
+"sector": "Financials"
+},
+{
+"rank": 309,
+"name": "Zhejiang Communications Investment Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Transportation"
+},
+{
+"rank": 310,
+"name": "MS&AD Insurance Group Holdings",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 311,
+"name": "Meituan",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Retailing"
+},
+{
+"rank": 312,
+"name": "TIAA",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 313,
+"name": "Liberty Mutual Insurance Group",
+"country": "U.S.",
+"hqCity": "Boston",
+"sector": "Financials"
+},
+{
+"rank": 314,
+"name": "HD Hyundai",
+"country": "South Korea",
+"hqCity": "Seongnam-si, Gyeonggi-do",
+"sector": "Energy"
+},
+{
+"rank": 315,
+"name": "Veolia Environnement",
+"country": "France",
+"hqCity": "Aubervilliers",
+"sector": "Energy"
+},
+{
+"rank": 316,
+"name": "Denso",
+"country": "Japan",
+"hqCity": "Kariya",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 317,
+"name": "L'Oréal",
+"country": "France",
+"hqCity": "Clichy",
+"sector": "Household Products"
+},
+{
+"rank": 318,
+"name": "Meiji Yasuda Life Insurance",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 319,
+"name": "Dongfeng Motor",
+"country": "Mainland China",
+"hqCity": "Wuhan",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 320,
+"name": "América Móvil",
+"country": "Mexico",
+"hqCity": "Mexico City",
+"sector": "Telecommunications"
+},
+{
+"rank": 321,
+"name": "Travelers",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 322,
+"name": "Volvo Group",
+"country": "Sweden",
+"hqCity": "Gothenburg",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 323,
+"name": "Heraeus Holding",
+"country": "Germany",
+"hqCity": "Hanau",
+"sector": "Materials"
+},
+{
+"rank": 324,
+"name": "Sumitomo",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Wholesalers"
+},
+{
+"rank": 325,
+"name": "Zijin Mining Group",
+"country": "Mainland China",
+"hqCity": "Longyan",
+"sector": "Materials"
+},
+{
+"rank": 326,
+"name": "POSCO Holdings",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Materials"
+},
+{
+"rank": 327,
+"name": "SNCF Group",
+"country": "France",
+"hqCity": "St. Denis",
+"sector": "Transportation"
+},
+{
+"rank": 328,
+"name": "Bristol-Myers Squibb",
+"country": "U.S.",
+"hqCity": "Princeton",
+"sector": "Health Care"
+},
+{
+"rank": 329,
+"name": "Coca-Cola",
+"country": "U.S.",
+"hqCity": "Atlanta",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 330,
+"name": "Idemitsu Kosan",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Energy"
+},
+{
+"rank": 331,
+"name": "Vodafone Group",
+"country": "U.K.",
+"hqCity": "Newbury",
+"sector": "Telecommunications"
+},
+{
+"rank": 332,
+"name": "George Weston",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 333,
+"name": "Novo Nordisk",
+"country": "Denmark",
+"hqCity": "Bagsvaerd",
+"sector": "Health Care"
+},
+{
+"rank": 334,
+"name": "Fairfax Financial Holdings",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Financials"
+},
+{
+"rank": 335,
+"name": "Enbridge",
+"country": "Canada",
+"hqCity": "Calgary, Alberta",
+"sector": "Energy"
+},
+{
+"rank": 336,
+"name": "Nike",
+"country": "U.S.",
+"hqCity": "Beaverton",
+"sector": "Apparel"
+},
+{
+"rank": 337,
+"name": "Luxshare Precision Industry",
+"country": "Mainland China",
+"hqCity": "Dongguan",
+"sector": "Technology"
+},
+{
+"rank": 338,
+"name": "Compass Group",
+"country": "U.K.",
+"hqCity": "Chertsey",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 339,
+"name": "Massachusetts Mutual Life Insurance",
+"country": "U.S.",
+"hqCity": "Springfield",
+"sector": "Financials"
+},
+{
+"rank": 340,
+"name": "Susun Construction Group",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 341,
+"name": "GE Aerospace",
+"country": "U.S.",
+"hqCity": "Evendale",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 342,
+"name": "Deere",
+"country": "U.S.",
+"hqCity": "Moline",
+"sector": "Industrials"
+},
+{
+"rank": 343,
+"name": "Plains GP Holdings",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Energy"
+},
+{
+"rank": 344,
+"name": "Orange",
+"country": "France",
+"hqCity": "Issy-les-Moulineaux",
+"sector": "Telecommunications"
+},
+{
+"rank": 345,
+"name": "Ingka Holding (IKEA)",
+"country": "Netherlands",
+"hqCity": "Leiden",
+"sector": "Retailing"
+},
+{
+"rank": 346,
+"name": "Inditex",
+"country": "Spain",
+"hqCity": "A Coruna",
+"sector": "Retailing"
+},
+{
+"rank": 347,
+"name": "Molina Healthcare",
+"country": "U.S.",
+"hqCity": "Long Beach",
+"sector": "Health Care"
+},
+{
+"rank": 348,
+"name": "Schneider Electric",
+"country": "France",
+"hqCity": "Rueil-Malmaison",
+"sector": "Industrials"
+},
+{
+"rank": 349,
+"name": "Shanghai Pudong Development Bank",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Financials"
+},
+{
+"rank": 350,
+"name": "J Sainsbury",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 351,
+"name": "Netflix",
+"country": "U.S.",
+"hqCity": "Los Gatos",
+"sector": "Media"
+},
+{
+"rank": 352,
+"name": "Commonwealth Bank of Australia",
+"country": "Australia",
+"hqCity": "Sydney",
+"sector": "Financials"
+},
+{
+"rank": 353,
+"name": "UniCredit Group",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Financials"
+},
+{
+"rank": 354,
+"name": "Woolworths Group",
+"country": "Australia",
+"hqCity": "Bella Vista",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 355,
+"name": "Lufthansa Group",
+"country": "Germany",
+"hqCity": "Cologne",
+"sector": "Transportation"
+},
+{
+"rank": 356,
+"name": "Thermo Fisher Scientific",
+"country": "U.S.",
+"hqCity": "Waltham",
+"sector": "Health Care"
+},
+{
+"rank": 357,
+"name": "Canadian Imperial Bank of Commerce",
+"country": "Canada",
+"hqCity": "Toronto, Ontario",
+"sector": "Financials"
+},
+{
+"rank": 358,
+"name": "Abbott Laboratories",
+"country": "U.S.",
+"hqCity": "Abbott Park",
+"sector": "Health Care"
+},
+{
+"rank": 359,
+"name": "Qualcomm",
+"country": "U.S.",
+"hqCity": "San Diego",
+"sector": "Technology"
+},
+{
+"rank": 360,
+"name": "Swiss Re",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 361,
+"name": "China General Technology",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Wholesalers"
+},
+{
+"rank": 362,
+"name": "ANZ Group Holdings",
+"country": "Australia",
+"hqCity": "Docklands",
+"sector": "Financials"
+},
+{
+"rank": 363,
+"name": "Fomento Económico Mexicano",
+"country": "Mexico",
+"hqCity": "Monterrey",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 364,
+"name": "ZF Friedrichshafen",
+"country": "Germany",
+"hqCity": "Friedrichshafen",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 365,
+"name": "Northwestern Mutual",
+"country": "U.S.",
+"hqCity": "Milwaukee",
+"sector": "Financials"
+},
+{
+"rank": 366,
+"name": "China Huadian",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 367,
+"name": "Russian Railways",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 368,
+"name": "Siemens Energy",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Energy"
+},
+{
+"rank": 369,
+"name": "Mercadona",
+"country": "Spain",
+"hqCity": "Valencia",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 370,
+"name": "GSK",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Health Care"
+},
+{
+"rank": 371,
+"name": "Hyundai Mobis",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 372,
+"name": "S.F. Holding",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Transportation"
+},
+{
+"rank": 373,
+"name": "U.S. Bancorp",
+"country": "U.S.",
+"hqCity": "Minneapolis",
+"sector": "Financials"
+},
+{
+"rank": 374,
+"name": "Dollar General",
+"country": "U.S.",
+"hqCity": "Goodlettsville",
+"sector": "Retailing"
+},
+{
+"rank": 375,
+"name": "Coop Group",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 376,
+"name": "Telefónica",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Telecommunications"
+},
+{
+"rank": 377,
+"name": "Sinomach",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Industrials"
+},
+{
+"rank": 378,
+"name": "Haier Smart Home",
+"country": "Mainland China",
+"hqCity": "Qingdao",
+"sector": "Industrials"
+},
+{
+"rank": 379,
+"name": "Magna International",
+"country": "Canada",
+"hqCity": "Aurora, Ontario",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 380,
+"name": "Tokyo Electric Power",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Energy"
+},
+{
+"rank": 381,
+"name": "Northrop Grumman",
+"country": "U.S.",
+"hqCity": "Falls Church",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 382,
+"name": "Magnit",
+"country": "Russia",
+"hqCity": "Krasnodar",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 383,
+"name": "Chery Automobile",
+"country": "Mainland China",
+"hqCity": "Wuhu",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 384,
+"name": "Suzuki Motor",
+"country": "Japan",
+"hqCity": "Hamamatsu",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 385,
+"name": "Best Buy",
+"country": "U.S.",
+"hqCity": "Richfield",
+"sector": "Retailing"
+},
+{
+"rank": 386,
+"name": "Salesforce",
+"country": "U.S.",
+"hqCity": "San Francisco",
+"sector": "Technology"
+},
+{
+"rank": 387,
+"name": "SAP",
+"country": "Germany",
+"hqCity": "Walldorf",
+"sector": "Technology"
+},
+{
+"rank": 388,
+"name": "KB Financial Group",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Financials"
+},
+{
+"rank": 389,
+"name": "Guangzhou Industrial Investment Holdings",
+"country": "Mainland China",
+"hqCity": "Guangzhou",
+"sector": "Industrials"
+},
+{
+"rank": 390,
+"name": "Jinneng Holding Group",
+"country": "Mainland China",
+"hqCity": "Datong",
+"sector": "Energy"
+},
+{
+"rank": 391,
+"name": "Shandong Hi-Speed Group",
+"country": "Mainland China",
+"hqCity": "Jinan",
+"sector": "Transportation"
+},
+{
+"rank": 392,
+"name": "China National Building Material Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Materials"
+},
+{
+"rank": 393,
+"name": "Shaanxi Yanchang Petroleum (Group)",
+"country": "Mainland China",
+"hqCity": "Xi'an",
+"sector": "Energy"
+},
+{
+"rank": 394,
+"name": "Bank of New York (BNY)",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Financials"
+},
+{
+"rank": 395,
+"name": "Honeywell Technologies",
+"country": "U.S.",
+"hqCity": "Charlotte",
+"sector": "Industrials"
+},
+{
+"rank": 396,
+"name": "Philip Morris International",
+"country": "U.S.",
+"hqCity": "Stamford",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 397,
+"name": "Standard Chartered",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 398,
+"name": "Jerónimo Martins",
+"country": "Portugal",
+"hqCity": "Lisbon",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 399,
+"name": "Tata Motors Passenger Vehicles",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 400,
+"name": "CBRE Group",
+"country": "U.S.",
+"hqCity": "Dallas",
+"sector": "Financials"
+},
+{
+"rank": 401,
+"name": "KDDI",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Telecommunications"
+},
+{
+"rank": 402,
+"name": "DZ Bank",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Financials"
+},
+{
+"rank": 403,
+"name": "Visa",
+"country": "U.S.",
+"hqCity": "San Francisco",
+"sector": "Financials"
+},
+{
+"rank": 404,
+"name": "Dow",
+"country": "U.S.",
+"hqCity": "Midland",
+"sector": "Chemicals"
+},
+{
+"rank": 405,
+"name": "NatWest Group",
+"country": "U.K.",
+"hqCity": "Edinburgh",
+"sector": "Financials"
+},
+{
+"rank": 406,
+"name": "Guangdong Guangxin Holdings Group",
+"country": "Mainland China",
+"hqCity": "Guangzhou",
+"sector": "Financials"
+},
+{
+"rank": 407,
+"name": "St. James's Place",
+"country": "U.K.",
+"hqCity": "Cirencester",
+"sector": "Financials"
+},
+{
+"rank": 408,
+"name": "Sumitomo Life Insurance",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Financials"
+},
+{
+"rank": 409,
+"name": "AIA",
+"country": "Mainland China",
+"hqCity": "Hong Kong",
+"sector": "Financials"
+},
+{
+"rank": 410,
+"name": "CRRC Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Industrials"
+},
+{
+"rank": 411,
+"name": "Shanghai Pharmaceuticals Holding",
+"country": "Mainland China",
+"hqCity": "Shanghai",
+"sector": "Health Care"
+},
+{
+"rank": 412,
+"name": "US Foods Holding",
+"country": "U.S.",
+"hqCity": "Rosemont",
+"sector": "Wholesalers"
+},
+{
+"rank": 413,
+"name": "Beijing Automotive Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 414,
+"name": "New China Life Insurance",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 415,
+"name": "Hangzhou Iron and Steel Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Materials"
+},
+{
+"rank": 416,
+"name": "Mitsubishi Electric",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Industrials"
+},
+{
+"rank": 417,
+"name": "Energie Baden-Württemberg",
+"country": "Germany",
+"hqCity": "Karlsruhe",
+"sector": "Energy"
+},
+{
+"rank": 418,
+"name": "La Poste",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Transportation"
+},
+{
+"rank": 419,
+"name": "Hangzhou Industrial Investment Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Financials"
+},
+{
+"rank": 420,
+"name": "National Australia Bank",
+"country": "Australia",
+"hqCity": "Melbourne",
+"sector": "Financials"
+},
+{
+"rank": 421,
+"name": "Shenzhen Investment Holdings",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Financials"
+},
+{
+"rank": 422,
+"name": "Mondelēz International",
+"country": "U.S.",
+"hqCity": "Chicago",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 423,
+"name": "Mapfre Group",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Financials"
+},
+{
+"rank": 424,
+"name": "Vale",
+"country": "Brazil",
+"hqCity": "Rio de Janeiro",
+"sector": "Energy"
+},
+{
+"rank": 425,
+"name": "CDP Group",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Financials"
+},
+{
+"rank": 426,
+"name": "Lithia Motors",
+"country": "U.S.",
+"hqCity": "Medford",
+"sector": "Retailing"
+},
+{
+"rank": 427,
+"name": "GE Vernova",
+"country": "U.S.",
+"hqCity": "Cambridge",
+"sector": "Energy"
+},
+{
+"rank": 428,
+"name": "Shandong Gold Group",
+"country": "Mainland China",
+"hqCity": "Jinan",
+"sector": "Materials"
+},
+{
+"rank": 429,
+"name": "QNB Group",
+"country": "Qatar",
+"hqCity": "Doha",
+"sector": "Financials"
+},
+{
+"rank": 430,
+"name": "Guangzhou Municipal Construction Group",
+"country": "Mainland China",
+"hqCity": "Guangzhou",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 431,
+"name": "WT Microelectronics",
+"country": "Taiwan",
+"hqCity": "New Taipei City",
+"sector": "Wholesalers"
+},
+{
+"rank": 432,
+"name": "Standard Life",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 433,
+"name": "Hailiang Group",
+"country": "Mainland China",
+"hqCity": "Hangzhou",
+"sector": "Wholesalers"
+},
+{
+"rank": 434,
+"name": "International Airlines Group",
+"country": "U.K.",
+"hqCity": "Harmondsworth",
+"sector": "Transportation"
+},
+{
+"rank": 435,
+"name": "CRH",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Materials"
+},
+{
+"rank": 436,
+"name": "TongLing Nonferrous Metals Group",
+"country": "Mainland China",
+"hqCity": "Tongling",
+"sector": "Materials"
+},
+{
+"rank": 437,
+"name": "DSV",
+"country": "Denmark",
+"hqCity": "Hedehusene",
+"sector": "Transportation"
+},
+{
+"rank": 438,
+"name": "Micron Technology",
+"country": "U.S.",
+"hqCity": "Boise",
+"sector": "Technology"
+},
+{
+"rank": 439,
+"name": "Deutsche Bahn",
+"country": "Germany",
+"hqCity": "Berlin",
+"sector": "Transportation"
+},
+{
+"rank": 440,
+"name": "Westpac Banking",
+"country": "Australia",
+"hqCity": "Sydney",
+"sector": "Financials"
+},
+{
+"rank": 441,
+"name": "BAE Systems",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 442,
+"name": "Warner Bros. Discovery",
+"country": "U.S.",
+"hqCity": "New York",
+"sector": "Media"
+},
+{
+"rank": 443,
+"name": "Mitsubishi Heavy Industries",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Industrials"
+},
+{
+"rank": 444,
+"name": "Air France-KLM Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Transportation"
+},
+{
+"rank": 445,
+"name": "Shudao Investment Group",
+"country": "Mainland China",
+"hqCity": "Chengdu",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 446,
+"name": "Starbucks",
+"country": "U.S.",
+"hqCity": "Seattle",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 447,
+"name": "China Minsheng Banking",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Financials"
+},
+{
+"rank": 448,
+"name": "Migros Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 449,
+"name": "Daiwa House Industry",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 450,
+"name": "Jiangsu Shagang Group",
+"country": "Mainland China",
+"hqCity": "Zhangjiagang",
+"sector": "Materials"
+},
+{
+"rank": 451,
+"name": "China Electronics",
+"country": "Mainland China",
+"hqCity": "Shenzhen",
+"sector": "Technology"
+},
+{
+"rank": 452,
+"name": "World Kinect",
+"country": "U.S.",
+"hqCity": "Miami",
+"sector": "Energy"
+},
+{
+"rank": 453,
+"name": "ASML Holding",
+"country": "Netherlands",
+"hqCity": "Veldhoven",
+"sector": "Technology"
+},
+{
+"rank": 454,
+"name": "Amgen",
+"country": "U.S.",
+"hqCity": "Thousand Oaks",
+"sector": "Health Care"
+},
+{
+"rank": 455,
+"name": "ThyssenKrupp",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Materials"
+},
+{
+"rank": 456,
+"name": "China Datang",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Energy"
+},
+{
+"rank": 457,
+"name": "CK Hutchison Holdings",
+"country": "Mainland China",
+"hqCity": "Hong Kong",
+"sector": "Retailing"
+},
+{
+"rank": 458,
+"name": "OMV Group",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Energy"
+},
+{
+"rank": 459,
+"name": "Pegatron",
+"country": "Taiwan",
+"hqCity": "Taipei",
+"sector": "Technology"
+},
+{
+"rank": 460,
+"name": "SLB",
+"country": "U.S.",
+"hqCity": "Houston",
+"sector": "Energy"
+},
+{
+"rank": 461,
+"name": "Safran",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 462,
+"name": "Sompo Holdings",
+"country": "Japan",
+"hqCity": "Tokyo",
+"sector": "Financials"
+},
+{
+"rank": 463,
+"name": "Hunan Iron & Steel Group",
+"country": "Mainland China",
+"hqCity": "Changsha",
+"sector": "Materials"
+},
+{
+"rank": 464,
+"name": "Tongwei Group",
+"country": "Mainland China",
+"hqCity": "Chengdu",
+"sector": "Energy"
+},
+{
+"rank": 465,
+"name": "Cenovus Energy",
+"country": "Canada",
+"hqCity": "Calgary, Alberta",
+"sector": "Energy"
+},
+{
+"rank": 466,
+"name": "ABB",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Industrials"
+},
+{
+"rank": 467,
+"name": "Guangzhou Pharmaceutical Holdings",
+"country": "Mainland China",
+"hqCity": "Guangzhou",
+"sector": "Health Care"
+},
+{
+"rank": 468,
+"name": "CHS",
+"country": "U.S.",
+"hqCity": "Inver Grove Heights",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 469,
+"name": "Perusahaan Listrik Negara",
+"country": "Indonesia",
+"hqCity": "Jakarta",
+"sector": "Energy"
+},
+{
+"rank": 470,
+"name": "CFE",
+"country": "Mexico",
+"hqCity": "Mexico City",
+"sector": "Energy"
+},
+{
+"rank": 471,
+"name": "ICICI Bank",
+"country": "India",
+"hqCity": "Mumbai",
+"sector": "Financials"
+},
+{
+"rank": 472,
+"name": "Suncor Energy",
+"country": "Canada",
+"hqCity": "Calgary, Alberta",
+"sector": "Energy"
+},
+{
+"rank": 473,
+"name": "Landesbank Baden-Württemberg",
+"country": "Germany",
+"hqCity": "Stuttgart",
+"sector": "Financials"
+},
+{
+"rank": 474,
+"name": "Emirates Group",
+"country": "United Arab Emirates",
+"hqCity": "Dubai",
+"sector": "Transportation"
+},
+{
+"rank": 475,
+"name": "Delong Steel Industry Group",
+"country": "Mainland China",
+"hqCity": "Tianjin",
+"sector": "Materials"
+},
+{
+"rank": 476,
+"name": "Power Corp. of Canada",
+"country": "Canada",
+"hqCity": "Montreal, Quebec",
+"sector": "Financials"
+},
+{
+"rank": 477,
+"name": "Rabobank Group",
+"country": "Netherlands",
+"hqCity": "Utrecht",
+"sector": "Financials"
+},
+{
+"rank": 478,
+"name": "Advanced Micro Devices",
+"country": "U.S.",
+"hqCity": "Santa Clara",
+"sector": "Technology"
+},
+{
+"rank": 479,
+"name": "Coupang",
+"country": "U.S.",
+"hqCity": "Seattle",
+"sector": "Retailing"
+},
+{
+"rank": 480,
+"name": "New Hope Holding Group",
+"country": "Mainland China",
+"hqCity": "Chengdu",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 481,
+"name": "Hewlett Packard Enterprise",
+"country": "U.S.",
+"hqCity": "Spring",
+"sector": "Technology"
+},
+{
+"rank": 482,
+"name": "D.R. Horton",
+"country": "U.S.",
+"hqCity": "Arlington",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 483,
+"name": "Jardine Matheson",
+"country": "Mainland China",
+"hqCity": "Hong Kong",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 484,
+"name": "Beijing Jianlong Heavy Industry Group",
+"country": "Mainland China",
+"hqCity": "Beijing",
+"sector": "Materials"
+},
+{
+"rank": 485,
+"name": "Lennar Corporation",
+"country": "U.S.",
+"hqCity": "Miami",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 486,
+"name": "Gazprombank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 487,
+"name": "PNC Financial Services Group",
+"country": "U.S.",
+"hqCity": "Pittsburgh",
+"sector": "Financials"
+},
+{
+"rank": 488,
+"name": "Linde",
+"country": "U.K.",
+"hqCity": "Woking, Surrey",
+"sector": "Chemicals"
+},
+{
+"rank": 489,
+"name": "Aisin",
+"country": "Japan",
+"hqCity": "Kariya",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 490,
+"name": "Sumitomo Electric Industries",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 491,
+"name": "Ansteel Group",
+"country": "Mainland China",
+"hqCity": "Anshan",
+"sector": "Materials"
+},
+{
+"rank": 492,
+"name": "Vibra Energia",
+"country": "Brazil",
+"hqCity": "Rio de Janeiro",
+"sector": "Energy"
+},
+{
+"rank": 493,
+"name": "British American Tobacco",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 494,
+"name": "Cummins",
+"country": "U.S.",
+"hqCity": "Columbus",
+"sector": "Industrials"
+},
+{
+"rank": 495,
+"name": "Oneok",
+"country": "U.S.",
+"hqCity": "Tulsa",
+"sector": "Energy"
+},
+{
+"rank": 496,
+"name": "Medtronic",
+"country": "Ireland",
+"hqCity": "Galway",
+"sector": "Health Care"
+},
+{
+"rank": 497,
+"name": "Guangxi Investment Group",
+"country": "Mainland China",
+"hqCity": "Nanning",
+"sector": "Financials"
+},
+{
+"rank": 498,
+"name": "Daikin Industries",
+"country": "Japan",
+"hqCity": "Osaka",
+"sector": "Industrials"
+},
+{
+"rank": 499,
+"name": "LG Chem",
+"country": "South Korea",
+"hqCity": "Seoul",
+"sector": "Chemicals"
+},
+{
+"rank": 500,
+"name": "PayPal Holdings",
+"country": "U.S.",
+"hqCity": "San Jose",
+"sector": "Financials"
+}
+]
+},
+"europe500": {
+"title": "Fortune 500 Europe 2026",
+"url": "https://fortune.com/europe/ranking/fortune500-europe/2026/",
+"companies": [
+{
+"rank": 1,
+"name": "Volkswagen",
+"country": "Germany",
+"hqCity": "Wolfsburg",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 2,
+"name": "Shell",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 3,
+"name": "Glencore",
+"country": "Switzerland",
+"hqCity": "Baar",
+"sector": "Energy"
+},
+{
+"rank": 4,
+"name": "BP",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 5,
+"name": "TotalEnergies",
+"country": "France",
+"hqCity": "Courbevoie",
+"sector": "Energy"
+},
+{
+"rank": 6,
+"name": "Stellantis",
+"country": "Netherlands",
+"hqCity": "Hoofddorp",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 7,
+"name": "BMW Group",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 8,
+"name": "Mercedes-Benz Group",
+"country": "Germany",
+"hqCity": "Stuttgart",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 9,
+"name": "Banco Santander",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Financials"
+},
+{
+"rank": 10,
+"name": "BNP Paribas",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 11,
+"name": "HSBC Holdings",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 12,
+"name": "Sberbank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 13,
+"name": "Deutsche Telekom",
+"country": "Germany",
+"hqCity": "Bonn",
+"sector": "Telecommunications"
+},
+{
+"rank": 14,
+"name": "Allianz",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Financials"
+},
+{
+"rank": 15,
+"name": "Electricité de France",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Energy"
+},
+{
+"rank": 16,
+"name": "Gazprom",
+"country": "Russia",
+"hqCity": "St. Petersburg",
+"sector": "Energy"
+},
+{
+"rank": 17,
+"name": "Nestlé",
+"country": "Switzerland",
+"hqCity": "Vevey",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 18,
+"name": "AXA",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 19,
+"name": "Equinor",
+"country": "Norway",
+"hqCity": "Stavanger",
+"sector": "Energy"
+},
+{
+"rank": 20,
+"name": "Royal Ahold Delhaize",
+"country": "Netherlands",
+"hqCity": "Zaandam",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 21,
+"name": "REWE Group",
+"country": "Germany",
+"hqCity": "Cologne",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 22,
+"name": "Bosch Group",
+"country": "Germany",
+"hqCity": "Gerlingen-Schillerhöhe",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 23,
+"name": "Société Générale",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 24,
+"name": "Tesco",
+"country": "U.K.",
+"hqCity": "Welwyn Garden City",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 25,
+"name": "Carrefour",
+"country": "France",
+"hqCity": "Massy",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 26,
+"name": "Rosneft Oil",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 27,
+"name": "ENI",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Energy"
+},
+{
+"rank": 28,
+"name": "DHL Group",
+"country": "Germany",
+"hqCity": "Bonn",
+"sector": "Transportation"
+},
+{
+"rank": 29,
+"name": "Christian Dior",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Apparel"
+},
+{
+"rank": 30,
+"name": "Enel",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Energy"
+},
+{
+"rank": 31,
+"name": "E.ON",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Energy"
+},
+{
+"rank": 32,
+"name": "Siemens",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Industrials"
+},
+{
+"rank": 33,
+"name": "Banco Bilbao Vizcaya Argentaria",
+"country": "Spain",
+"hqCity": "Bilbao",
+"sector": "Financials"
+},
+{
+"rank": 34,
+"name": "JBS",
+"country": "Netherlands",
+"hqCity": "Amstelveen",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 35,
+"name": "Lloyds Banking Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 36,
+"name": "Vinci",
+"country": "France",
+"hqCity": "Nanterre",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 37,
+"name": "Crédit Agricole",
+"country": "France",
+"hqCity": "Montrouge",
+"sector": "Financials"
+},
+{
+"rank": 38,
+"name": "Airbus",
+"country": "Netherlands",
+"hqCity": "Leiden",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 39,
+"name": "Engie",
+"country": "France",
+"hqCity": "La Garenne-Colombes",
+"sector": "Energy"
+},
+{
+"rank": 40,
+"name": "Groupe BPCE",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 41,
+"name": "UBS Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 42,
+"name": "Roche Group",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Health Care"
+},
+{
+"rank": 43,
+"name": "EP Group",
+"country": "Czech Republic",
+"hqCity": "Prague",
+"sector": "Energy"
+},
+{
+"rank": 44,
+"name": "Barclays",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 45,
+"name": "ING Group",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Financials"
+},
+{
+"rank": 46,
+"name": "Deutsche Bank",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Financials"
+},
+{
+"rank": 47,
+"name": "BASF",
+"country": "Germany",
+"hqCity": "Ludwigshafen",
+"sector": "Chemicals"
+},
+{
+"rank": 48,
+"name": "Orlen",
+"country": "Poland",
+"hqCity": "Plock",
+"sector": "Energy"
+},
+{
+"rank": 49,
+"name": "Bunge Global",
+"country": "Switzerland",
+"hqCity": "Geneva",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 50,
+"name": "VTB Bank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 51,
+"name": "Munich Re Group",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Financials"
+},
+{
+"rank": 52,
+"name": "Zurich Insurance Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 53,
+"name": "Koç Holding",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 54,
+"name": "Accenture",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Technology"
+},
+{
+"rank": 55,
+"name": "Uniper",
+"country": "Germany",
+"hqCity": "Düsseldorf",
+"sector": "Energy"
+},
+{
+"rank": 56,
+"name": "Groupe Caisse des Dépôts",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 57,
+"name": "Assicurazioni Generali",
+"country": "Italy",
+"hqCity": "Trieste",
+"sector": "Financials"
+},
+{
+"rank": 58,
+"name": "Unilever",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Household Products"
+},
+{
+"rank": 59,
+"name": "Renault",
+"country": "France",
+"hqCity": "Boulogne-Billancourt",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 60,
+"name": "Bouygues",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 61,
+"name": "Edeka Zentrale",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Wholesalers"
+},
+{
+"rank": 62,
+"name": "Lukoil",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 63,
+"name": "ArcelorMittal",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Materials"
+},
+{
+"rank": 64,
+"name": "Chubb",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 65,
+"name": "Anheuser-Busch InBev",
+"country": "Belgium",
+"hqCity": "Leuven",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 66,
+"name": "AstraZeneca",
+"country": "U.K.",
+"hqCity": "Cambridge",
+"sector": "Health Care"
+},
+{
+"rank": 67,
+"name": "Rio Tinto Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 68,
+"name": "Crédit Mutuel Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 69,
+"name": "Novartis",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Health Care"
+},
+{
+"rank": 70,
+"name": "Talanx",
+"country": "Germany",
+"hqCity": "Hanover",
+"sector": "Financials"
+},
+{
+"rank": 71,
+"name": "ACS",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 72,
+"name": "Daimler Truck Holding",
+"country": "Germany",
+"hqCity": "Leinfelden-Echterdingen",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 73,
+"name": "X5 Group",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Wholesalers"
+},
+{
+"rank": 74,
+"name": "Sanofi",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Health Care"
+},
+{
+"rank": 75,
+"name": "Repsol",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Energy"
+},
+{
+"rank": 76,
+"name": "Maersk Group",
+"country": "Denmark",
+"hqCity": "Copenhagen",
+"sector": "Transportation"
+},
+{
+"rank": 77,
+"name": "Louis Dreyfus",
+"country": "Netherlands",
+"hqCity": "Rotterdam",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 78,
+"name": "Saint-Gobain",
+"country": "France",
+"hqCity": "Courbevoie",
+"sector": "Materials"
+},
+{
+"rank": 79,
+"name": "Unédic",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 80,
+"name": "Intesa Sanpaolo",
+"country": "Italy",
+"hqCity": "Turin",
+"sector": "Financials"
+},
+{
+"rank": 81,
+"name": "Bayer",
+"country": "Germany",
+"hqCity": "Leverkusen",
+"sector": "Health Care"
+},
+{
+"rank": 82,
+"name": "Iberdrola",
+"country": "Spain",
+"hqCity": "Bilbao",
+"sector": "Energy"
+},
+{
+"rank": 83,
+"name": "Veolia Environnement",
+"country": "France",
+"hqCity": "Aubervilliers",
+"sector": "Energy"
+},
+{
+"rank": 84,
+"name": "L'Oréal",
+"country": "France",
+"hqCity": "Clichy",
+"sector": "Household Products"
+},
+{
+"rank": 85,
+"name": "Volvo Group",
+"country": "Sweden",
+"hqCity": "Gothenburg",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 86,
+"name": "Heraeus Holding",
+"country": "Germany",
+"hqCity": "Hanau",
+"sector": "Materials"
+},
+{
+"rank": 87,
+"name": "SNCF Group",
+"country": "France",
+"hqCity": "St. Denis",
+"sector": "Transportation"
+},
+{
+"rank": 88,
+"name": "Vodafone Group",
+"country": "U.K.",
+"hqCity": "Newbury",
+"sector": "Telecommunications"
+},
+{
+"rank": 89,
+"name": "Novo Nordisk",
+"country": "Denmark",
+"hqCity": "Bagsvaerd",
+"sector": "Health Care"
+},
+{
+"rank": 90,
+"name": "Compass Group",
+"country": "U.K.",
+"hqCity": "Chertsey",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 91,
+"name": "Orange",
+"country": "France",
+"hqCity": "Issy-les-Moulineaux",
+"sector": "Telecommunications"
+},
+{
+"rank": 92,
+"name": "Ingka Holding (IKEA)",
+"country": "Netherlands",
+"hqCity": "Leiden",
+"sector": "Retailing"
+},
+{
+"rank": 93,
+"name": "Inditex",
+"country": "Spain",
+"hqCity": "A Coruña",
+"sector": "Retailing"
+},
+{
+"rank": 94,
+"name": "Schneider Electric",
+"country": "France",
+"hqCity": "Rueil-Malmaison",
+"sector": "Industrials"
+},
+{
+"rank": 95,
+"name": "J Sainsbury",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 96,
+"name": "UniCredit Group",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Financials"
+},
+{
+"rank": 97,
+"name": "Lufthansa Group",
+"country": "Germany",
+"hqCity": "Cologne",
+"sector": "Transportation"
+},
+{
+"rank": 98,
+"name": "Swiss Re",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 99,
+"name": "ZF Friedrichshafen",
+"country": "Germany",
+"hqCity": "Friedrichshafen",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 100,
+"name": "Russian Railways",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Transportation"
+},
+{
+"rank": 101,
+"name": "Siemens Energy",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Energy"
+},
+{
+"rank": 102,
+"name": "Mercadona",
+"country": "Spain",
+"hqCity": "Valencia",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 103,
+"name": "GSK",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Health Care"
+},
+{
+"rank": 104,
+"name": "Coop Group",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 105,
+"name": "Telefónica",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Telecommunications"
+},
+{
+"rank": 106,
+"name": "Magnit",
+"country": "Russia",
+"hqCity": "Krasnodar",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 107,
+"name": "SAP",
+"country": "Germany",
+"hqCity": "Walldorf",
+"sector": "Technology"
+},
+{
+"rank": 108,
+"name": "Standard Chartered",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 109,
+"name": "Jerónimo Martins",
+"country": "Portugal",
+"hqCity": "Lisbon",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 110,
+"name": "DZ Bank",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Financials"
+},
+{
+"rank": 111,
+"name": "NatWest Group",
+"country": "U.K.",
+"hqCity": "Edinburgh",
+"sector": "Financials"
+},
+{
+"rank": 112,
+"name": "St. James's Place",
+"country": "U.K.",
+"hqCity": "Cirencester",
+"sector": "Financials"
+},
+{
+"rank": 113,
+"name": "Energie Baden-Württemberg",
+"country": "Germany",
+"hqCity": "Karlsruhe",
+"sector": "Energy"
+},
+{
+"rank": 114,
+"name": "Mapfre Group",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Financials"
+},
+{
+"rank": 115,
+"name": "CDP Group",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Financials"
+},
+{
+"rank": 116,
+"name": "Standard Life",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 117,
+"name": "International Airlines Group",
+"country": "U.K.",
+"hqCity": "Harmondsworth",
+"sector": "Transportation"
+},
+{
+"rank": 118,
+"name": "CRH",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Materials"
+},
+{
+"rank": 119,
+"name": "DSV",
+"country": "Denmark",
+"hqCity": "Hedehusene",
+"sector": "Transportation"
+},
+{
+"rank": 120,
+"name": "Deutsche Bahn",
+"country": "Germany",
+"hqCity": "Berlin",
+"sector": "Transportation"
+},
+{
+"rank": 121,
+"name": "BAE Systems",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 122,
+"name": "Air France-KLM Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Transportation"
+},
+{
+"rank": 123,
+"name": "Migros Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 124,
+"name": "ASML Holding",
+"country": "Netherlands",
+"hqCity": "Veldhoven",
+"sector": "Technology"
+},
+{
+"rank": 125,
+"name": "Medtronic",
+"country": "Ireland",
+"hqCity": "Galway",
+"sector": "Health Care"
+},
+{
+"rank": 126,
+"name": "ThyssenKrupp",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Materials"
+},
+{
+"rank": 127,
+"name": "OMV Group",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Energy"
+},
+{
+"rank": 128,
+"name": "Safran",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 129,
+"name": "ABB",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Industrials"
+},
+{
+"rank": 130,
+"name": "Landesbank Baden-Württemberg",
+"country": "Germany",
+"hqCity": "Stuttgart",
+"sector": "Financials"
+},
+{
+"rank": 131,
+"name": "Rabobank Group",
+"country": "Netherlands",
+"hqCity": "Utrecht",
+"sector": "Financials"
+},
+{
+"rank": 132,
+"name": "Covéa Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 133,
+"name": "Gazprombank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 134,
+"name": "ASDA Group",
+"country": "U.K.",
+"hqCity": "Leeds",
+"sector": "Retailing"
+},
+{
+"rank": 135,
+"name": "Linde",
+"country": "U.K.",
+"hqCity": "Woking, Surrey",
+"sector": "Chemicals"
+},
+{
+"rank": 136,
+"name": "British American Tobacco",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 137,
+"name": "Atomenergoprom",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 138,
+"name": "Achmea",
+"country": "Netherlands",
+"hqCity": "Zeist",
+"sector": "Financials"
+},
+{
+"rank": 139,
+"name": "Heineken",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 140,
+"name": "LyondellBasell Industries",
+"country": "Netherlands",
+"hqCity": "Rotterdam",
+"sector": "Chemicals"
+},
+{
+"rank": 141,
+"name": "EssilorLuxottica",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Retailing"
+},
+{
+"rank": 142,
+"name": "Smurfit Westrock",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Materials"
+},
+{
+"rank": 143,
+"name": "VakıfBank",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Financials"
+},
+{
+"rank": 144,
+"name": "Danone",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 145,
+"name": "Air Liquide",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Chemicals"
+},
+{
+"rank": 146,
+"name": "Sabanci Holding",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Financials"
+},
+{
+"rank": 147,
+"name": "Forvia",
+"country": "France",
+"hqCity": "Nanterre",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 148,
+"name": "Eiffage",
+"country": "France",
+"hqCity": "Vélizy-Villacoublay",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 149,
+"name": "Kuehne + Nagel International",
+"country": "Switzerland",
+"hqCity": "Schindellegi",
+"sector": "Transportation"
+},
+{
+"rank": 150,
+"name": "Michelin",
+"country": "France",
+"hqCity": "Clermont-Ferrand",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 151,
+"name": "Işbank",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Financials"
+},
+{
+"rank": 152,
+"name": "CaixaBank",
+"country": "Spain",
+"hqCity": "Valencia",
+"sector": "Financials"
+},
+{
+"rank": 153,
+"name": "Adidas",
+"country": "Germany",
+"hqCity": "Herzogenaurach",
+"sector": "Apparel"
+},
+{
+"rank": 154,
+"name": "Rolls-Royce Holdings",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 155,
+"name": "Commerzbank",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Financials"
+},
+{
+"rank": 156,
+"name": "Eaton",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Industrials"
+},
+{
+"rank": 157,
+"name": "Johnson Controls International",
+"country": "Ireland",
+"hqCity": "Cork",
+"sector": "Industrials"
+},
+{
+"rank": 158,
+"name": "KBC Group",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Financials"
+},
+{
+"rank": 159,
+"name": "TUI",
+"country": "Germany",
+"hqCity": "Hanover",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 160,
+"name": "Schaeffler",
+"country": "Germany",
+"hqCity": "Herzogenaurach",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 161,
+"name": "Sodexo",
+"country": "France",
+"hqCity": "Issy-les-Moulineaux",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 162,
+"name": "BT Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Telecommunications"
+},
+{
+"rank": 163,
+"name": "Halkbank",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Financials"
+},
+{
+"rank": 164,
+"name": "Richemont",
+"country": "Switzerland",
+"hqCity": "Geneva",
+"sector": "Apparel"
+},
+{
+"rank": 165,
+"name": "Adecco Group",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Business Services"
+},
+{
+"rank": 166,
+"name": "Randstad",
+"country": "Netherlands",
+"hqCity": "Diemen",
+"sector": "Business Services"
+},
+{
+"rank": 167,
+"name": "Fresenius",
+"country": "Germany",
+"hqCity": "Bad Homburg",
+"sector": "Health Care"
+},
+{
+"rank": 168,
+"name": "Wittington Investments",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 169,
+"name": "Nordea Bank",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Financials"
+},
+{
+"rank": 170,
+"name": "Centrica",
+"country": "U.K.",
+"hqCity": "Windsor",
+"sector": "Energy"
+},
+{
+"rank": 171,
+"name": "Ceconomy",
+"country": "Germany",
+"hqCity": "Düsseldorf",
+"sector": "Retailing"
+},
+{
+"rank": 172,
+"name": "Capgemini",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Technology"
+},
+{
+"rank": 173,
+"name": "Acciona",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Energy"
+},
+{
+"rank": 174,
+"name": "Thales Group",
+"country": "France",
+"hqCity": "Meudon",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 175,
+"name": "MOL Group",
+"country": "Hungary",
+"hqCity": "Budapest",
+"sector": "Energy"
+},
+{
+"rank": 176,
+"name": "Imperial Brands",
+"country": "U.K.",
+"hqCity": "Bristol",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 177,
+"name": "Heidelberg Materials",
+"country": "Germany",
+"hqCity": "Heidelberg",
+"sector": "Materials"
+},
+{
+"rank": 178,
+"name": "Ericsson",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Technology"
+},
+{
+"rank": 179,
+"name": "Turkish Airlines",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Transportation"
+},
+{
+"rank": 180,
+"name": "M&G",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 181,
+"name": "Vattenfall",
+"country": "Sweden",
+"hqCity": "Solna",
+"sector": "Energy"
+},
+{
+"rank": 182,
+"name": "Nationwide Building Society",
+"country": "U.K.",
+"hqCity": "Swindon",
+"sector": "Financials"
+},
+{
+"rank": 183,
+"name": "Merck KGaA",
+"country": "Germany",
+"hqCity": "Darmstadt",
+"sector": "Health Care"
+},
+{
+"rank": 184,
+"name": "Erste Group Bank",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Financials"
+},
+{
+"rank": 185,
+"name": "Poste Italiane",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Financials"
+},
+{
+"rank": 186,
+"name": "National Grid",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 187,
+"name": "SHV Holdings",
+"country": "Netherlands",
+"hqCity": "Utrecht",
+"sector": "Wholesalers"
+},
+{
+"rank": 188,
+"name": "Valeo",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 189,
+"name": "Coca-Cola Europacific Partners",
+"country": "U.K.",
+"hqCity": "Uxbridge",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 190,
+"name": "Amcor",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Materials"
+},
+{
+"rank": 191,
+"name": "Würth Group",
+"country": "Germany",
+"hqCity": "Künzelsau",
+"sector": "Wholesalers"
+},
+{
+"rank": 192,
+"name": "Marks & Spencer",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 193,
+"name": "Henkel",
+"country": "Germany",
+"hqCity": "Düsseldorf",
+"sector": "Household Products"
+},
+{
+"rank": 194,
+"name": "Prysmian",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Industrials"
+},
+{
+"rank": 195,
+"name": "H&M Hennes & Mauritz",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Retailing"
+},
+{
+"rank": 196,
+"name": "Galp Energia",
+"country": "Portugal",
+"hqCity": "Lisbon",
+"sector": "Energy"
+},
+{
+"rank": 197,
+"name": "DCC Energy",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Energy"
+},
+{
+"rank": 198,
+"name": "Nokia",
+"country": "Finland",
+"hqCity": "Espoo",
+"sector": "Technology"
+},
+{
+"rank": 199,
+"name": "Investor",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Financials"
+},
+{
+"rank": 200,
+"name": "Anglo American",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 201,
+"name": "Alstom",
+"country": "France",
+"hqCity": "Saint-Ouen",
+"sector": "Industrials"
+},
+{
+"rank": 202,
+"name": "Continental",
+"country": "Germany",
+"hqCity": "Hanover",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 203,
+"name": "Fresenius Medical Care",
+"country": "Germany",
+"hqCity": "Bad Homburg",
+"sector": "Health Care"
+},
+{
+"rank": 204,
+"name": "Umicore",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Chemicals"
+},
+{
+"rank": 205,
+"name": "Leonardo",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 206,
+"name": "Naturgy Energy Group",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Energy"
+},
+{
+"rank": 207,
+"name": "Rexel",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Wholesalers"
+},
+{
+"rank": 208,
+"name": "Bertelsmann",
+"country": "Germany",
+"hqCity": "Gütersloh",
+"sector": "Media"
+},
+{
+"rank": 209,
+"name": "Tatneft",
+"country": "Russia",
+"hqCity": "Almetyevsk",
+"sector": "Energy"
+},
+{
+"rank": 210,
+"name": "Trane Technologies",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Industrials"
+},
+{
+"rank": 211,
+"name": "Royal London Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 212,
+"name": "Vestas Wind Systems",
+"country": "Denmark",
+"hqCity": "Aarhus",
+"sector": "Energy"
+},
+{
+"rank": 213,
+"name": "Strabag",
+"country": "Austria",
+"hqCity": "Villach",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 214,
+"name": "Hapag-Lloyd",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Transportation"
+},
+{
+"rank": 215,
+"name": "Ford Otosan",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 216,
+"name": "Inter RAO",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 217,
+"name": "Aumovio",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 218,
+"name": "NN Group",
+"country": "Netherlands",
+"hqCity": "The Hague",
+"sector": "Financials"
+},
+{
+"rank": 219,
+"name": "Wm. Morrison Supermarkets",
+"country": "U.K.",
+"hqCity": "Bradford",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 220,
+"name": "Norsk Hydro",
+"country": "Norway",
+"hqCity": "Oslo",
+"sector": "Materials"
+},
+{
+"rank": 221,
+"name": "Aptiv",
+"country": "Switzerland",
+"hqCity": "Schaffhausen",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 222,
+"name": "Royal Philips",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Health Care"
+},
+{
+"rank": 223,
+"name": "DNB Group",
+"country": "Norway",
+"hqCity": "Oslo",
+"sector": "Financials"
+},
+{
+"rank": 224,
+"name": "Aurubis",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Materials"
+},
+{
+"rank": 225,
+"name": "John Swire & Sons",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 226,
+"name": "RWE",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Energy"
+},
+{
+"rank": 227,
+"name": "Neste",
+"country": "Finland",
+"hqCity": "Espoo",
+"sector": "Energy"
+},
+{
+"rank": 228,
+"name": "Groupama",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 229,
+"name": "SGAM La Mondiale",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 230,
+"name": "Diageo",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 231,
+"name": "ABN AMRO Bank",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Financials"
+},
+{
+"rank": 232,
+"name": "Publicis Groupe",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Business Services"
+},
+{
+"rank": 233,
+"name": "ASR Nederland",
+"country": "Netherlands",
+"hqCity": "Utrecht",
+"sector": "Financials"
+},
+{
+"rank": 234,
+"name": "FS Italiane Group",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Transportation"
+},
+{
+"rank": 235,
+"name": "Spotify Technology",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Media"
+},
+{
+"rank": 236,
+"name": "Chanel",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Apparel"
+},
+{
+"rank": 237,
+"name": "Holcim",
+"country": "Switzerland",
+"hqCity": "Zug",
+"sector": "Materials"
+},
+{
+"rank": 238,
+"name": "Reckitt Benckiser",
+"country": "U.K.",
+"hqCity": "Slough",
+"sector": "Household Products"
+},
+{
+"rank": 239,
+"name": "KfW Group",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Financials"
+},
+{
+"rank": 240,
+"name": "BİM",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 241,
+"name": "Swisscom",
+"country": "Switzerland",
+"hqCity": "Bern",
+"sector": "Telecommunications"
+},
+{
+"rank": 242,
+"name": "CNH Industrial",
+"country": "U.K.",
+"hqCity": "Basildon, Essex",
+"sector": "Industrials"
+},
+{
+"rank": 243,
+"name": "Hermès International",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Apparel"
+},
+{
+"rank": 244,
+"name": "Anadolu Group",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 245,
+"name": "Ryanair Holdings",
+"country": "Ireland",
+"hqCity": "Swords",
+"sector": "Transportation"
+},
+{
+"rank": 246,
+"name": "Skanska",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 247,
+"name": "PZU Group",
+"country": "Poland",
+"hqCity": "Warsaw",
+"sector": "Financials"
+},
+{
+"rank": 248,
+"name": "WPP",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Business Services"
+},
+{
+"rank": 249,
+"name": "Legal & General Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 250,
+"name": "Telecom Italia",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Telecommunications"
+},
+{
+"rank": 251,
+"name": "En+ Group International",
+"country": "Russia",
+"hqCity": "Kaliningrad",
+"sector": "Materials"
+},
+{
+"rank": 252,
+"name": "EDP",
+"country": "Portugal",
+"hqCity": "Lisbon",
+"sector": "Energy"
+},
+{
+"rank": 253,
+"name": "Johnson Matthey",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Chemicals"
+},
+{
+"rank": 254,
+"name": "Saipem",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Energy"
+},
+{
+"rank": 255,
+"name": "Iliad Holding",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Telecommunications"
+},
+{
+"rank": 256,
+"name": "Voestalpine",
+"country": "Austria",
+"hqCity": "Linz",
+"sector": "Materials"
+},
+{
+"rank": 257,
+"name": "Barry Callebaut",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 258,
+"name": "El Corte Inglés",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Retailing"
+},
+{
+"rank": 259,
+"name": "TE Connectivity",
+"country": "Ireland",
+"hqCity": "Galway",
+"sector": "Industrials"
+},
+{
+"rank": 260,
+"name": "Novatek",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 261,
+"name": "Kingfisher",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Retailing"
+},
+{
+"rank": 262,
+"name": "Aon",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Financials"
+},
+{
+"rank": 263,
+"name": "Transneft",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 264,
+"name": "Atlas Copco",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Industrials"
+},
+{
+"rank": 265,
+"name": "Brenntag",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Chemicals"
+},
+{
+"rank": 266,
+"name": "Arla Foods",
+"country": "Denmark",
+"hqCity": "Viby J",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 267,
+"name": "T-Technologies",
+"country": "Russia",
+"hqCity": "Vladivostok",
+"sector": "Financials"
+},
+{
+"rank": 268,
+"name": "Kering",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Apparel"
+},
+{
+"rank": 269,
+"name": "Avolta",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Retailing"
+},
+{
+"rank": 270,
+"name": "JD Sports Fashion",
+"country": "U.K.",
+"hqCity": "Bury",
+"sector": "Retailing"
+},
+{
+"rank": 271,
+"name": "SCOR",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 272,
+"name": "Iveco Group",
+"country": "Italy",
+"hqCity": "Turin",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 273,
+"name": "Liebherr Group",
+"country": "Switzerland",
+"hqCity": "Bulle",
+"sector": "Industrials"
+},
+{
+"rank": 274,
+"name": "Flutter Entertainment",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 275,
+"name": "PGE Group",
+"country": "Poland",
+"hqCity": "Lublin",
+"sector": "Energy"
+},
+{
+"rank": 276,
+"name": "SEB Group",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Financials"
+},
+{
+"rank": 277,
+"name": "Otto Group",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Retailing"
+},
+{
+"rank": 278,
+"name": "Infineon Technologies",
+"country": "Germany",
+"hqCity": "Neubiberg",
+"sector": "Technology"
+},
+{
+"rank": 279,
+"name": "Ineos Group Holdings",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Chemicals"
+},
+{
+"rank": 280,
+"name": "Axel Johnson",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Wholesalers"
+},
+{
+"rank": 281,
+"name": "Network Rail",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Transportation"
+},
+{
+"rank": 282,
+"name": "Sistema",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Telecommunications"
+},
+{
+"rank": 283,
+"name": "Raiffeisen Bank International",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Financials"
+},
+{
+"rank": 284,
+"name": "Evonik Industries",
+"country": "Germany",
+"hqCity": "Essen",
+"sector": "Chemicals"
+},
+{
+"rank": 285,
+"name": "A2A",
+"country": "Italy",
+"hqCity": "Brescia",
+"sector": "Energy"
+},
+{
+"rank": 286,
+"name": "Delivery Hero",
+"country": "Germany",
+"hqCity": "Berlin",
+"sector": "Retailing"
+},
+{
+"rank": 287,
+"name": "Securitas",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Business Services"
+},
+{
+"rank": 288,
+"name": "Yara International",
+"country": "Norway",
+"hqCity": "Oslo",
+"sector": "Chemicals"
+},
+{
+"rank": 289,
+"name": "Danske Bank Group",
+"country": "Denmark",
+"hqCity": "Copenhagen",
+"sector": "Financials"
+},
+{
+"rank": 290,
+"name": "Ternium",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Materials"
+},
+{
+"rank": 291,
+"name": "Bunzl",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Wholesalers"
+},
+{
+"rank": 292,
+"name": "Vienna Insurance Group",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Financials"
+},
+{
+"rank": 293,
+"name": "John Lewis Partnership",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 294,
+"name": "Assa Abloy",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Materials"
+},
+{
+"rank": 295,
+"name": "ICA Gruppen",
+"country": "Sweden",
+"hqCity": "Solna",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 296,
+"name": "Webuild",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 297,
+"name": "ALSO Holding",
+"country": "Switzerland",
+"hqCity": "Emmen",
+"sector": "Technology"
+},
+{
+"rank": 298,
+"name": "CEZ Group",
+"country": "Czech Republic",
+"hqCity": "Prague",
+"sector": "Energy"
+},
+{
+"rank": 299,
+"name": "FrieslandCampina",
+"country": "Netherlands",
+"hqCity": "Amersfoort",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 300,
+"name": "Svenska Handelsbanken",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Financials"
+},
+{
+"rank": 301,
+"name": "Aegon",
+"country": "Netherlands",
+"hqCity": "Schiphol",
+"sector": "Financials"
+},
+{
+"rank": 302,
+"name": "Hera",
+"country": "Italy",
+"hqCity": "Bologna",
+"sector": "Energy"
+},
+{
+"rank": 303,
+"name": "Covestro",
+"country": "Germany",
+"hqCity": "Leverkusen",
+"sector": "Chemicals"
+},
+{
+"rank": 304,
+"name": "Adient",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 305,
+"name": "Haleon",
+"country": "U.K.",
+"hqCity": "Weybridge",
+"sector": "Household Products"
+},
+{
+"rank": 306,
+"name": "Co-operative Group",
+"country": "U.K.",
+"hqCity": "Manchester",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 307,
+"name": "Mind Energy",
+"country": "Denmark",
+"hqCity": "Aarhus",
+"sector": "Energy"
+},
+{
+"rank": 308,
+"name": "Swiss Life Holding",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Financials"
+},
+{
+"rank": 309,
+"name": "DSM-Firmenich",
+"country": "Switzerland",
+"hqCity": "Kaiseraugst",
+"sector": "Chemicals"
+},
+{
+"rank": 310,
+"name": "Essity",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Household Products"
+},
+{
+"rank": 311,
+"name": "Universal Music Group",
+"country": "Netherlands",
+"hqCity": "Hilversum",
+"sector": "Media"
+},
+{
+"rank": 312,
+"name": "Kesko",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Wholesalers"
+},
+{
+"rank": 313,
+"name": "Zalando",
+"country": "Germany",
+"hqCity": "Berlin",
+"sector": "Retailing"
+},
+{
+"rank": 314,
+"name": "MMC Norilsk Nickel",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Materials"
+},
+{
+"rank": 315,
+"name": "SSE",
+"country": "U.K.",
+"hqCity": "Perth",
+"sector": "Energy"
+},
+{
+"rank": 316,
+"name": "OTP Bank",
+"country": "Hungary",
+"hqCity": "Budapest",
+"sector": "Financials"
+},
+{
+"rank": 317,
+"name": "Sika",
+"country": "Switzerland",
+"hqCity": "Baar",
+"sector": "Chemicals"
+},
+{
+"rank": 318,
+"name": "Carlsberg",
+"country": "Denmark",
+"hqCity": "Copenhagen",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 319,
+"name": "Electrolux",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Industrials"
+},
+{
+"rank": 320,
+"name": "Rheinmetall",
+"country": "Germany",
+"hqCity": "Düsseldorf",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 321,
+"name": "DKSH Holdings",
+"country": "Switzerland",
+"hqCity": "Zurich",
+"sector": "Health Care"
+},
+{
+"rank": 322,
+"name": "Freudenberg Group",
+"country": "Germany",
+"hqCity": "Weinheim",
+"sector": "Industrials"
+},
+{
+"rank": 323,
+"name": "EasyJet",
+"country": "U.K.",
+"hqCity": "Luton",
+"sector": "Transportation"
+},
+{
+"rank": 324,
+"name": "Schindler Holding",
+"country": "Switzerland",
+"hqCity": "Ebikon",
+"sector": "Industrials"
+},
+{
+"rank": 325,
+"name": "Lenta",
+"country": "Russia",
+"hqCity": "St. Petersburg",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 326,
+"name": "Edizione",
+"country": "Italy",
+"hqCity": "Treviso",
+"sector": "Financials"
+},
+{
+"rank": 327,
+"name": "Helleniq Energy Holdings",
+"country": "Greece",
+"hqCity": "Maroussi",
+"sector": "Energy"
+},
+{
+"rank": 328,
+"name": "Coca-Cola HBC",
+"country": "Switzerland",
+"hqCity": "Steinhausen",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 329,
+"name": "Kirkbi",
+"country": "Denmark",
+"hqCity": "Billund",
+"sector": "Household Products"
+},
+{
+"rank": 330,
+"name": "Colruyt Group",
+"country": "Belgium",
+"hqCity": "Halle",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 331,
+"name": "Motor Oil (Hellas)",
+"country": "Greece",
+"hqCity": "Maroussi",
+"sector": "Energy"
+},
+{
+"rank": 332,
+"name": "Bayerische Landesbank",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Financials"
+},
+{
+"rank": 333,
+"name": "Tennet Holding",
+"country": "Netherlands",
+"hqCity": "Arnhem",
+"sector": "Energy"
+},
+{
+"rank": 334,
+"name": "North Atlantic Energies",
+"country": "France",
+"hqCity": "Nanterre",
+"sector": "Energy"
+},
+{
+"rank": 335,
+"name": "Sonae",
+"country": "Portugal",
+"hqCity": "Maia",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 336,
+"name": "Gestamp Automoción",
+"country": "Spain",
+"hqCity": "Madrid",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 337,
+"name": "ISS",
+"country": "Denmark",
+"hqCity": "Søborg",
+"sector": "Business Services"
+},
+{
+"rank": 338,
+"name": "KION Group",
+"country": "Germany",
+"hqCity": "Frankfurt",
+"sector": "Industrials"
+},
+{
+"rank": 339,
+"name": "Sampo Group",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Financials"
+},
+{
+"rank": 340,
+"name": "Prudential",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 341,
+"name": "Mahle Group",
+"country": "Germany",
+"hqCity": "Stuttgart",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 342,
+"name": "Kone",
+"country": "Finland",
+"hqCity": "Espoo",
+"sector": "Industrials"
+},
+{
+"rank": 343,
+"name": "RELX",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Business Services"
+},
+{
+"rank": 344,
+"name": "Salling Group",
+"country": "Denmark",
+"hqCity": "Brabrand",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 345,
+"name": "Unipol",
+"country": "Italy",
+"hqCity": "Bologna",
+"sector": "Financials"
+},
+{
+"rank": 346,
+"name": "Balfour Beatty",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 347,
+"name": "Currys",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Retailing"
+},
+{
+"rank": 348,
+"name": "Quilter",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 349,
+"name": "LSEG",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Business Services"
+},
+{
+"rank": 350,
+"name": "Sandvik",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Industrials"
+},
+{
+"rank": 351,
+"name": "NXP Semiconductors",
+"country": "Netherlands",
+"hqCity": "Eindhoven",
+"sector": "Technology"
+},
+{
+"rank": 352,
+"name": "Seagate Technology",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Technology"
+},
+{
+"rank": 353,
+"name": "Computacenter",
+"country": "U.K.",
+"hqCity": "Hatfield",
+"sector": "Technology"
+},
+{
+"rank": 354,
+"name": "NorgesGruppen",
+"country": "Norway",
+"hqCity": "Oslo",
+"sector": "Wholesalers"
+},
+{
+"rank": 355,
+"name": "Helvetia Baloise Holding",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Financials"
+},
+{
+"rank": 356,
+"name": "Inchcape",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Wholesalers"
+},
+{
+"rank": 357,
+"name": "Tenaris",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Energy"
+},
+{
+"rank": 358,
+"name": "Swedbank",
+"country": "Sweden",
+"hqCity": "Sundbyberg",
+"sector": "Financials"
+},
+{
+"rank": 359,
+"name": "Pernod Ricard",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 360,
+"name": "Fnac Darty",
+"country": "France",
+"hqCity": "Ivry-sur-Seine",
+"sector": "Retailing"
+},
+{
+"rank": 361,
+"name": "Amrize",
+"country": "Switzerland",
+"hqCity": "Zug",
+"sector": "Materials"
+},
+{
+"rank": 362,
+"name": "STMicroelectronics",
+"country": "Switzerland",
+"hqCity": "Geneva",
+"sector": "Technology"
+},
+{
+"rank": 363,
+"name": "SPIE",
+"country": "France",
+"hqCity": "Cergy-Pontoise",
+"sector": "Business Services"
+},
+{
+"rank": 364,
+"name": "Burelle",
+"country": "France",
+"hqCity": "Lyon",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 365,
+"name": "TP",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Business Services"
+},
+{
+"rank": 366,
+"name": "Akzo Nobel",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Chemicals"
+},
+{
+"rank": 367,
+"name": "Credit Bank of Moscow",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 368,
+"name": "PKO Bank Polski",
+"country": "Poland",
+"hqCity": "Warsaw",
+"sector": "Financials"
+},
+{
+"rank": 369,
+"name": "Sandoz Group",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Health Care"
+},
+{
+"rank": 370,
+"name": "Beiersdorf",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Household Products"
+},
+{
+"rank": 371,
+"name": "Ageas",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Financials"
+},
+{
+"rank": 372,
+"name": "Ørsted",
+"country": "Denmark",
+"hqCity": "Fredericia",
+"sector": "Energy"
+},
+{
+"rank": 373,
+"name": "DOM.RF",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 374,
+"name": "Reitan",
+"country": "Norway",
+"hqCity": "Trondheim",
+"sector": "Retailing"
+},
+{
+"rank": 375,
+"name": "Aker BP",
+"country": "Norway",
+"hqCity": "Lysaker",
+"sector": "Energy"
+},
+{
+"rank": 376,
+"name": "Public Power",
+"country": "Greece",
+"hqCity": "Athens",
+"sector": "Energy"
+},
+{
+"rank": 377,
+"name": "UPM-Kymmene",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Materials"
+},
+{
+"rank": 378,
+"name": "Ferrovial",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 379,
+"name": "Louis Hachette Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Media"
+},
+{
+"rank": 380,
+"name": "Danfoss",
+"country": "Denmark",
+"hqCity": "Nordborg",
+"sector": "Industrials"
+},
+{
+"rank": 381,
+"name": "MVM Group",
+"country": "Hungary",
+"hqCity": "Budapest",
+"sector": "Energy"
+},
+{
+"rank": 382,
+"name": "Aeroflot",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Transportation"
+},
+{
+"rank": 383,
+"name": "Legrand",
+"country": "France",
+"hqCity": "Limoges",
+"sector": "Industrials"
+},
+{
+"rank": 384,
+"name": "Russian Agricultural Bank",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Financials"
+},
+{
+"rank": 385,
+"name": "Esselunga",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 386,
+"name": "B. Braun",
+"country": "Germany",
+"hqCity": "Melsungen",
+"sector": "Health Care"
+},
+{
+"rank": 387,
+"name": "Altice France Lux 3",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Telecommunications"
+},
+{
+"rank": 388,
+"name": "Stora Enso",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Materials"
+},
+{
+"rank": 389,
+"name": "Tera Yatirim Menkul Degerler",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Financials"
+},
+{
+"rank": 390,
+"name": "Rostelecom",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Telecommunications"
+},
+{
+"rank": 391,
+"name": "Alcon",
+"country": "Switzerland",
+"hqCity": "Geneva",
+"sector": "Health Care"
+},
+{
+"rank": 392,
+"name": "Kingspan Group",
+"country": "Ireland",
+"hqCity": "Kingscourt, Co. Cavan",
+"sector": "Materials"
+},
+{
+"rank": 393,
+"name": "Fincantieri",
+"country": "Italy",
+"hqCity": "Trieste",
+"sector": "Transportation"
+},
+{
+"rank": 394,
+"name": "Banco BPM Group",
+"country": "Italy",
+"hqCity": "Verona",
+"sector": "Financials"
+},
+{
+"rank": 395,
+"name": "Harbour Energy",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Energy"
+},
+{
+"rank": 396,
+"name": "Arkema",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Chemicals"
+},
+{
+"rank": 397,
+"name": "Allwyn",
+"country": "Switzerland",
+"hqCity": "Lucerne ",
+"sector": "Hotels, Restaurants & Leisure"
+},
+{
+"rank": 398,
+"name": "Salzgitter",
+"country": "Germany",
+"hqCity": "Salzgitter",
+"sector": "Materials"
+},
+{
+"rank": 399,
+"name": "Belfius Bank",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Financials"
+},
+{
+"rank": 400,
+"name": "Nexans",
+"country": "France",
+"hqCity": "Courbevoie,",
+"sector": "Industrials"
+},
+{
+"rank": 401,
+"name": "Jet2",
+"country": "U.K.",
+"hqCity": "Leeds",
+"sector": "Transportation"
+},
+{
+"rank": 402,
+"name": "GasTerra",
+"country": "Netherlands",
+"hqCity": "Groningen",
+"sector": "Energy"
+},
+{
+"rank": 403,
+"name": "TechnipFMC",
+"country": "U.K.",
+"hqCity": "Newcastle Upon Tyne",
+"sector": "Energy"
+},
+{
+"rank": 404,
+"name": "Nykredit Group",
+"country": "Denmark",
+"hqCity": "Nordhavn",
+"sector": "Financials"
+},
+{
+"rank": 405,
+"name": "Sovcombank",
+"country": "Russia",
+"hqCity": "Kostroma",
+"sector": "Financials"
+},
+{
+"rank": 406,
+"name": "NLMK Group",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Materials"
+},
+{
+"rank": 407,
+"name": "MTU Aero Engines",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 408,
+"name": "Transport for London",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Transportation"
+},
+{
+"rank": 409,
+"name": "SSAB",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Materials"
+},
+{
+"rank": 410,
+"name": "Dole",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 411,
+"name": "Willis Towers Watson",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 412,
+"name": "KGHM",
+"country": "Poland",
+"hqCity": "Lubin",
+"sector": "Materials"
+},
+{
+"rank": 413,
+"name": "Metodika",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Retailing"
+},
+{
+"rank": 414,
+"name": "Danish Crown",
+"country": "Denmark",
+"hqCity": "Randers",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 415,
+"name": "Südzucker",
+"country": "Germany",
+"hqCity": "Mannheim",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 416,
+"name": "Ardagh Holdings",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Materials"
+},
+{
+"rank": 417,
+"name": "Boliden",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Materials"
+},
+{
+"rank": 418,
+"name": "Jumbo Groep Holding",
+"country": "Netherlands",
+"hqCity": "Veghel",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 419,
+"name": "Motability Operations Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Transportation"
+},
+{
+"rank": 420,
+"name": "Wendel",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Financials"
+},
+{
+"rank": 421,
+"name": "SKF",
+"country": "Sweden",
+"hqCity": "Gothenburg",
+"sector": "Industrials"
+},
+{
+"rank": 422,
+"name": "AUTO1 Group",
+"country": "Germany",
+"hqCity": "Berlin",
+"sector": "Retailing"
+},
+{
+"rank": 423,
+"name": "Groupe SEB",
+"country": "France",
+"hqCity": "Écully",
+"sector": "Industrials"
+},
+{
+"rank": 424,
+"name": "Lonza Group",
+"country": "Switzerland",
+"hqCity": "Basel",
+"sector": "Health Care"
+},
+{
+"rank": 425,
+"name": "PIK Group",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 426,
+"name": "NEXT",
+"country": "U.K.",
+"hqCity": "Enderby",
+"sector": "Retailing"
+},
+{
+"rank": 427,
+"name": "EWE Group",
+"country": "Germany",
+"hqCity": "Oldenburg",
+"sector": "Energy"
+},
+{
+"rank": 428,
+"name": "Hedin Mobility Group",
+"country": "Sweden",
+"hqCity": "Mölndal",
+"sector": "Retailing"
+},
+{
+"rank": 429,
+"name": "D'Ieteren Group",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Wholesalers"
+},
+{
+"rank": 430,
+"name": "United Aircraft",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 431,
+"name": "Banco Sabadell",
+"country": "Spain",
+"hqCity": "Sabadell",
+"sector": "Financials"
+},
+{
+"rank": 432,
+"name": "Verbund",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Energy"
+},
+{
+"rank": 433,
+"name": "Atos",
+"country": "France",
+"hqCity": "Bezons",
+"sector": "Technology"
+},
+{
+"rank": 434,
+"name": "Givaudan",
+"country": "Switzerland",
+"hqCity": "Vernier",
+"sector": "Chemicals"
+},
+{
+"rank": 435,
+"name": "Dino Polska",
+"country": "Poland",
+"hqCity": "Krotoszyn",
+"sector": "Food & Drug Stores"
+},
+{
+"rank": 436,
+"name": "RATP Group",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Transportation"
+},
+{
+"rank": 437,
+"name": "Andritz",
+"country": "Austria",
+"hqCity": "Graz",
+"sector": "Industrials"
+},
+{
+"rank": 438,
+"name": "Tauron Polska Energia",
+"country": "Poland",
+"hqCity": "Katowice",
+"sector": "Energy"
+},
+{
+"rank": 439,
+"name": "Knorr-Bremse",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Transportation"
+},
+{
+"rank": 440,
+"name": "UCB",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Health Care"
+},
+{
+"rank": 441,
+"name": "Polyus",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Materials"
+},
+{
+"rank": 442,
+"name": "Axpo Holding",
+"country": "Switzerland",
+"hqCity": "Baden",
+"sector": "Energy"
+},
+{
+"rank": 443,
+"name": "Telia",
+"country": "Sweden",
+"hqCity": "Solna",
+"sector": "Telecommunications"
+},
+{
+"rank": 444,
+"name": "Mondi Group",
+"country": "U.K.",
+"hqCity": "Weybridge, Surrey",
+"sector": "Materials"
+},
+{
+"rank": 445,
+"name": "Antofagasta",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Materials"
+},
+{
+"rank": 446,
+"name": "BPER Banca",
+"country": "Italy",
+"hqCity": "Modena",
+"sector": "Financials"
+},
+{
+"rank": 447,
+"name": "Uniqa Insurance Group",
+"country": "Austria",
+"hqCity": "Vienna",
+"sector": "Financials"
+},
+{
+"rank": 448,
+"name": "Hays",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Business Services"
+},
+{
+"rank": 449,
+"name": "PUMA",
+"country": "Germany",
+"hqCity": "Herzogenaurach",
+"sector": "Apparel"
+},
+{
+"rank": 450,
+"name": "Nordex",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Energy"
+},
+{
+"rank": 451,
+"name": "AerCap Holdings",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Business Services"
+},
+{
+"rank": 452,
+"name": "Severstal",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Materials"
+},
+{
+"rank": 453,
+"name": "Grifols",
+"country": "Spain",
+"hqCity": "Barcelona",
+"sector": "Health Care"
+},
+{
+"rank": 454,
+"name": "PPF Group",
+"country": "Czech Republic",
+"hqCity": "Praha",
+"sector": "Financials"
+},
+{
+"rank": 455,
+"name": "Iccrea Banca",
+"country": "Italy",
+"hqCity": "Rome",
+"sector": "Financials"
+},
+{
+"rank": 456,
+"name": "Constellium",
+"country": "France",
+"hqCity": "Paris",
+"sector": "Materials"
+},
+{
+"rank": 457,
+"name": "Experian",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Business Services"
+},
+{
+"rank": 458,
+"name": "Bupa",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 459,
+"name": "LDC Group",
+"country": "France",
+"hqCity": "Sablé-sur-Sarthe",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 460,
+"name": "Dassault Aviation",
+"country": "France",
+"hqCity": "Saint-Cloud",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 461,
+"name": "Deutsche Börse",
+"country": "Germany",
+"hqCity": "Eschborn",
+"sector": "Business Services"
+},
+{
+"rank": 462,
+"name": "SGS",
+"country": "Switzerland",
+"hqCity": "Baar",
+"sector": "Business Services"
+},
+{
+"rank": 463,
+"name": "ICON",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Health Care"
+},
+{
+"rank": 464,
+"name": "Eurofins Scientific",
+"country": "Luxembourg",
+"hqCity": "Luxembourg",
+"sector": "Technology"
+},
+{
+"rank": 465,
+"name": "Eurocash",
+"country": "Poland",
+"hqCity": "Komorniki",
+"sector": "Wholesalers"
+},
+{
+"rank": 466,
+"name": "St1 Nordic",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Energy"
+},
+{
+"rank": 467,
+"name": "Viohalco",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Materials"
+},
+{
+"rank": 468,
+"name": "Technip Energies",
+"country": "France",
+"hqCity": "Nanterre",
+"sector": "Energy"
+},
+{
+"rank": 469,
+"name": "Thüga Holding",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Energy"
+},
+{
+"rank": 470,
+"name": "Tofaş",
+"country": "Turkey",
+"hqCity": "Istanbul",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 471,
+"name": "Saab",
+"country": "Sweden",
+"hqCity": "Stockholm",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 472,
+"name": "Ferrari",
+"country": "Italy",
+"hqCity": "Maranello",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 473,
+"name": "Pirelli",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Motor Vehicles & Parts"
+},
+{
+"rank": 474,
+"name": "Rothesay",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 475,
+"name": "Metlen Energy & Metals",
+"country": "Greece",
+"hqCity": "Athens",
+"sector": "Energy"
+},
+{
+"rank": 476,
+"name": "MAIRE",
+"country": "Italy",
+"hqCity": "Milan",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 477,
+"name": "BBC Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Media"
+},
+{
+"rank": 478,
+"name": "Royal BAM Group",
+"country": "Netherlands",
+"hqCity": "Bunnik",
+"sector": "Engineering & Construction"
+},
+{
+"rank": 479,
+"name": "Wärtsilä",
+"country": "Finland",
+"hqCity": "Helsinki",
+"sector": "Industrials"
+},
+{
+"rank": 480,
+"name": "Asklepios",
+"country": "Germany",
+"hqCity": "Hamburg",
+"sector": "Health Care"
+},
+{
+"rank": 481,
+"name": "RusHydro",
+"country": "Russia",
+"hqCity": "Moscow",
+"sector": "Energy"
+},
+{
+"rank": 482,
+"name": "Canal+",
+"country": "France",
+"hqCity": "Issy-les-Moulineaux",
+"sector": "Media"
+},
+{
+"rank": 483,
+"name": "Statkraft",
+"country": "Norway",
+"hqCity": "Oslo",
+"sector": "Energy"
+},
+{
+"rank": 484,
+"name": "Savencia",
+"country": "France",
+"hqCity": "Viroflay",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 485,
+"name": "Telenor",
+"country": "Norway",
+"hqCity": "Fornebu",
+"sector": "Telecommunications"
+},
+{
+"rank": 486,
+"name": "Banca MPS",
+"country": "Italy",
+"hqCity": "Siena",
+"sector": "Financials"
+},
+{
+"rank": 487,
+"name": "B&M European Value Retail",
+"country": "U.K.",
+"hqCity": "Jersey",
+"sector": "Retailing"
+},
+{
+"rank": 488,
+"name": "CSG",
+"country": "Czech Republic",
+"hqCity": "Prague",
+"sector": "Aerospace & Defense"
+},
+{
+"rank": 489,
+"name": "HelloFresh",
+"country": "Germany",
+"hqCity": "Berlin",
+"sector": "Retailing"
+},
+{
+"rank": 490,
+"name": "Kerry Group",
+"country": "Ireland",
+"hqCity": "Kerry, Co. Kerry",
+"sector": "Food, Beverages & Tobacco"
+},
+{
+"rank": 491,
+"name": "ESB",
+"country": "Ireland",
+"hqCity": "Dublin",
+"sector": "Energy"
+},
+{
+"rank": 492,
+"name": "Hilti",
+"country": "Liechtenstein",
+"hqCity": "Schaan",
+"sector": "Industrials"
+},
+{
+"rank": 493,
+"name": "Groupe ADP",
+"country": "France",
+"hqCity": "Tremblay-en-France",
+"sector": "Transportation"
+},
+{
+"rank": 494,
+"name": "Swatch Group",
+"country": "Switzerland",
+"hqCity": "Biel/Bienne",
+"sector": "Apparel"
+},
+{
+"rank": 495,
+"name": "Mitie Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Business Services"
+},
+{
+"rank": 496,
+"name": "Metinvest",
+"country": "Netherlands",
+"hqCity": "Amsterdam",
+"sector": "Materials"
+},
+{
+"rank": 497,
+"name": "ENEA Group",
+"country": "Poland",
+"hqCity": "Poznan",
+"sector": "Energy"
+},
+{
+"rank": 498,
+"name": "Proximus",
+"country": "Belgium",
+"hqCity": "Brussels",
+"sector": "Telecommunications"
+},
+{
+"rank": 499,
+"name": "3i Group",
+"country": "U.K.",
+"hqCity": "London",
+"sector": "Financials"
+},
+{
+"rank": 500,
+"name": "FMS Wertmanagement",
+"country": "Germany",
+"hqCity": "Munich",
+"sector": "Financials"
+}
+]
+}
+}

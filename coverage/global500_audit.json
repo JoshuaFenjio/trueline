@@ -1,0 +1,8912 @@
+[
+ {
+  "name": "3i Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #499"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "A2A",
+  "lists": [
+   "Fortune 500 Europe 2026 #285"
+  ],
+  "country": "Italy",
+  "hqCity": "Brescia",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "ABB",
+  "lists": [
+   "Fortune Global 500 2026 #466",
+   "Fortune 500 Europe 2026 #129"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "ABN AMRO Bank",
+  "lists": [
+   "Fortune 500 Europe 2026 #231"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "ACS",
+  "lists": [
+   "Fortune Global 500 2026 #270",
+   "Fortune 500 Europe 2026 #71"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "AEON",
+  "lists": [
+   "Fortune Global 500 2026 #192"
+  ],
+  "country": "Japan",
+  "hqCity": "Chiba",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable",
+  "rejected": "lever:aeon (board found, identity not verified)"
+ },
+ {
+  "name": "AIA",
+  "lists": [
+   "Fortune Global 500 2026 #409"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hong Kong",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "ALSO Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #297"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Emmen",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "ANZ Group Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #362"
+  ],
+  "country": "Australia",
+  "hqCity": "Docklands",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "ASDA Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #134"
+  ],
+  "country": "U.K.",
+  "hqCity": "Leeds",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "ASML Holding",
+  "lists": [
+   "Fortune Global 500 2026 #453",
+   "Fortune 500 Europe 2026 #124"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Veldhoven",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "ASR Nederland",
+  "lists": [
+   "Fortune 500 Europe 2026 #233"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Utrecht",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "AT&T",
+  "lists": [
+   "Fortune Global 500 2026 #75"
+  ],
+  "country": "U.S.",
+  "hqCity": "Dallas",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "AUTO1 Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #422"
+  ],
+  "country": "Germany",
+  "hqCity": "Berlin",
+  "sector": "Retailing",
+  "status": "resolvable",
+  "ats": "greenhouse",
+  "token": "auto1group",
+  "jobs": 492
+ },
+ {
+  "name": "AXA",
+  "lists": [
+   "Fortune Global 500 2026 #94",
+   "Fortune 500 Europe 2026 #18"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "AbbVie",
+  "lists": [
+   "Fortune Global 500 2026 #246"
+  ],
+  "country": "U.S.",
+  "hqCity": "North Chicago",
+  "sector": "Health Care",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "AbbVie",
+  "jobs": 2130
+ },
+ {
+  "name": "Abbott Laboratories",
+  "lists": [
+   "Fortune Global 500 2026 #358"
+  ],
+  "country": "U.S.",
+  "hqCity": "Abbott Park",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Accenture",
+  "lists": [
+   "Fortune Global 500 2026 #204",
+   "Fortune 500 Europe 2026 #54"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Acciona",
+  "lists": [
+   "Fortune 500 Europe 2026 #173"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Achmea",
+  "lists": [
+   "Fortune 500 Europe 2026 #138"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Zeist",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Adecco Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #165"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Adidas",
+  "lists": [
+   "Fortune 500 Europe 2026 #153"
+  ],
+  "country": "Germany",
+  "hqCity": "Herzogenaurach",
+  "sector": "Apparel",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Adient",
+  "lists": [
+   "Fortune 500 Europe 2026 #304"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Advanced Micro Devices",
+  "lists": [
+   "Fortune Global 500 2026 #478"
+  ],
+  "country": "U.S.",
+  "hqCity": "Santa Clara",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aegon",
+  "lists": [
+   "Fortune 500 Europe 2026 #301"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Schiphol",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "AerCap Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #451"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aeroflot",
+  "lists": [
+   "Fortune 500 Europe 2026 #382"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ageas",
+  "lists": [
+   "Fortune 500 Europe 2026 #371"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Agricultural Bank of China",
+  "lists": [
+   "Fortune Global 500 2026 #35"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Air France-KLM Group",
+  "lists": [
+   "Fortune Global 500 2026 #444",
+   "Fortune 500 Europe 2026 #122"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Air Liquide",
+  "lists": [
+   "Fortune 500 Europe 2026 #145"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Airbus",
+  "lists": [
+   "Fortune Global 500 2026 #155",
+   "Fortune 500 Europe 2026 #38"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Leiden",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aisin",
+  "lists": [
+   "Fortune Global 500 2026 #489"
+  ],
+  "country": "Japan",
+  "hqCity": "Kariya",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aker BP",
+  "lists": [
+   "Fortune 500 Europe 2026 #375"
+  ],
+  "country": "Norway",
+  "hqCity": "Lysaker",
+  "sector": "Energy",
+  "status": "resolvable",
+  "ats": "teamtailor",
+  "token": "akerbp",
+  "jobs": 11
+ },
+ {
+  "name": "Akzo Nobel",
+  "lists": [
+   "Fortune 500 Europe 2026 #366"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Albertsons",
+  "lists": [
+   "Fortune Global 500 2026 #152"
+  ],
+  "country": "U.S.",
+  "hqCity": "Boise",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Alcon",
+  "lists": [
+   "Fortune 500 Europe 2026 #391"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Geneva",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Alibaba Group",
+  "lists": [
+   "Fortune Global 500 2026 #56"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Alimentation Couche-Tard",
+  "lists": [
+   "Fortune Global 500 2026 #185"
+  ],
+  "country": "Canada",
+  "hqCity": "Laval, Quebec",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Allianz",
+  "lists": [
+   "Fortune Global 500 2026 #67",
+   "Fortune 500 Europe 2026 #14"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Allstate",
+  "lists": [
+   "Fortune Global 500 2026 #215"
+  ],
+  "country": "U.S.",
+  "hqCity": "Northbrook",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Allwyn",
+  "lists": [
+   "Fortune 500 Europe 2026 #397"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Lucerne ",
+  "sector": "Hotels, Restaurants & Leisure",
+  "status": "unreachable"
+ },
+ {
+  "name": "Alphabet",
+  "lists": [
+   "Fortune Global 500 2026 #8"
+  ],
+  "country": "U.S.",
+  "hqCity": "Mountain View",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Alstom",
+  "lists": [
+   "Fortune 500 Europe 2026 #201"
+  ],
+  "country": "France",
+  "hqCity": "Saint-Ouen",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Altice France Lux 3",
+  "lists": [
+   "Fortune 500 Europe 2026 #387"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aluminum Corp. of China",
+  "lists": [
+   "Fortune Global 500 2026 #207"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Amazon",
+  "lists": [
+   "Fortune Global 500 2026 #1"
+  ],
+  "country": "U.S.",
+  "hqCity": "Seattle",
+  "sector": "Retailing",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Amcor",
+  "lists": [
+   "Fortune 500 Europe 2026 #190"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "American Airlines Group",
+  "lists": [
+   "Fortune Global 500 2026 #280"
+  ],
+  "country": "U.S.",
+  "hqCity": "Fort Worth",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "American Express",
+  "lists": [
+   "Fortune Global 500 2026 #165"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Amgen",
+  "lists": [
+   "Fortune Global 500 2026 #454"
+  ],
+  "country": "U.S.",
+  "hqCity": "Thousand Oaks",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Amrize",
+  "lists": [
+   "Fortune 500 Europe 2026 #361"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zug",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "América Móvil",
+  "lists": [
+   "Fortune Global 500 2026 #320"
+  ],
+  "country": "Mexico",
+  "hqCity": "Mexico City",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Anadolu Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #244"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Andritz",
+  "lists": [
+   "Fortune 500 Europe 2026 #437"
+  ],
+  "country": "Austria",
+  "hqCity": "Graz",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Anglo American",
+  "lists": [
+   "Fortune 500 Europe 2026 #200"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Anheuser-Busch InBev",
+  "lists": [
+   "Fortune Global 500 2026 #258",
+   "Fortune 500 Europe 2026 #65"
+  ],
+  "country": "Belgium",
+  "hqCity": "Leuven",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ansteel Group",
+  "lists": [
+   "Fortune Global 500 2026 #491"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Anshan",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Antofagasta",
+  "lists": [
+   "Fortune 500 Europe 2026 #445"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aon",
+  "lists": [
+   "Fortune 500 Europe 2026 #262"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Apple",
+  "lists": [
+   "Fortune Global 500 2026 #6"
+  ],
+  "country": "U.S.",
+  "hqCity": "Cupertino",
+  "sector": "Technology",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Aptiv",
+  "lists": [
+   "Fortune 500 Europe 2026 #221"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Schaffhausen",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "ArcelorMittal",
+  "lists": [
+   "Fortune Global 500 2026 #245",
+   "Fortune 500 Europe 2026 #63"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Archer Daniels Midland",
+  "lists": [
+   "Fortune Global 500 2026 #167"
+  ],
+  "country": "U.S.",
+  "hqCity": "Chicago",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ardagh Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #416"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Arkema",
+  "lists": [
+   "Fortune 500 Europe 2026 #396"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Arla Foods",
+  "lists": [
+   "Fortune 500 Europe 2026 #266"
+  ],
+  "country": "Denmark",
+  "hqCity": "Viby J",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Asklepios",
+  "lists": [
+   "Fortune 500 Europe 2026 #480"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Assa Abloy",
+  "lists": [
+   "Fortune 500 Europe 2026 #294"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Assicurazioni Generali",
+  "lists": [
+   "Fortune Global 500 2026 #218",
+   "Fortune 500 Europe 2026 #57"
+  ],
+  "country": "Italy",
+  "hqCity": "Trieste",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "AstraZeneca",
+  "lists": [
+   "Fortune Global 500 2026 #262",
+   "Fortune 500 Europe 2026 #66"
+  ],
+  "country": "U.K.",
+  "hqCity": "Cambridge",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Atlas Copco",
+  "lists": [
+   "Fortune 500 Europe 2026 #264"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Atomenergoprom",
+  "lists": [
+   "Fortune 500 Europe 2026 #137"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Atos",
+  "lists": [
+   "Fortune 500 Europe 2026 #433"
+  ],
+  "country": "France",
+  "hqCity": "Bezons",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Aumovio",
+  "lists": [
+   "Fortune 500 Europe 2026 #217"
+  ],
+  "country": "Germany",
+  "hqCity": "Frankfurt",
+  "sector": "Motor Vehicles & Parts",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Aumovio",
+  "jobs": 522
+ },
+ {
+  "name": "Aurubis",
+  "lists": [
+   "Fortune 500 Europe 2026 #224"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Avolta",
+  "lists": [
+   "Fortune 500 Europe 2026 #269"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Axel Johnson",
+  "lists": [
+   "Fortune 500 Europe 2026 #280"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Axpo Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #442"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Baden",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "B&M European Value Retail",
+  "lists": [
+   "Fortune 500 Europe 2026 #487"
+  ],
+  "country": "U.K.",
+  "hqCity": "Jersey",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "B. Braun",
+  "lists": [
+   "Fortune 500 Europe 2026 #386"
+  ],
+  "country": "Germany",
+  "hqCity": "Melsungen",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "BAE Systems",
+  "lists": [
+   "Fortune Global 500 2026 #441",
+   "Fortune 500 Europe 2026 #121"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "BASF",
+  "lists": [
+   "Fortune Global 500 2026 #191",
+   "Fortune 500 Europe 2026 #47"
+  ],
+  "country": "Germany",
+  "hqCity": "Ludwigshafen",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "BBC Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #477"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "BHP Group",
+  "lists": [
+   "Fortune Global 500 2026 #307"
+  ],
+  "country": "Australia",
+  "hqCity": "Melbourne",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "BMW Group",
+  "lists": [
+   "Fortune Global 500 2026 #50",
+   "Fortune 500 Europe 2026 #7"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "BNP Paribas",
+  "lists": [
+   "Fortune Global 500 2026 #58",
+   "Fortune 500 Europe 2026 #10"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "BP",
+  "lists": [
+   "Fortune Global 500 2026 #33",
+   "Fortune 500 Europe 2026 #4"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Energy",
+  "status": "unreachable",
+  "rejected": "recruitee:bp (board found, identity not verified)"
+ },
+ {
+  "name": "BPER Banca",
+  "lists": [
+   "Fortune 500 Europe 2026 #446"
+  ],
+  "country": "Italy",
+  "hqCity": "Modena",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "BT Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #162"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "BYD",
+  "lists": [
+   "Fortune Global 500 2026 #91"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Motor Vehicles & Parts",
+  "status": "resolvable",
+  "ats": "greenhouse",
+  "token": "byd",
+  "jobs": 27
+ },
+ {
+  "name": "Balfour Beatty",
+  "lists": [
+   "Fortune 500 Europe 2026 #346"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banca MPS",
+  "lists": [
+   "Fortune 500 Europe 2026 #486"
+  ],
+  "country": "Italy",
+  "hqCity": "Siena",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banco BPM Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #394"
+  ],
+  "country": "Italy",
+  "hqCity": "Verona",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banco Bilbao Vizcaya Argentaria",
+  "lists": [
+   "Fortune Global 500 2026 #144",
+   "Fortune 500 Europe 2026 #33"
+  ],
+  "country": "Spain",
+  "hqCity": "Bilbao",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banco Bradesco",
+  "lists": [
+   "Fortune Global 500 2026 #250"
+  ],
+  "country": "Brazil",
+  "hqCity": "Osasco",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banco Sabadell",
+  "lists": [
+   "Fortune 500 Europe 2026 #431"
+  ],
+  "country": "Spain",
+  "hqCity": "Sabadell",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banco Santander",
+  "lists": [
+   "Fortune Global 500 2026 #54",
+   "Fortune 500 Europe 2026 #9"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Banco do Brasil",
+  "lists": [
+   "Fortune Global 500 2026 #220"
+  ],
+  "country": "Brazil",
+  "hqCity": "Brasilia",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bank of America",
+  "lists": [
+   "Fortune Global 500 2026 #34"
+  ],
+  "country": "U.S.",
+  "hqCity": "Charlotte",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bank of China",
+  "lists": [
+   "Fortune Global 500 2026 #44"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bank of Communications",
+  "lists": [
+   "Fortune Global 500 2026 #188"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bank of Montreal",
+  "lists": [
+   "Fortune Global 500 2026 #273"
+  ],
+  "country": "Canada",
+  "hqCity": "Montreal, Quebec",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bank of New York (BNY)",
+  "lists": [
+   "Fortune Global 500 2026 #394"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bank of Nova Scotia",
+  "lists": [
+   "Fortune Global 500 2026 #290"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Barclays",
+  "lists": [
+   "Fortune Global 500 2026 #186",
+   "Fortune 500 Europe 2026 #44"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Barry Callebaut",
+  "lists": [
+   "Fortune 500 Europe 2026 #257"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bayer",
+  "lists": [
+   "Fortune Global 500 2026 #304",
+   "Fortune 500 Europe 2026 #81"
+  ],
+  "country": "Germany",
+  "hqCity": "Leverkusen",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bayerische Landesbank",
+  "lists": [
+   "Fortune 500 Europe 2026 #332"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Beiersdorf",
+  "lists": [
+   "Fortune 500 Europe 2026 #370"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Beijing Automotive Group",
+  "lists": [
+   "Fortune Global 500 2026 #413"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Beijing Jianlong Heavy Industry Group",
+  "lists": [
+   "Fortune Global 500 2026 #484"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Belfius Bank",
+  "lists": [
+   "Fortune 500 Europe 2026 #399"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Berkshire Hathaway",
+  "lists": [
+   "Fortune Global 500 2026 #11"
+  ],
+  "country": "U.S.",
+  "hqCity": "Omaha",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bertelsmann",
+  "lists": [
+   "Fortune 500 Europe 2026 #208"
+  ],
+  "country": "Germany",
+  "hqCity": "Gütersloh",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "Best Buy",
+  "lists": [
+   "Fortune Global 500 2026 #385"
+  ],
+  "country": "U.S.",
+  "hqCity": "Richfield",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bharat Petroleum",
+  "lists": [
+   "Fortune Global 500 2026 #298"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Boeing",
+  "lists": [
+   "Fortune Global 500 2026 #128"
+  ],
+  "country": "U.S.",
+  "hqCity": "Arlington",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Boliden",
+  "lists": [
+   "Fortune 500 Europe 2026 #417"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bosch Group",
+  "lists": [
+   "Fortune Global 500 2026 #102",
+   "Fortune 500 Europe 2026 #22"
+  ],
+  "country": "Germany",
+  "hqCity": "Gerlingen-Schillerhöhe",
+  "sector": "Motor Vehicles & Parts",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Bouygues",
+  "lists": [
+   "Fortune Global 500 2026 #229",
+   "Fortune 500 Europe 2026 #60"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Brenntag",
+  "lists": [
+   "Fortune 500 Europe 2026 #265"
+  ],
+  "country": "Germany",
+  "hqCity": "Essen",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bristol-Myers Squibb",
+  "lists": [
+   "Fortune Global 500 2026 #328"
+  ],
+  "country": "U.S.",
+  "hqCity": "Princeton",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "British American Tobacco",
+  "lists": [
+   "Fortune Global 500 2026 #493",
+   "Fortune 500 Europe 2026 #136"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Broadcom",
+  "lists": [
+   "Fortune Global 500 2026 #230"
+  ],
+  "country": "U.S.",
+  "hqCity": "Palo Alto",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Brookfield",
+  "lists": [
+   "Fortune Global 500 2026 #180"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bunge Global",
+  "lists": [
+   "Fortune Global 500 2026 #196",
+   "Fortune 500 Europe 2026 #49"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Geneva",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Bunzl",
+  "lists": [
+   "Fortune 500 Europe 2026 #291"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Wholesalers",
+  "status": "unreachable",
+  "rejected": "teamtailor:bunzl (board found, identity not verified)"
+ },
+ {
+  "name": "Bupa",
+  "lists": [
+   "Fortune 500 Europe 2026 #458"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Burelle",
+  "lists": [
+   "Fortune 500 Europe 2026 #364"
+  ],
+  "country": "France",
+  "hqCity": "Lyon",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "BİM",
+  "lists": [
+   "Fortune 500 Europe 2026 #240"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "CBRE Group",
+  "lists": [
+   "Fortune Global 500 2026 #400"
+  ],
+  "country": "U.S.",
+  "hqCity": "Dallas",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "CDP Group",
+  "lists": [
+   "Fortune Global 500 2026 #425",
+   "Fortune 500 Europe 2026 #115"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "CEZ Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #298"
+  ],
+  "country": "Czech Republic",
+  "hqCity": "Prague",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "CFE",
+  "lists": [
+   "Fortune Global 500 2026 #470"
+  ],
+  "country": "Mexico",
+  "hqCity": "Mexico City",
+  "sector": "Energy",
+  "status": "unreachable",
+  "rejected": "teamtailor:cfe (board found, identity not verified)"
+ },
+ {
+  "name": "CHS",
+  "lists": [
+   "Fortune Global 500 2026 #468"
+  ],
+  "country": "U.S.",
+  "hqCity": "Inver Grove Heights",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "CITIC Group",
+  "lists": [
+   "Fortune Global 500 2026 #59"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "CK Hutchison Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #457"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hong Kong",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "CNH Industrial",
+  "lists": [
+   "Fortune 500 Europe 2026 #242"
+  ],
+  "country": "U.K.",
+  "hqCity": "Basildon, Essex",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "COFCO",
+  "lists": [
+   "Fortune Global 500 2026 #157"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "COSCO Shipping",
+  "lists": [
+   "Fortune Global 500 2026 #237"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "CRH",
+  "lists": [
+   "Fortune Global 500 2026 #435",
+   "Fortune 500 Europe 2026 #118"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "CRRC Group",
+  "lists": [
+   "Fortune Global 500 2026 #410"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "CSG",
+  "lists": [
+   "Fortune 500 Europe 2026 #488"
+  ],
+  "country": "Czech Republic",
+  "hqCity": "Prague",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "CVS Health",
+  "lists": [
+   "Fortune Global 500 2026 #9"
+  ],
+  "country": "U.S.",
+  "hqCity": "Woonsocket",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Caixa Econômica Federal",
+  "lists": [
+   "Fortune Global 500 2026 #308"
+  ],
+  "country": "Brazil",
+  "hqCity": "Brasilia",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "CaixaBank",
+  "lists": [
+   "Fortune 500 Europe 2026 #152"
+  ],
+  "country": "Spain",
+  "hqCity": "Valencia",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Canadian Imperial Bank of Commerce",
+  "lists": [
+   "Fortune Global 500 2026 #357"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Canal+",
+  "lists": [
+   "Fortune 500 Europe 2026 #482"
+  ],
+  "country": "France",
+  "hqCity": "Issy-les-Moulineaux",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "Capgemini",
+  "lists": [
+   "Fortune 500 Europe 2026 #172"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Capital One Financial",
+  "lists": [
+   "Fortune Global 500 2026 #206"
+  ],
+  "country": "U.S.",
+  "hqCity": "McLean",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Cardinal Health",
+  "lists": [
+   "Fortune Global 500 2026 #27"
+  ],
+  "country": "U.S.",
+  "hqCity": "Dublin",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Carlsberg",
+  "lists": [
+   "Fortune 500 Europe 2026 #318"
+  ],
+  "country": "Denmark",
+  "hqCity": "Copenhagen",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Carrefour",
+  "lists": [
+   "Fortune Global 500 2026 #106",
+   "Fortune 500 Europe 2026 #25"
+  ],
+  "country": "France",
+  "hqCity": "Massy",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Caterpillar",
+  "lists": [
+   "Fortune Global 500 2026 #216"
+  ],
+  "country": "U.S.",
+  "hqCity": "Irving",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ceconomy",
+  "lists": [
+   "Fortune 500 Europe 2026 #171"
+  ],
+  "country": "Germany",
+  "hqCity": "Düsseldorf",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Cencora",
+  "lists": [
+   "Fortune Global 500 2026 #16"
+  ],
+  "country": "U.S.",
+  "hqCity": "Conshohocken",
+  "sector": "Health Care",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Cencora",
+  "jobs": 4
+ },
+ {
+  "name": "Cenovus Energy",
+  "lists": [
+   "Fortune Global 500 2026 #465"
+  ],
+  "country": "Canada",
+  "hqCity": "Calgary, Alberta",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Centene",
+  "lists": [
+   "Fortune Global 500 2026 #32"
+  ],
+  "country": "U.S.",
+  "hqCity": "St. Louis",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Centrica",
+  "lists": [
+   "Fortune 500 Europe 2026 #170"
+  ],
+  "country": "U.K.",
+  "hqCity": "Windsor",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Chanel",
+  "lists": [
+   "Fortune 500 Europe 2026 #236"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Charter Communications",
+  "lists": [
+   "Fortune Global 500 2026 #278"
+  ],
+  "country": "U.S.",
+  "hqCity": "Stamford",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Chery Automobile",
+  "lists": [
+   "Fortune Global 500 2026 #383"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Wuhu",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Chevron",
+  "lists": [
+   "Fortune Global 500 2026 #36"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Baowu Steel Group",
+  "lists": [
+   "Fortune Global 500 2026 #100"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Communications Construction",
+  "lists": [
+   "Fortune Global 500 2026 #66"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Construction Bank",
+  "lists": [
+   "Fortune Global 500 2026 #37"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Datang",
+  "lists": [
+   "Fortune Global 500 2026 #456"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Electronics",
+  "lists": [
+   "Fortune Global 500 2026 #451"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Energy Engineering Group",
+  "lists": [
+   "Fortune Global 500 2026 #234"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Energy Investment",
+  "lists": [
+   "Fortune Global 500 2026 #108"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China FAW Group",
+  "lists": [
+   "Fortune Global 500 2026 #183"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Changchun",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "China General Technology",
+  "lists": [
+   "Fortune Global 500 2026 #361"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Huadian",
+  "lists": [
+   "Fortune Global 500 2026 #366"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Huaneng Group",
+  "lists": [
+   "Fortune Global 500 2026 #285"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Xiongan",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #42"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Merchants Bank",
+  "lists": [
+   "Fortune Global 500 2026 #221"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Minmetals",
+  "lists": [
+   "Fortune Global 500 2026 #99"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Minsheng Banking",
+  "lists": [
+   "Fortune Global 500 2026 #447"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Mobile Communications",
+  "lists": [
+   "Fortune Global 500 2026 #53"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "China National Building Material Group",
+  "lists": [
+   "Fortune Global 500 2026 #392"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China National Offshore Oil",
+  "lists": [
+   "Fortune Global 500 2026 #83"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China National Petroleum",
+  "lists": [
+   "Fortune Global 500 2026 #10"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Pacific Insurance (Group)",
+  "lists": [
+   "Fortune Global 500 2026 #248"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Poly Group",
+  "lists": [
+   "Fortune Global 500 2026 #212"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Post Group",
+  "lists": [
+   "Fortune Global 500 2026 #119"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Railway Construction",
+  "lists": [
+   "Fortune Global 500 2026 #57"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Railway Engineering Group",
+  "lists": [
+   "Fortune Global 500 2026 #49"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Resources",
+  "lists": [
+   "Fortune Global 500 2026 #68"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hong Kong",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Southern Power Grid",
+  "lists": [
+   "Fortune Global 500 2026 #86"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Guangzhou",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "China State Construction Engineering",
+  "lists": [
+   "Fortune Global 500 2026 #17"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "China Telecommunications",
+  "lists": [
+   "Fortune Global 500 2026 #134"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "China United Network Communications",
+  "lists": [
+   "Fortune Global 500 2026 #281"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Christian Dior",
+  "lists": [
+   "Fortune Global 500 2026 #126",
+   "Fortune 500 Europe 2026 #29"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Chubb",
+  "lists": [
+   "Fortune Global 500 2026 #257",
+   "Fortune 500 Europe 2026 #64"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Cigna Group",
+  "lists": [
+   "Fortune Global 500 2026 #21"
+  ],
+  "country": "U.S.",
+  "hqCity": "Bloomfield",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Cisco Systems",
+  "lists": [
+   "Fortune Global 500 2026 #268"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Jose",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Citigroup",
+  "lists": [
+   "Fortune Global 500 2026 #45"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Co-operative Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #306"
+  ],
+  "country": "U.K.",
+  "hqCity": "Manchester",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Coca-Cola",
+  "lists": [
+   "Fortune Global 500 2026 #329"
+  ],
+  "country": "U.S.",
+  "hqCity": "Atlanta",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Coca-Cola Europacific Partners",
+  "lists": [
+   "Fortune 500 Europe 2026 #189"
+  ],
+  "country": "U.K.",
+  "hqCity": "Uxbridge",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Coca-Cola HBC",
+  "lists": [
+   "Fortune 500 Europe 2026 #328"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Steinhausen",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Colruyt Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #330"
+  ],
+  "country": "Belgium",
+  "hqCity": "Halle",
+  "sector": "Food & Drug Stores",
+  "status": "resolvable",
+  "ats": "recruitee",
+  "token": "colruytgroup",
+  "jobs": 8
+ },
+ {
+  "name": "Comcast",
+  "lists": [
+   "Fortune Global 500 2026 #79"
+  ],
+  "country": "U.S.",
+  "hqCity": "Philadelphia",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Commerzbank",
+  "lists": [
+   "Fortune 500 Europe 2026 #155"
+  ],
+  "country": "Germany",
+  "hqCity": "Frankfurt",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Commonwealth Bank of Australia",
+  "lists": [
+   "Fortune Global 500 2026 #352"
+  ],
+  "country": "Australia",
+  "hqCity": "Sydney",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Compass Group",
+  "lists": [
+   "Fortune Global 500 2026 #338",
+   "Fortune 500 Europe 2026 #90"
+  ],
+  "country": "U.K.",
+  "hqCity": "Chertsey",
+  "sector": "Hotels, Restaurants & Leisure",
+  "status": "unreachable"
+ },
+ {
+  "name": "Computacenter",
+  "lists": [
+   "Fortune 500 Europe 2026 #353"
+  ],
+  "country": "U.K.",
+  "hqCity": "Hatfield",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "ConocoPhillips",
+  "lists": [
+   "Fortune Global 500 2026 #243"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Constellium",
+  "lists": [
+   "Fortune 500 Europe 2026 #456"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Contemporary Amperex Technology (CATL)",
+  "lists": [
+   "Fortune Global 500 2026 #260"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Ningde",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Continental",
+  "lists": [
+   "Fortune 500 Europe 2026 #202"
+  ],
+  "country": "Germany",
+  "hqCity": "Hanover",
+  "sector": "Motor Vehicles & Parts",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Continental",
+  "jobs": 541
+ },
+ {
+  "name": "Coop Group",
+  "lists": [
+   "Fortune Global 500 2026 #375",
+   "Fortune 500 Europe 2026 #104"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Costco Wholesale",
+  "lists": [
+   "Fortune Global 500 2026 #20"
+  ],
+  "country": "U.S.",
+  "hqCity": "Issaquah",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Coupang",
+  "lists": [
+   "Fortune Global 500 2026 #479"
+  ],
+  "country": "U.S.",
+  "hqCity": "Seattle",
+  "sector": "Retailing",
+  "status": "resolvable",
+  "ats": "greenhouse",
+  "token": "coupang",
+  "jobs": 668
+ },
+ {
+  "name": "Covestro",
+  "lists": [
+   "Fortune 500 Europe 2026 #303"
+  ],
+  "country": "Germany",
+  "hqCity": "Leverkusen",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Covéa Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #132"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Credit Bank of Moscow",
+  "lists": [
+   "Fortune 500 Europe 2026 #367"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Crédit Agricole",
+  "lists": [
+   "Fortune Global 500 2026 #150",
+   "Fortune 500 Europe 2026 #37"
+  ],
+  "country": "France",
+  "hqCity": "Montrouge",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Crédit Mutuel Group",
+  "lists": [
+   "Fortune Global 500 2026 #264",
+   "Fortune 500 Europe 2026 #68"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Cummins",
+  "lists": [
+   "Fortune Global 500 2026 #494"
+  ],
+  "country": "U.S.",
+  "hqCity": "Columbus",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Currys",
+  "lists": [
+   "Fortune 500 Europe 2026 #347"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "D'Ieteren Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #429"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "D.R. Horton",
+  "lists": [
+   "Fortune Global 500 2026 #482"
+  ],
+  "country": "U.S.",
+  "hqCity": "Arlington",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "DCC Energy",
+  "lists": [
+   "Fortune 500 Europe 2026 #197"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "DHL Group",
+  "lists": [
+   "Fortune Global 500 2026 #122",
+   "Fortune 500 Europe 2026 #28"
+  ],
+  "country": "Germany",
+  "hqCity": "Bonn",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "DKSH Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #321"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "DNB Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #223"
+  ],
+  "country": "Norway",
+  "hqCity": "Oslo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "DOM.RF",
+  "lists": [
+   "Fortune 500 Europe 2026 #373"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "DSM-Firmenich",
+  "lists": [
+   "Fortune 500 Europe 2026 #309"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Kaiseraugst",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "DSV",
+  "lists": [
+   "Fortune Global 500 2026 #437",
+   "Fortune 500 Europe 2026 #119"
+  ],
+  "country": "Denmark",
+  "hqCity": "Hedehusene",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "DZ Bank",
+  "lists": [
+   "Fortune Global 500 2026 #402",
+   "Fortune 500 Europe 2026 #110"
+  ],
+  "country": "Germany",
+  "hqCity": "Frankfurt",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Daiichi Life Group",
+  "lists": [
+   "Fortune Global 500 2026 #182"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Daikin Industries",
+  "lists": [
+   "Fortune Global 500 2026 #498"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Daimler Truck Holding",
+  "lists": [
+   "Fortune Global 500 2026 #274",
+   "Fortune 500 Europe 2026 #72"
+  ],
+  "country": "Germany",
+  "hqCity": "Leinfelden-Echterdingen",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Daiwa House Industry",
+  "lists": [
+   "Fortune Global 500 2026 #449"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Danfoss",
+  "lists": [
+   "Fortune 500 Europe 2026 #380"
+  ],
+  "country": "Denmark",
+  "hqCity": "Nordborg",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Danish Crown",
+  "lists": [
+   "Fortune 500 Europe 2026 #414"
+  ],
+  "country": "Denmark",
+  "hqCity": "Randers",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Danone",
+  "lists": [
+   "Fortune 500 Europe 2026 #144"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Danske Bank Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #289"
+  ],
+  "country": "Denmark",
+  "hqCity": "Copenhagen",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Dassault Aviation",
+  "lists": [
+   "Fortune 500 Europe 2026 #460"
+  ],
+  "country": "France",
+  "hqCity": "Saint-Cloud",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Deere",
+  "lists": [
+   "Fortune Global 500 2026 #342"
+  ],
+  "country": "U.S.",
+  "hqCity": "Moline",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Delivery Hero",
+  "lists": [
+   "Fortune 500 Europe 2026 #286"
+  ],
+  "country": "Germany",
+  "hqCity": "Berlin",
+  "sector": "Retailing",
+  "status": "scraped",
+  "ourName": "Delivery Hero"
+ },
+ {
+  "name": "Dell Technologies",
+  "lists": [
+   "Fortune Global 500 2026 #90"
+  ],
+  "country": "U.S.",
+  "hqCity": "Round Rock",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Delong Steel Industry Group",
+  "lists": [
+   "Fortune Global 500 2026 #475"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Tianjin",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Delta Air Lines",
+  "lists": [
+   "Fortune Global 500 2026 #235"
+  ],
+  "country": "U.S.",
+  "hqCity": "Atlanta",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Denso",
+  "lists": [
+   "Fortune Global 500 2026 #316"
+  ],
+  "country": "Japan",
+  "hqCity": "Kariya",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Deutsche Bahn",
+  "lists": [
+   "Fortune Global 500 2026 #439",
+   "Fortune 500 Europe 2026 #120"
+  ],
+  "country": "Germany",
+  "hqCity": "Berlin",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Deutsche Bank",
+  "lists": [
+   "Fortune Global 500 2026 #189",
+   "Fortune 500 Europe 2026 #46"
+  ],
+  "country": "Germany",
+  "hqCity": "Frankfurt",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Deutsche Börse",
+  "lists": [
+   "Fortune 500 Europe 2026 #461"
+  ],
+  "country": "Germany",
+  "hqCity": "Eschborn",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Deutsche Telekom",
+  "lists": [
+   "Fortune Global 500 2026 #65",
+   "Fortune 500 Europe 2026 #13"
+  ],
+  "country": "Germany",
+  "hqCity": "Bonn",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Diageo",
+  "lists": [
+   "Fortune 500 Europe 2026 #230"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Dino Polska",
+  "lists": [
+   "Fortune 500 Europe 2026 #435"
+  ],
+  "country": "Poland",
+  "hqCity": "Krotoszyn",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Dole",
+  "lists": [
+   "Fortune 500 Europe 2026 #410"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Dollar General",
+  "lists": [
+   "Fortune Global 500 2026 #374"
+  ],
+  "country": "U.S.",
+  "hqCity": "Goodlettsville",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Dongfeng Motor",
+  "lists": [
+   "Fortune Global 500 2026 #319"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Wuhan",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Dow",
+  "lists": [
+   "Fortune Global 500 2026 #404"
+  ],
+  "country": "U.S.",
+  "hqCity": "Midland",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "E.ON",
+  "lists": [
+   "Fortune Global 500 2026 #132",
+   "Fortune 500 Europe 2026 #31"
+  ],
+  "country": "Germany",
+  "hqCity": "Essen",
+  "sector": "Energy",
+  "status": "unreachable",
+  "rejected": "ashby:eon (board found, identity not verified)"
+ },
+ {
+  "name": "EDP",
+  "lists": [
+   "Fortune 500 Europe 2026 #252"
+  ],
+  "country": "Portugal",
+  "hqCity": "Lisbon",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "ENEA Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #497"
+  ],
+  "country": "Poland",
+  "hqCity": "Poznan",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "ENEOS Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #228"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "ENI",
+  "lists": [
+   "Fortune Global 500 2026 #118",
+   "Fortune 500 Europe 2026 #27"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "EP Group",
+  "lists": [
+   "Fortune Global 500 2026 #179",
+   "Fortune 500 Europe 2026 #43"
+  ],
+  "country": "Czech Republic",
+  "hqCity": "Prague",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "ESB",
+  "lists": [
+   "Fortune 500 Europe 2026 #491"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "EWE Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #427"
+  ],
+  "country": "Germany",
+  "hqCity": "Oldenburg",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "EasyJet",
+  "lists": [
+   "Fortune 500 Europe 2026 #323"
+  ],
+  "country": "U.K.",
+  "hqCity": "Luton",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Eaton",
+  "lists": [
+   "Fortune 500 Europe 2026 #156"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Edeka Zentrale",
+  "lists": [
+   "Fortune Global 500 2026 #233",
+   "Fortune 500 Europe 2026 #61"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Edizione",
+  "lists": [
+   "Fortune 500 Europe 2026 #326"
+  ],
+  "country": "Italy",
+  "hqCity": "Treviso",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Eiffage",
+  "lists": [
+   "Fortune 500 Europe 2026 #148"
+  ],
+  "country": "France",
+  "hqCity": "Vélizy-Villacoublay",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "El Corte Inglés",
+  "lists": [
+   "Fortune 500 Europe 2026 #258"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Electricité de France",
+  "lists": [
+   "Fortune Global 500 2026 #74",
+   "Fortune 500 Europe 2026 #15"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Electrolux",
+  "lists": [
+   "Fortune 500 Europe 2026 #319"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Elevance Health",
+  "lists": [
+   "Fortune Global 500 2026 #31"
+  ],
+  "country": "U.S.",
+  "hqCity": "Indianapolis",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Eli Lilly",
+  "lists": [
+   "Fortune Global 500 2026 #224"
+  ],
+  "country": "U.S.",
+  "hqCity": "Indianapolis",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Emirates Group",
+  "lists": [
+   "Fortune Global 500 2026 #474"
+  ],
+  "country": "United Arab Emirates",
+  "hqCity": "Dubai",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "En+ Group International",
+  "lists": [
+   "Fortune 500 Europe 2026 #251"
+  ],
+  "country": "Russia",
+  "hqCity": "Kaliningrad",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Enbridge",
+  "lists": [
+   "Fortune Global 500 2026 #335"
+  ],
+  "country": "Canada",
+  "hqCity": "Calgary, Alberta",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Enel",
+  "lists": [
+   "Fortune Global 500 2026 #127",
+   "Fortune 500 Europe 2026 #30"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Energie Baden-Württemberg",
+  "lists": [
+   "Fortune Global 500 2026 #417",
+   "Fortune 500 Europe 2026 #113"
+  ],
+  "country": "Germany",
+  "hqCity": "Karlsruhe",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Energy Transfer",
+  "lists": [
+   "Fortune Global 500 2026 #147"
+  ],
+  "country": "U.S.",
+  "hqCity": "Dallas",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Engie",
+  "lists": [
+   "Fortune Global 500 2026 #160",
+   "Fortune 500 Europe 2026 #39"
+  ],
+  "country": "France",
+  "hqCity": "La Garenne-Colombes",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Enterprise Products Partners",
+  "lists": [
+   "Fortune Global 500 2026 #292"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Equinor",
+  "lists": [
+   "Fortune Global 500 2026 #95",
+   "Fortune 500 Europe 2026 #19"
+  ],
+  "country": "Norway",
+  "hqCity": "Stavanger",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ericsson",
+  "lists": [
+   "Fortune 500 Europe 2026 #178"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Erste Group Bank",
+  "lists": [
+   "Fortune 500 Europe 2026 #184"
+  ],
+  "country": "Austria",
+  "hqCity": "Vienna",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Esselunga",
+  "lists": [
+   "Fortune 500 Europe 2026 #385"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "EssilorLuxottica",
+  "lists": [
+   "Fortune 500 Europe 2026 #141"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Retailing",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "EssilorLuxottica",
+  "jobs": 7
+ },
+ {
+  "name": "Essity",
+  "lists": [
+   "Fortune 500 Europe 2026 #310"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Eurocash",
+  "lists": [
+   "Fortune 500 Europe 2026 #465"
+  ],
+  "country": "Poland",
+  "hqCity": "Komorniki",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Eurofins Scientific",
+  "lists": [
+   "Fortune 500 Europe 2026 #464"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Evonik Industries",
+  "lists": [
+   "Fortune 500 Europe 2026 #284"
+  ],
+  "country": "Germany",
+  "hqCity": "Essen",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Experian",
+  "lists": [
+   "Fortune 500 Europe 2026 #457"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Business Services",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Experian",
+  "jobs": 410
+ },
+ {
+  "name": "Exxon Mobil Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #15"
+  ],
+  "country": "U.S.",
+  "hqCity": "Spring",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "FMS Wertmanagement",
+  "lists": [
+   "Fortune 500 Europe 2026 #500"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "FS Italiane Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #234"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fairfax Financial Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #334"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fannie Mae",
+  "lists": [
+   "Fortune Global 500 2026 #47"
+  ],
+  "country": "U.S.",
+  "hqCity": "Washington, D.C.",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "FedEx",
+  "lists": [
+   "Fortune Global 500 2026 #137"
+  ],
+  "country": "U.S.",
+  "hqCity": "Memphis",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ferrari",
+  "lists": [
+   "Fortune 500 Europe 2026 #472"
+  ],
+  "country": "Italy",
+  "hqCity": "Maranello",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ferrovial",
+  "lists": [
+   "Fortune 500 Europe 2026 #378"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fincantieri",
+  "lists": [
+   "Fortune 500 Europe 2026 #393"
+  ],
+  "country": "Italy",
+  "hqCity": "Trieste",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Flutter Entertainment",
+  "lists": [
+   "Fortune 500 Europe 2026 #274"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Hotels, Restaurants & Leisure",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fnac Darty",
+  "lists": [
+   "Fortune 500 Europe 2026 #360"
+  ],
+  "country": "France",
+  "hqCity": "Ivry-sur-Seine",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fomento Económico Mexicano",
+  "lists": [
+   "Fortune Global 500 2026 #363"
+  ],
+  "country": "Mexico",
+  "hqCity": "Monterrey",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ford Motor",
+  "lists": [
+   "Fortune Global 500 2026 #38"
+  ],
+  "country": "U.S.",
+  "hqCity": "Dearborn",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ford Otosan",
+  "lists": [
+   "Fortune 500 Europe 2026 #215"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Forvia",
+  "lists": [
+   "Fortune 500 Europe 2026 #147"
+  ],
+  "country": "France",
+  "hqCity": "Nanterre",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Freddie Mac",
+  "lists": [
+   "Fortune Global 500 2026 #71"
+  ],
+  "country": "U.S.",
+  "hqCity": "McLean",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fresenius",
+  "lists": [
+   "Fortune 500 Europe 2026 #167"
+  ],
+  "country": "Germany",
+  "hqCity": "Bad Homburg",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Fresenius Medical Care",
+  "lists": [
+   "Fortune 500 Europe 2026 #203"
+  ],
+  "country": "Germany",
+  "hqCity": "Bad Homburg",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Freudenberg Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #322"
+  ],
+  "country": "Germany",
+  "hqCity": "Weinheim",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "FrieslandCampina",
+  "lists": [
+   "Fortune 500 Europe 2026 #299"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amersfoort",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "GE Aerospace",
+  "lists": [
+   "Fortune Global 500 2026 #341"
+  ],
+  "country": "U.S.",
+  "hqCity": "Evendale",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "GE Vernova",
+  "lists": [
+   "Fortune Global 500 2026 #427"
+  ],
+  "country": "U.S.",
+  "hqCity": "Cambridge",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "GSK",
+  "lists": [
+   "Fortune Global 500 2026 #370",
+   "Fortune 500 Europe 2026 #103"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Galaxy Digital",
+  "lists": [
+   "Fortune Global 500 2026 #244"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Galp Energia",
+  "lists": [
+   "Fortune 500 Europe 2026 #196"
+  ],
+  "country": "Portugal",
+  "hqCity": "Lisbon",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "GasTerra",
+  "lists": [
+   "Fortune 500 Europe 2026 #402"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Groningen",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Gazprom",
+  "lists": [
+   "Fortune Global 500 2026 #89",
+   "Fortune 500 Europe 2026 #16"
+  ],
+  "country": "Russia",
+  "hqCity": "St. Petersburg",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Gazprombank",
+  "lists": [
+   "Fortune Global 500 2026 #486",
+   "Fortune 500 Europe 2026 #133"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "General Dynamics",
+  "lists": [
+   "Fortune Global 500 2026 #294"
+  ],
+  "country": "U.S.",
+  "hqCity": "Reston",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "General Motors",
+  "lists": [
+   "Fortune Global 500 2026 #39"
+  ],
+  "country": "U.S.",
+  "hqCity": "Detroit",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "George Weston",
+  "lists": [
+   "Fortune Global 500 2026 #332"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Gestamp Automoción",
+  "lists": [
+   "Fortune 500 Europe 2026 #336"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Givaudan",
+  "lists": [
+   "Fortune 500 Europe 2026 #434"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Vernier",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Glencore",
+  "lists": [
+   "Fortune Global 500 2026 #24",
+   "Fortune 500 Europe 2026 #3"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Baar",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Goldman Sachs Group",
+  "lists": [
+   "Fortune Global 500 2026 #77"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Grifols",
+  "lists": [
+   "Fortune 500 Europe 2026 #453"
+  ],
+  "country": "Spain",
+  "hqCity": "Barcelona",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Groupama",
+  "lists": [
+   "Fortune 500 Europe 2026 #228"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Groupe ADP",
+  "lists": [
+   "Fortune 500 Europe 2026 #493"
+  ],
+  "country": "France",
+  "hqCity": "Tremblay-en-France",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Groupe BPCE",
+  "lists": [
+   "Fortune Global 500 2026 #171",
+   "Fortune 500 Europe 2026 #40"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Groupe Caisse des Dépôts",
+  "lists": [
+   "Fortune 500 Europe 2026 #56"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Groupe SEB",
+  "lists": [
+   "Fortune 500 Europe 2026 #423"
+  ],
+  "country": "France",
+  "hqCity": "Écully",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Guangdong Guangxin Holdings Group",
+  "lists": [
+   "Fortune Global 500 2026 #406"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Guangzhou",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Guangxi Investment Group",
+  "lists": [
+   "Fortune Global 500 2026 #497"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Nanning",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Guangzhou Automobile Industry Group",
+  "lists": [
+   "Fortune Global 500 2026 #299"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Guangzhou",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Guangzhou Industrial Investment Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #389"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Guangzhou",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Guangzhou Municipal Construction Group",
+  "lists": [
+   "Fortune Global 500 2026 #430"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Guangzhou",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Guangzhou Pharmaceutical Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #467"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Guangzhou",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "H&M Hennes & Mauritz",
+  "lists": [
+   "Fortune 500 Europe 2026 #195"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "HBIS Group",
+  "lists": [
+   "Fortune Global 500 2026 #266"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shijiazhuang",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "HCA Healthcare",
+  "lists": [
+   "Fortune Global 500 2026 #178"
+  ],
+  "country": "U.S.",
+  "hqCity": "Nashville",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "HD Hyundai",
+  "lists": [
+   "Fortune Global 500 2026 #314"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seongnam-si, Gyeonggi-do",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "HDFC Bank",
+  "lists": [
+   "Fortune Global 500 2026 #272"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "HP",
+  "lists": [
+   "Fortune Global 500 2026 #276"
+  ],
+  "country": "U.S.",
+  "hqCity": "Palo Alto",
+  "sector": "Technology",
+  "status": "resolvable",
+  "ats": "greenhouse",
+  "token": "hp",
+  "jobs": 26
+ },
+ {
+  "name": "HSBC Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #62",
+   "Fortune 500 Europe 2026 #11"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Haier Smart Home",
+  "lists": [
+   "Fortune Global 500 2026 #378"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Qingdao",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hailiang Group",
+  "lists": [
+   "Fortune Global 500 2026 #433"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Haleon",
+  "lists": [
+   "Fortune 500 Europe 2026 #305"
+  ],
+  "country": "U.K.",
+  "hqCity": "Weybridge",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Halkbank",
+  "lists": [
+   "Fortune 500 Europe 2026 #163"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hangzhou Industrial Investment Group",
+  "lists": [
+   "Fortune Global 500 2026 #419"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hangzhou Iron and Steel Group",
+  "lists": [
+   "Fortune Global 500 2026 #415"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hanwha",
+  "lists": [
+   "Fortune Global 500 2026 #291"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hapag-Lloyd",
+  "lists": [
+   "Fortune 500 Europe 2026 #214"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Harbour Energy",
+  "lists": [
+   "Fortune 500 Europe 2026 #395"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hays",
+  "lists": [
+   "Fortune 500 Europe 2026 #448"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hedin Mobility Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #428"
+  ],
+  "country": "Sweden",
+  "hqCity": "Mölndal",
+  "sector": "Retailing",
+  "status": "resolvable",
+  "ats": "teamtailor",
+  "token": "hedinmobilitygroup",
+  "jobs": 4
+ },
+ {
+  "name": "Heidelberg Materials",
+  "lists": [
+   "Fortune 500 Europe 2026 #177"
+  ],
+  "country": "Germany",
+  "hqCity": "Heidelberg",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Heineken",
+  "lists": [
+   "Fortune 500 Europe 2026 #139"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Helleniq Energy Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #327"
+  ],
+  "country": "Greece",
+  "hqCity": "Maroussi",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "HelloFresh",
+  "lists": [
+   "Fortune 500 Europe 2026 #489"
+  ],
+  "country": "Germany",
+  "hqCity": "Berlin",
+  "sector": "Retailing",
+  "status": "scraped",
+  "ourName": "HelloFresh"
+ },
+ {
+  "name": "Helvetia Baloise Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #355"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hengli Group",
+  "lists": [
+   "Fortune Global 500 2026 #78"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Suzhou",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Henkel",
+  "lists": [
+   "Fortune 500 Europe 2026 #193"
+  ],
+  "country": "Germany",
+  "hqCity": "Düsseldorf",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hera",
+  "lists": [
+   "Fortune 500 Europe 2026 #302"
+  ],
+  "country": "Italy",
+  "hqCity": "Bologna",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Heraeus Holding",
+  "lists": [
+   "Fortune Global 500 2026 #323",
+   "Fortune 500 Europe 2026 #86"
+  ],
+  "country": "Germany",
+  "hqCity": "Hanau",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hermès International",
+  "lists": [
+   "Fortune 500 Europe 2026 #243"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hewlett Packard Enterprise",
+  "lists": [
+   "Fortune Global 500 2026 #481"
+  ],
+  "country": "U.S.",
+  "hqCity": "Spring",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hilti",
+  "lists": [
+   "Fortune 500 Europe 2026 #492"
+  ],
+  "country": "Liechtenstein",
+  "hqCity": "Schaan",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hitachi",
+  "lists": [
+   "Fortune Global 500 2026 #197"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Holcim",
+  "lists": [
+   "Fortune 500 Europe 2026 #237"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zug",
+  "sector": "Materials",
+  "status": "unreachable",
+  "rejected": "teamtailor:holcim (board found, identity not verified)"
+ },
+ {
+  "name": "Home Depot",
+  "lists": [
+   "Fortune Global 500 2026 #46"
+  ],
+  "country": "U.S.",
+  "hqCity": "Atlanta",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hon Hai Precision Industry",
+  "lists": [
+   "Fortune Global 500 2026 #23"
+  ],
+  "country": "Taiwan",
+  "hqCity": "New Taipei City",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Honda Motor",
+  "lists": [
+   "Fortune Global 500 2026 #55"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Honeywell Technologies",
+  "lists": [
+   "Fortune Global 500 2026 #395"
+  ],
+  "country": "U.S.",
+  "hqCity": "Charlotte",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Huawei Investment & Holding",
+  "lists": [
+   "Fortune Global 500 2026 #81"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Humana",
+  "lists": [
+   "Fortune Global 500 2026 #73"
+  ],
+  "country": "U.S.",
+  "hqCity": "Louisville",
+  "sector": "Health Care",
+  "status": "unreachable",
+  "rejected": "teamtailor:humana (board found, identity not verified)"
+ },
+ {
+  "name": "Hunan Iron & Steel Group",
+  "lists": [
+   "Fortune Global 500 2026 #463"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Changsha",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hyundai Mobis",
+  "lists": [
+   "Fortune Global 500 2026 #371"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Hyundai Motor",
+  "lists": [
+   "Fortune Global 500 2026 #72"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "ICA Gruppen",
+  "lists": [
+   "Fortune 500 Europe 2026 #295"
+  ],
+  "country": "Sweden",
+  "hqCity": "Solna",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "ICICI Bank",
+  "lists": [
+   "Fortune Global 500 2026 #471"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "ICON",
+  "lists": [
+   "Fortune 500 Europe 2026 #463"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Health Care",
+  "status": "unreachable",
+  "rejected": "ashby:icon (board found, identity not verified)"
+ },
+ {
+  "name": "ING Group",
+  "lists": [
+   "Fortune Global 500 2026 #187",
+   "Fortune 500 Europe 2026 #45"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "ISS",
+  "lists": [
+   "Fortune 500 Europe 2026 #337"
+  ],
+  "country": "Denmark",
+  "hqCity": "Søborg",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "ITOCHU",
+  "lists": [
+   "Fortune Global 500 2026 #107"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Iberdrola",
+  "lists": [
+   "Fortune Global 500 2026 #305",
+   "Fortune 500 Europe 2026 #82"
+  ],
+  "country": "Spain",
+  "hqCity": "Bilbao",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Iccrea Banca",
+  "lists": [
+   "Fortune 500 Europe 2026 #455"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Idemitsu Kosan",
+  "lists": [
+   "Fortune Global 500 2026 #330"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Iliad Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #255"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Imperial Brands",
+  "lists": [
+   "Fortune 500 Europe 2026 #176"
+  ],
+  "country": "U.K.",
+  "hqCity": "Bristol",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Inchcape",
+  "lists": [
+   "Fortune 500 Europe 2026 #356"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Indian Oil",
+  "lists": [
+   "Fortune Global 500 2026 #130"
+  ],
+  "country": "India",
+  "hqCity": "New Delhi",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Inditex",
+  "lists": [
+   "Fortune Global 500 2026 #346",
+   "Fortune 500 Europe 2026 #93"
+  ],
+  "country": "Spain",
+  "hqCity": "A Coruna",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Industrial & Commercial Bank of China",
+  "lists": [
+   "Fortune Global 500 2026 #29"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Industrial Bank",
+  "lists": [
+   "Fortune Global 500 2026 #288"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Fuzhou",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ineos Group Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #279"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Infineon Technologies",
+  "lists": [
+   "Fortune 500 Europe 2026 #278"
+  ],
+  "country": "Germany",
+  "hqCity": "Neubiberg",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ingka Holding (IKEA)",
+  "lists": [
+   "Fortune Global 500 2026 #345",
+   "Fortune 500 Europe 2026 #92"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Leiden",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ingram Micro Holding",
+  "lists": [
+   "Fortune Global 500 2026 #293"
+  ],
+  "country": "U.S.",
+  "hqCity": "Irvine",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Intel",
+  "lists": [
+   "Fortune Global 500 2026 #289"
+  ],
+  "country": "U.S.",
+  "hqCity": "Santa Clara",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Inter RAO",
+  "lists": [
+   "Fortune 500 Europe 2026 #216"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "International Airlines Group",
+  "lists": [
+   "Fortune Global 500 2026 #434",
+   "Fortune 500 Europe 2026 #117"
+  ],
+  "country": "U.K.",
+  "hqCity": "Harmondsworth",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "International Business Machines",
+  "lists": [
+   "Fortune Global 500 2026 #217"
+  ],
+  "country": "U.S.",
+  "hqCity": "Armonk",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Intesa Sanpaolo",
+  "lists": [
+   "Fortune Global 500 2026 #303",
+   "Fortune 500 Europe 2026 #80"
+  ],
+  "country": "Italy",
+  "hqCity": "Turin",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Investor",
+  "lists": [
+   "Fortune 500 Europe 2026 #199"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Itau Unibanco Holding",
+  "lists": [
+   "Fortune Global 500 2026 #174"
+  ],
+  "country": "Brazil",
+  "hqCity": "Sao Paulo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Iveco Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #272"
+  ],
+  "country": "Italy",
+  "hqCity": "Turin",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Işbank",
+  "lists": [
+   "Fortune 500 Europe 2026 #151"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "J Sainsbury",
+  "lists": [
+   "Fortune Global 500 2026 #350",
+   "Fortune 500 Europe 2026 #95"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "JBS",
+  "lists": [
+   "Fortune Global 500 2026 #146",
+   "Fortune 500 Europe 2026 #34"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amstelveen",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "JD Sports Fashion",
+  "lists": [
+   "Fortune 500 Europe 2026 #270"
+  ],
+  "country": "U.K.",
+  "hqCity": "Bury",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "JD.com",
+  "lists": [
+   "Fortune Global 500 2026 #41"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "JPMorgan Chase",
+  "lists": [
+   "Fortune Global 500 2026 #19"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Japan Post Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #177"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jardine Matheson",
+  "lists": [
+   "Fortune Global 500 2026 #483"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hong Kong",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jerónimo Martins",
+  "lists": [
+   "Fortune Global 500 2026 #398",
+   "Fortune 500 Europe 2026 #109"
+  ],
+  "country": "Portugal",
+  "hqCity": "Lisbon",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jet2",
+  "lists": [
+   "Fortune 500 Europe 2026 #401"
+  ],
+  "country": "U.K.",
+  "hqCity": "Leeds",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jiangsu Shagang Group",
+  "lists": [
+   "Fortune Global 500 2026 #450"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Zhangjiagang",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jiangxi Copper",
+  "lists": [
+   "Fortune Global 500 2026 #164"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Nanchang",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jinchuan Group",
+  "lists": [
+   "Fortune Global 500 2026 #213"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Jinchang City",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jingye Group",
+  "lists": [
+   "Fortune Global 500 2026 #306"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shijiazhuang",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jinneng Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #390"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Datong",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "John Lewis Partnership",
+  "lists": [
+   "Fortune 500 Europe 2026 #293"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food & Drug Stores",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "JohnLewisPartnership",
+  "jobs": 1
+ },
+ {
+  "name": "John Swire & Sons",
+  "lists": [
+   "Fortune 500 Europe 2026 #225"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Johnson & Johnson",
+  "lists": [
+   "Fortune Global 500 2026 #120"
+  ],
+  "country": "U.S.",
+  "hqCity": "New Brunswick",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Johnson Controls International",
+  "lists": [
+   "Fortune 500 Europe 2026 #157"
+  ],
+  "country": "Ireland",
+  "hqCity": "Cork",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Johnson Matthey",
+  "lists": [
+   "Fortune 500 Europe 2026 #253"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Jumbo Groep Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #418"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Veghel",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "KB Financial Group",
+  "lists": [
+   "Fortune Global 500 2026 #388"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "KBC Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #158"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "KDDI",
+  "lists": [
+   "Fortune Global 500 2026 #401"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "KGHM",
+  "lists": [
+   "Fortune 500 Europe 2026 #412"
+  ],
+  "country": "Poland",
+  "hqCity": "Lubin",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "KION Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #338"
+  ],
+  "country": "Germany",
+  "hqCity": "Frankfurt",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kering",
+  "lists": [
+   "Fortune 500 Europe 2026 #268"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kerry Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #490"
+  ],
+  "country": "Ireland",
+  "hqCity": "Kerry, Co. Kerry",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kesko",
+  "lists": [
+   "Fortune 500 Europe 2026 #312"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "KfW Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #239"
+  ],
+  "country": "Germany",
+  "hqCity": "Frankfurt",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kia",
+  "lists": [
+   "Fortune Global 500 2026 #166"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kingfisher",
+  "lists": [
+   "Fortune 500 Europe 2026 #261"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kingspan Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #392"
+  ],
+  "country": "Ireland",
+  "hqCity": "Kingscourt, Co. Cavan",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kirkbi",
+  "lists": [
+   "Fortune 500 Europe 2026 #329"
+  ],
+  "country": "Denmark",
+  "hqCity": "Billund",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Knorr-Bremse",
+  "lists": [
+   "Fortune 500 Europe 2026 #439"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kone",
+  "lists": [
+   "Fortune 500 Europe 2026 #342"
+  ],
+  "country": "Finland",
+  "hqCity": "Espoo",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Korea Electric Power",
+  "lists": [
+   "Fortune Global 500 2026 #214"
+  ],
+  "country": "South Korea",
+  "hqCity": "Naju, Jeollanam-do",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Koç Holding",
+  "lists": [
+   "Fortune Global 500 2026 #203",
+   "Fortune 500 Europe 2026 #53"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kroger",
+  "lists": [
+   "Fortune Global 500 2026 #52"
+  ],
+  "country": "U.S.",
+  "hqCity": "Cincinnati",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Kuehne + Nagel International",
+  "lists": [
+   "Fortune 500 Europe 2026 #149"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Schindellegi",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "L'Oréal",
+  "lists": [
+   "Fortune Global 500 2026 #317",
+   "Fortune 500 Europe 2026 #84"
+  ],
+  "country": "France",
+  "hqCity": "Clichy",
+  "sector": "Household Products",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "LOral",
+  "jobs": 1
+ },
+ {
+  "name": "LDC Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #459"
+  ],
+  "country": "France",
+  "hqCity": "Sablé-sur-Sarthe",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "LG Chem",
+  "lists": [
+   "Fortune Global 500 2026 #499"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "LG Electronics",
+  "lists": [
+   "Fortune Global 500 2026 #238"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Technology",
+  "status": "resolvable",
+  "ats": "greenhouse",
+  "token": "lgelectronics",
+  "jobs": 115
+ },
+ {
+  "name": "LSEG",
+  "lists": [
+   "Fortune 500 Europe 2026 #349"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "La Poste",
+  "lists": [
+   "Fortune Global 500 2026 #418"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Landesbank Baden-Württemberg",
+  "lists": [
+   "Fortune Global 500 2026 #473",
+   "Fortune 500 Europe 2026 #130"
+  ],
+  "country": "Germany",
+  "hqCity": "Stuttgart",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Legal & General Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #249"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Legrand",
+  "lists": [
+   "Fortune 500 Europe 2026 #383"
+  ],
+  "country": "France",
+  "hqCity": "Limoges",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lennar Corporation",
+  "lists": [
+   "Fortune Global 500 2026 #485"
+  ],
+  "country": "U.S.",
+  "hqCity": "Miami",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lenovo Group",
+  "lists": [
+   "Fortune Global 500 2026 #153"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hong Kong",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lenta",
+  "lists": [
+   "Fortune 500 Europe 2026 #325"
+  ],
+  "country": "Russia",
+  "hqCity": "St. Petersburg",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Leonardo",
+  "lists": [
+   "Fortune 500 Europe 2026 #205"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Liberty Mutual Insurance Group",
+  "lists": [
+   "Fortune Global 500 2026 #313"
+  ],
+  "country": "U.S.",
+  "hqCity": "Boston",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Liebherr Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #273"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Bulle",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Life Insurance Corp. of India",
+  "lists": [
+   "Fortune Global 500 2026 #92"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Linde",
+  "lists": [
+   "Fortune Global 500 2026 #488",
+   "Fortune 500 Europe 2026 #135"
+  ],
+  "country": "U.K.",
+  "hqCity": "Woking, Surrey",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lithia Motors",
+  "lists": [
+   "Fortune Global 500 2026 #426"
+  ],
+  "country": "U.S.",
+  "hqCity": "Medford",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lloyds Banking Group",
+  "lists": [
+   "Fortune Global 500 2026 #148",
+   "Fortune 500 Europe 2026 #35"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lockheed Martin",
+  "lists": [
+   "Fortune Global 500 2026 #181"
+  ],
+  "country": "U.S.",
+  "hqCity": "Bethesda",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lonza Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #424"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Louis Dreyfus",
+  "lists": [
+   "Fortune Global 500 2026 #287",
+   "Fortune 500 Europe 2026 #77"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Rotterdam",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Louis Hachette Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #379"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lowe's",
+  "lists": [
+   "Fortune Global 500 2026 #145"
+  ],
+  "country": "U.S.",
+  "hqCity": "Mooresville",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lufthansa Group",
+  "lists": [
+   "Fortune Global 500 2026 #355",
+   "Fortune 500 Europe 2026 #97"
+  ],
+  "country": "Germany",
+  "hqCity": "Cologne",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Lukoil",
+  "lists": [
+   "Fortune Global 500 2026 #239",
+   "Fortune 500 Europe 2026 #62"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Luxshare Precision Industry",
+  "lists": [
+   "Fortune Global 500 2026 #337"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Dongguan",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "LyondellBasell Industries",
+  "lists": [
+   "Fortune 500 Europe 2026 #140"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Rotterdam",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "M&G",
+  "lists": [
+   "Fortune 500 Europe 2026 #180"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "MAIRE",
+  "lists": [
+   "Fortune 500 Europe 2026 #476"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "MMC Norilsk Nickel",
+  "lists": [
+   "Fortune 500 Europe 2026 #314"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "MOL Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #175"
+  ],
+  "country": "Hungary",
+  "hqCity": "Budapest",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "MS&AD Insurance Group Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #310"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "MSD",
+  "lists": [
+   "Fortune Global 500 2026 #225"
+  ],
+  "country": "U.S.",
+  "hqCity": "Rahway",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "MTU Aero Engines",
+  "lists": [
+   "Fortune 500 Europe 2026 #407"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "MVM Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #381"
+  ],
+  "country": "Hungary",
+  "hqCity": "Budapest",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Maersk Group",
+  "lists": [
+   "Fortune Global 500 2026 #284",
+   "Fortune 500 Europe 2026 #76"
+  ],
+  "country": "Denmark",
+  "hqCity": "Copenhagen",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Magna International",
+  "lists": [
+   "Fortune Global 500 2026 #379"
+  ],
+  "country": "Canada",
+  "hqCity": "Aurora, Ontario",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Magnit",
+  "lists": [
+   "Fortune Global 500 2026 #382",
+   "Fortune 500 Europe 2026 #106"
+  ],
+  "country": "Russia",
+  "hqCity": "Krasnodar",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mahle Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #341"
+  ],
+  "country": "Germany",
+  "hqCity": "Stuttgart",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mapfre Group",
+  "lists": [
+   "Fortune Global 500 2026 #423",
+   "Fortune 500 Europe 2026 #114"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Marathon Petroleum",
+  "lists": [
+   "Fortune Global 500 2026 #63"
+  ],
+  "country": "U.S.",
+  "hqCity": "Findlay",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Marks & Spencer",
+  "lists": [
+   "Fortune 500 Europe 2026 #192"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Marubeni",
+  "lists": [
+   "Fortune Global 500 2026 #277"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Massachusetts Mutual Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #339"
+  ],
+  "country": "U.S.",
+  "hqCity": "Springfield",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "McKesson",
+  "lists": [
+   "Fortune Global 500 2026 #7"
+  ],
+  "country": "U.S.",
+  "hqCity": "Irving",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Medtronic",
+  "lists": [
+   "Fortune Global 500 2026 #496",
+   "Fortune 500 Europe 2026 #125"
+  ],
+  "country": "Ireland",
+  "hqCity": "Galway",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Meiji Yasuda Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #318"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Meituan",
+  "lists": [
+   "Fortune Global 500 2026 #311"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mercadona",
+  "lists": [
+   "Fortune Global 500 2026 #369",
+   "Fortune 500 Europe 2026 #102"
+  ],
+  "country": "Spain",
+  "hqCity": "Valencia",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mercedes-Benz Group",
+  "lists": [
+   "Fortune Global 500 2026 #51",
+   "Fortune 500 Europe 2026 #8"
+  ],
+  "country": "Germany",
+  "hqCity": "Stuttgart",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Merck KGaA",
+  "lists": [
+   "Fortune 500 Europe 2026 #183"
+  ],
+  "country": "Germany",
+  "hqCity": "Darmstadt",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "MetLife",
+  "lists": [
+   "Fortune Global 500 2026 #173"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Meta Platforms",
+  "lists": [
+   "Fortune Global 500 2026 #30"
+  ],
+  "country": "U.S.",
+  "hqCity": "Menlo Park",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Metinvest",
+  "lists": [
+   "Fortune 500 Europe 2026 #496"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Metlen Energy & Metals",
+  "lists": [
+   "Fortune 500 Europe 2026 #475"
+  ],
+  "country": "Greece",
+  "hqCity": "Athens",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Metodika",
+  "lists": [
+   "Fortune 500 Europe 2026 #413"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Michelin",
+  "lists": [
+   "Fortune 500 Europe 2026 #150"
+  ],
+  "country": "France",
+  "hqCity": "Clermont-Ferrand",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Micron Technology",
+  "lists": [
+   "Fortune Global 500 2026 #438"
+  ],
+  "country": "U.S.",
+  "hqCity": "Boise",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Microsoft",
+  "lists": [
+   "Fortune Global 500 2026 #18"
+  ],
+  "country": "U.S.",
+  "hqCity": "Redmond",
+  "sector": "Technology",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Midea Group",
+  "lists": [
+   "Fortune Global 500 2026 #231"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Foshan",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Migros Group",
+  "lists": [
+   "Fortune Global 500 2026 #448",
+   "Fortune 500 Europe 2026 #123"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mind Energy",
+  "lists": [
+   "Fortune 500 Europe 2026 #307"
+  ],
+  "country": "Denmark",
+  "hqCity": "Aarhus",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mitie Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #495"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mitsubishi Corporation",
+  "lists": [
+   "Fortune Global 500 2026 #76"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mitsubishi Electric",
+  "lists": [
+   "Fortune Global 500 2026 #416"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mitsubishi Heavy Industries",
+  "lists": [
+   "Fortune Global 500 2026 #443"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mitsubishi UFJ Financial Group",
+  "lists": [
+   "Fortune Global 500 2026 #113"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mitsui",
+  "lists": [
+   "Fortune Global 500 2026 #124"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mizuho Financial Group",
+  "lists": [
+   "Fortune Global 500 2026 #253"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Molina Healthcare",
+  "lists": [
+   "Fortune Global 500 2026 #347"
+  ],
+  "country": "U.S.",
+  "hqCity": "Long Beach",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mondelēz International",
+  "lists": [
+   "Fortune Global 500 2026 #422"
+  ],
+  "country": "U.S.",
+  "hqCity": "Chicago",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Mondi Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #444"
+  ],
+  "country": "U.K.",
+  "hqCity": "Weybridge, Surrey",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Morgan Stanley",
+  "lists": [
+   "Fortune Global 500 2026 #84"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Motability Operations Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #419"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Motor Oil (Hellas)",
+  "lists": [
+   "Fortune 500 Europe 2026 #331"
+  ],
+  "country": "Greece",
+  "hqCity": "Maroussi",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Munich Re Group",
+  "lists": [
+   "Fortune Global 500 2026 #200",
+   "Fortune 500 Europe 2026 #51"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "NEXT",
+  "lists": [
+   "Fortune 500 Europe 2026 #426"
+  ],
+  "country": "U.K.",
+  "hqCity": "Enderby",
+  "sector": "Retailing",
+  "status": "unreachable",
+  "rejected": "teamtailor:next (board found, identity not verified)"
+ },
+ {
+  "name": "NLMK Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #406"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "NN Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #218"
+  ],
+  "country": "Netherlands",
+  "hqCity": "The Hague",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "NTT",
+  "lists": [
+   "Fortune Global 500 2026 #114"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "NXP Semiconductors",
+  "lists": [
+   "Fortune 500 Europe 2026 #351"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Eindhoven",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "NatWest Group",
+  "lists": [
+   "Fortune Global 500 2026 #405",
+   "Fortune 500 Europe 2026 #111"
+  ],
+  "country": "U.K.",
+  "hqCity": "Edinburgh",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "National Australia Bank",
+  "lists": [
+   "Fortune Global 500 2026 #420"
+  ],
+  "country": "Australia",
+  "hqCity": "Melbourne",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "National Grid",
+  "lists": [
+   "Fortune 500 Europe 2026 #186"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nationwide",
+  "lists": [
+   "Fortune Global 500 2026 #226"
+  ],
+  "country": "U.S.",
+  "hqCity": "Columbus",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nationwide Building Society",
+  "lists": [
+   "Fortune 500 Europe 2026 #182"
+  ],
+  "country": "U.K.",
+  "hqCity": "Swindon",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Naturgy Energy Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #206"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Neste",
+  "lists": [
+   "Fortune 500 Europe 2026 #227"
+  ],
+  "country": "Finland",
+  "hqCity": "Espoo",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nestlé",
+  "lists": [
+   "Fortune Global 500 2026 #93",
+   "Fortune 500 Europe 2026 #17"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Vevey",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Netflix",
+  "lists": [
+   "Fortune Global 500 2026 #351"
+  ],
+  "country": "U.S.",
+  "hqCity": "Los Gatos",
+  "sector": "Media",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Network Rail",
+  "lists": [
+   "Fortune 500 Europe 2026 #281"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "New China Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #414"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "New Hope Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #480"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Chengdu",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "New York Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #184"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nexans",
+  "lists": [
+   "Fortune 500 Europe 2026 #400"
+  ],
+  "country": "France",
+  "hqCity": "Courbevoie,",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nike",
+  "lists": [
+   "Fortune Global 500 2026 #336"
+  ],
+  "country": "U.S.",
+  "hqCity": "Beaverton",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nippon Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #111"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nippon Steel",
+  "lists": [
+   "Fortune Global 500 2026 #219"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nissan Motor",
+  "lists": [
+   "Fortune Global 500 2026 #168"
+  ],
+  "country": "Japan",
+  "hqCity": "Yokohama",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nokia",
+  "lists": [
+   "Fortune 500 Europe 2026 #198"
+  ],
+  "country": "Finland",
+  "hqCity": "Espoo",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nordea Bank",
+  "lists": [
+   "Fortune 500 Europe 2026 #169"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nordex",
+  "lists": [
+   "Fortune 500 Europe 2026 #450"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "NorgesGruppen",
+  "lists": [
+   "Fortune 500 Europe 2026 #354"
+  ],
+  "country": "Norway",
+  "hqCity": "Oslo",
+  "sector": "Wholesalers",
+  "status": "resolvable",
+  "ats": "teamtailor",
+  "token": "norgesgruppen",
+  "jobs": 6
+ },
+ {
+  "name": "Norsk Hydro",
+  "lists": [
+   "Fortune 500 Europe 2026 #220"
+  ],
+  "country": "Norway",
+  "hqCity": "Oslo",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "North Atlantic Energies",
+  "lists": [
+   "Fortune 500 Europe 2026 #334"
+  ],
+  "country": "France",
+  "hqCity": "Nanterre",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Northrop Grumman",
+  "lists": [
+   "Fortune Global 500 2026 #381"
+  ],
+  "country": "U.S.",
+  "hqCity": "Falls Church",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Northwestern Mutual",
+  "lists": [
+   "Fortune Global 500 2026 #365"
+  ],
+  "country": "U.S.",
+  "hqCity": "Milwaukee",
+  "sector": "Financials",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "NorthwesternMutual",
+  "jobs": 69
+ },
+ {
+  "name": "Novartis",
+  "lists": [
+   "Fortune Global 500 2026 #267",
+   "Fortune 500 Europe 2026 #69"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Novatek",
+  "lists": [
+   "Fortune 500 Europe 2026 #260"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Novo Nordisk",
+  "lists": [
+   "Fortune Global 500 2026 #333",
+   "Fortune 500 Europe 2026 #89"
+  ],
+  "country": "Denmark",
+  "hqCity": "Bagsvaerd",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Nvidia",
+  "lists": [
+   "Fortune Global 500 2026 #28"
+  ],
+  "country": "U.S.",
+  "hqCity": "Santa Clara",
+  "sector": "Technology",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Nykredit Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #404"
+  ],
+  "country": "Denmark",
+  "hqCity": "Nordhavn",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "OMV Group",
+  "lists": [
+   "Fortune Global 500 2026 #458",
+   "Fortune 500 Europe 2026 #127"
+  ],
+  "country": "Austria",
+  "hqCity": "Vienna",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "OTP Bank",
+  "lists": [
+   "Fortune 500 Europe 2026 #316"
+  ],
+  "country": "Hungary",
+  "hqCity": "Budapest",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Oil & Natural Gas",
+  "lists": [
+   "Fortune Global 500 2026 #208"
+  ],
+  "country": "India",
+  "hqCity": "New Delhi",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Olam Group",
+  "lists": [
+   "Fortune Global 500 2026 #302"
+  ],
+  "country": "Singapore",
+  "hqCity": "Singapore",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Oneok",
+  "lists": [
+   "Fortune Global 500 2026 #495"
+  ],
+  "country": "U.S.",
+  "hqCity": "Tulsa",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Oracle",
+  "lists": [
+   "Fortune Global 500 2026 #265"
+  ],
+  "country": "U.S.",
+  "hqCity": "Austin",
+  "sector": "Technology",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Orange",
+  "lists": [
+   "Fortune Global 500 2026 #344",
+   "Fortune 500 Europe 2026 #91"
+  ],
+  "country": "France",
+  "hqCity": "Issy-les-Moulineaux",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Orlen",
+  "lists": [
+   "Fortune Global 500 2026 #193",
+   "Fortune 500 Europe 2026 #48"
+  ],
+  "country": "Poland",
+  "hqCity": "Plock",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Otto Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #277"
+  ],
+  "country": "Germany",
+  "hqCity": "Hamburg",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "PDD Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #255"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "PGE Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #275"
+  ],
+  "country": "Poland",
+  "hqCity": "Lublin",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "PIK Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #425"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "PKO Bank Polski",
+  "lists": [
+   "Fortune 500 Europe 2026 #368"
+  ],
+  "country": "Poland",
+  "hqCity": "Warsaw",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "PNC Financial Services Group",
+  "lists": [
+   "Fortune Global 500 2026 #487"
+  ],
+  "country": "U.S.",
+  "hqCity": "Pittsburgh",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "POSCO Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #326"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "PPF Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #454"
+  ],
+  "country": "Czech Republic",
+  "hqCity": "Praha",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "PTT",
+  "lists": [
+   "Fortune Global 500 2026 #161"
+  ],
+  "country": "Thailand",
+  "hqCity": "Bangkok",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "PUMA",
+  "lists": [
+   "Fortune 500 Europe 2026 #449"
+  ],
+  "country": "Germany",
+  "hqCity": "Herzogenaurach",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "PZU Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #247"
+  ],
+  "country": "Poland",
+  "hqCity": "Warsaw",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Pacific Construction Group",
+  "lists": [
+   "Fortune Global 500 2026 #170"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Urumqi",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Panasonic Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #286"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "PayPal Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #500"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Jose",
+  "sector": "Financials",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Pegatron",
+  "lists": [
+   "Fortune Global 500 2026 #459"
+  ],
+  "country": "Taiwan",
+  "hqCity": "Taipei",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Pemex",
+  "lists": [
+   "Fortune Global 500 2026 #169"
+  ],
+  "country": "Mexico",
+  "hqCity": "Mexico City",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "People's Insurance Co. of China",
+  "lists": [
+   "Fortune Global 500 2026 #123"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "PepsiCo",
+  "lists": [
+   "Fortune Global 500 2026 #121"
+  ],
+  "country": "U.S.",
+  "hqCity": "Purchase",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Performance Food Group",
+  "lists": [
+   "Fortune Global 500 2026 #256"
+  ],
+  "country": "U.S.",
+  "hqCity": "Richmond",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Pernod Ricard",
+  "lists": [
+   "Fortune 500 Europe 2026 #359"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Pertamina",
+  "lists": [
+   "Fortune Global 500 2026 #194"
+  ],
+  "country": "Indonesia",
+  "hqCity": "Jakarta",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Perusahaan Listrik Negara",
+  "lists": [
+   "Fortune Global 500 2026 #469"
+  ],
+  "country": "Indonesia",
+  "hqCity": "Jakarta",
+  "sector": "Energy",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "PerusahaanListrikNegara",
+  "jobs": 10
+ },
+ {
+  "name": "Petrobras",
+  "lists": [
+   "Fortune Global 500 2026 #131"
+  ],
+  "country": "Brazil",
+  "hqCity": "Rio de Janeiro",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Petronas",
+  "lists": [
+   "Fortune Global 500 2026 #242"
+  ],
+  "country": "Malaysia",
+  "hqCity": "Kuala Lumpur",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Pfizer",
+  "lists": [
+   "Fortune Global 500 2026 #240"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Philip Morris International",
+  "lists": [
+   "Fortune Global 500 2026 #396"
+  ],
+  "country": "U.S.",
+  "hqCity": "Stamford",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Phillips 66",
+  "lists": [
+   "Fortune Global 500 2026 #61"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ping An Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #48"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Pirelli",
+  "lists": [
+   "Fortune 500 Europe 2026 #473"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Plains GP Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #343"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Polyus",
+  "lists": [
+   "Fortune 500 Europe 2026 #441"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Poste Italiane",
+  "lists": [
+   "Fortune 500 Europe 2026 #185"
+  ],
+  "country": "Italy",
+  "hqCity": "Rome",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Power Corp. of Canada",
+  "lists": [
+   "Fortune Global 500 2026 #476"
+  ],
+  "country": "Canada",
+  "hqCity": "Montreal, Quebec",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "PowerChina",
+  "lists": [
+   "Fortune Global 500 2026 #104"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Procter & Gamble",
+  "lists": [
+   "Fortune Global 500 2026 #151"
+  ],
+  "country": "U.S.",
+  "hqCity": "Cincinnati",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Progressive",
+  "lists": [
+   "Fortune Global 500 2026 #139"
+  ],
+  "country": "U.S.",
+  "hqCity": "Mayfield Village",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Proximus",
+  "lists": [
+   "Fortune 500 Europe 2026 #498"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Prudential",
+  "lists": [
+   "Fortune 500 Europe 2026 #340"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Prudential Financial",
+  "lists": [
+   "Fortune Global 500 2026 #247"
+  ],
+  "country": "U.S.",
+  "hqCity": "Newark",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Prysmian",
+  "lists": [
+   "Fortune 500 Europe 2026 #194"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Industrials",
+  "status": "unreachable",
+  "rejected": "teamtailor:prysmian (board found, identity not verified)"
+ },
+ {
+  "name": "Public Power",
+  "lists": [
+   "Fortune 500 Europe 2026 #376"
+  ],
+  "country": "Greece",
+  "hqCity": "Athens",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Publicis Groupe",
+  "lists": [
+   "Fortune 500 Europe 2026 #232"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Publix Super Markets",
+  "lists": [
+   "Fortune Global 500 2026 #236"
+  ],
+  "country": "U.S.",
+  "hqCity": "Lakeland",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "QNB Group",
+  "lists": [
+   "Fortune Global 500 2026 #429"
+  ],
+  "country": "Qatar",
+  "hqCity": "Doha",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Qualcomm",
+  "lists": [
+   "Fortune Global 500 2026 #359"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Diego",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Quanta Computer",
+  "lists": [
+   "Fortune Global 500 2026 #211"
+  ],
+  "country": "Taiwan",
+  "hqCity": "Taoyuan City",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Quilter",
+  "lists": [
+   "Fortune 500 Europe 2026 #348"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable",
+  "rejected": "ashby:quilter (board found, identity not verified)"
+ },
+ {
+  "name": "RATP Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #436"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "RELX",
+  "lists": [
+   "Fortune 500 Europe 2026 #343"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "REWE Group",
+  "lists": [
+   "Fortune Global 500 2026 #101",
+   "Fortune 500 Europe 2026 #21"
+  ],
+  "country": "Germany",
+  "hqCity": "Cologne",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "RTX",
+  "lists": [
+   "Fortune Global 500 2026 #135"
+  ],
+  "country": "U.S.",
+  "hqCity": "Arlington",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "RWE",
+  "lists": [
+   "Fortune 500 Europe 2026 #226"
+  ],
+  "country": "Germany",
+  "hqCity": "Essen",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rabobank Group",
+  "lists": [
+   "Fortune Global 500 2026 #477",
+   "Fortune 500 Europe 2026 #131"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Utrecht",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Raiffeisen Bank International",
+  "lists": [
+   "Fortune 500 Europe 2026 #283"
+  ],
+  "country": "Austria",
+  "hqCity": "Vienna",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rajesh Exports",
+  "lists": [
+   "Fortune Global 500 2026 #136"
+  ],
+  "country": "India",
+  "hqCity": "Bengaluru",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Randstad",
+  "lists": [
+   "Fortune 500 Europe 2026 #166"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Diemen",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "Reckitt Benckiser",
+  "lists": [
+   "Fortune 500 Europe 2026 #238"
+  ],
+  "country": "U.K.",
+  "hqCity": "Slough",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Reitan",
+  "lists": [
+   "Fortune 500 Europe 2026 #374"
+  ],
+  "country": "Norway",
+  "hqCity": "Trondheim",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Reliance Industries",
+  "lists": [
+   "Fortune Global 500 2026 #85"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Renault",
+  "lists": [
+   "Fortune Global 500 2026 #223",
+   "Fortune 500 Europe 2026 #59"
+  ],
+  "country": "France",
+  "hqCity": "Boulogne-Billancourt",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Repsol",
+  "lists": [
+   "Fortune Global 500 2026 #282",
+   "Fortune 500 Europe 2026 #75"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rexel",
+  "lists": [
+   "Fortune 500 Europe 2026 #207"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rheinmetall",
+  "lists": [
+   "Fortune 500 Europe 2026 #320"
+  ],
+  "country": "Germany",
+  "hqCity": "Düsseldorf",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Richemont",
+  "lists": [
+   "Fortune 500 Europe 2026 #164"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Geneva",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rio Tinto Group",
+  "lists": [
+   "Fortune Global 500 2026 #263",
+   "Fortune 500 Europe 2026 #67"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Roche Group",
+  "lists": [
+   "Fortune Global 500 2026 #176",
+   "Fortune 500 Europe 2026 #42"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rolls-Royce Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #154"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rosneft Oil",
+  "lists": [
+   "Fortune Global 500 2026 #109",
+   "Fortune 500 Europe 2026 #26"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rostelecom",
+  "lists": [
+   "Fortune 500 Europe 2026 #390"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Rothesay",
+  "lists": [
+   "Fortune 500 Europe 2026 #474"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Royal Ahold Delhaize",
+  "lists": [
+   "Fortune Global 500 2026 #98",
+   "Fortune 500 Europe 2026 #20"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Zaandam",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Royal BAM Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #478"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Bunnik",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Royal Bank of Canada",
+  "lists": [
+   "Fortune Global 500 2026 #110"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Royal London Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #211"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Royal Philips",
+  "lists": [
+   "Fortune 500 Europe 2026 #222"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Amsterdam",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "RusHydro",
+  "lists": [
+   "Fortune 500 Europe 2026 #481"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Russian Agricultural Bank",
+  "lists": [
+   "Fortune 500 Europe 2026 #384"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Russian Railways",
+  "lists": [
+   "Fortune Global 500 2026 #367",
+   "Fortune 500 Europe 2026 #100"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ryanair Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #245"
+  ],
+  "country": "Ireland",
+  "hqCity": "Swords",
+  "sector": "Transportation",
+  "status": "watchlisted"
+ },
+ {
+  "name": "S.F. Holding",
+  "lists": [
+   "Fortune Global 500 2026 #372"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "SAIC Motor",
+  "lists": [
+   "Fortune Global 500 2026 #125"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "SAP",
+  "lists": [
+   "Fortune Global 500 2026 #387",
+   "Fortune 500 Europe 2026 #107"
+  ],
+  "country": "Germany",
+  "hqCity": "Walldorf",
+  "sector": "Technology",
+  "status": "watchlisted"
+ },
+ {
+  "name": "SCOR",
+  "lists": [
+   "Fortune 500 Europe 2026 #271"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "SEB Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #276"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "SGAM La Mondiale",
+  "lists": [
+   "Fortune 500 Europe 2026 #229"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "SGS",
+  "lists": [
+   "Fortune 500 Europe 2026 #462"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Baar",
+  "sector": "Business Services",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "SGS",
+  "jobs": 3382
+ },
+ {
+  "name": "SHV Holdings",
+  "lists": [
+   "Fortune 500 Europe 2026 #187"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Utrecht",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "SK",
+  "lists": [
+   "Fortune Global 500 2026 #142"
+  ],
+  "country": "South Korea",
+  "hqCity": "Seoul",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "SK Hynix",
+  "lists": [
+   "Fortune Global 500 2026 #210"
+  ],
+  "country": "South Korea",
+  "hqCity": "Icheon-si, Gyeonggi-do",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "SKF",
+  "lists": [
+   "Fortune 500 Europe 2026 #421"
+  ],
+  "country": "Sweden",
+  "hqCity": "Gothenburg",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "SLB",
+  "lists": [
+   "Fortune Global 500 2026 #460"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "SNCF Group",
+  "lists": [
+   "Fortune Global 500 2026 #327",
+   "Fortune 500 Europe 2026 #87"
+  ],
+  "country": "France",
+  "hqCity": "St. Denis",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "SPIE",
+  "lists": [
+   "Fortune 500 Europe 2026 #363"
+  ],
+  "country": "France",
+  "hqCity": "Cergy-Pontoise",
+  "sector": "Business Services",
+  "status": "unreachable"
+ },
+ {
+  "name": "SSAB",
+  "lists": [
+   "Fortune 500 Europe 2026 #409"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "SSE",
+  "lists": [
+   "Fortune 500 Europe 2026 #315"
+  ],
+  "country": "U.K.",
+  "hqCity": "Perth",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "STMicroelectronics",
+  "lists": [
+   "Fortune 500 Europe 2026 #362"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Geneva",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Saab",
+  "lists": [
+   "Fortune 500 Europe 2026 #471"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sabanci Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #146"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Safran",
+  "lists": [
+   "Fortune Global 500 2026 #461",
+   "Fortune 500 Europe 2026 #128"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Saint-Gobain",
+  "lists": [
+   "Fortune Global 500 2026 #295",
+   "Fortune 500 Europe 2026 #78"
+  ],
+  "country": "France",
+  "hqCity": "Courbevoie",
+  "sector": "Materials",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "SaintGobain",
+  "jobs": 18
+ },
+ {
+  "name": "Saipem",
+  "lists": [
+   "Fortune 500 Europe 2026 #254"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Salesforce",
+  "lists": [
+   "Fortune Global 500 2026 #386"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Francisco",
+  "sector": "Technology",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Salling Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #344"
+  ],
+  "country": "Denmark",
+  "hqCity": "Brabrand",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Salzgitter",
+  "lists": [
+   "Fortune 500 Europe 2026 #398"
+  ],
+  "country": "Germany",
+  "hqCity": "Salzgitter",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sampo Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #339"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Samsung Electronics",
+  "lists": [
+   "Fortune Global 500 2026 #26"
+  ],
+  "country": "South Korea",
+  "hqCity": "Suwon, Gyeonggi-do",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sandoz Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #369"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Basel",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sandvik",
+  "lists": [
+   "Fortune 500 Europe 2026 #350"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sanofi",
+  "lists": [
+   "Fortune Global 500 2026 #279",
+   "Fortune 500 Europe 2026 #74"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Saudi Aramco",
+  "lists": [
+   "Fortune Global 500 2026 #5"
+  ],
+  "country": "Saudi Arabia",
+  "hqCity": "Dhahran",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Savencia",
+  "lists": [
+   "Fortune 500 Europe 2026 #484"
+  ],
+  "country": "France",
+  "hqCity": "Viroflay",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sberbank",
+  "lists": [
+   "Fortune Global 500 2026 #64",
+   "Fortune 500 Europe 2026 #12"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Schaeffler",
+  "lists": [
+   "Fortune 500 Europe 2026 #160"
+  ],
+  "country": "Germany",
+  "hqCity": "Herzogenaurach",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Schindler Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #324"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Ebikon",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Schneider Electric",
+  "lists": [
+   "Fortune Global 500 2026 #348",
+   "Fortune 500 Europe 2026 #94"
+  ],
+  "country": "France",
+  "hqCity": "Rueil-Malmaison",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Seagate Technology",
+  "lists": [
+   "Fortune 500 Europe 2026 #352"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Securitas",
+  "lists": [
+   "Fortune 500 Europe 2026 #287"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Business Services",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Securitas",
+  "jobs": 1188
+ },
+ {
+  "name": "Seven & I Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #205"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Severstal",
+  "lists": [
+   "Fortune 500 Europe 2026 #452"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shaanxi Coal & Chemical Industry",
+  "lists": [
+   "Fortune Global 500 2026 #249"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Xi'an",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shaanxi Yanchang Petroleum (Group)",
+  "lists": [
+   "Fortune Global 500 2026 #393"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Xi'an",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shandong Energy Group",
+  "lists": [
+   "Fortune Global 500 2026 #87"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Jinan",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shandong Gold Group",
+  "lists": [
+   "Fortune Global 500 2026 #428"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Jinan",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shandong Hi-Speed Group",
+  "lists": [
+   "Fortune Global 500 2026 #391"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Jinan",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shandong Weiqiao Pioneering Group",
+  "lists": [
+   "Fortune Global 500 2026 #156"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Binzhou",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shanghai Pharmaceuticals Holding",
+  "lists": [
+   "Fortune Global 500 2026 #411"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shanghai Pudong Development Bank",
+  "lists": [
+   "Fortune Global 500 2026 #349"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shell",
+  "lists": [
+   "Fortune Global 500 2026 #22",
+   "Fortune 500 Europe 2026 #2"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shenghong Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #158"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Suzhou",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shenzhen Investment Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #421"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Shudao Investment Group",
+  "lists": [
+   "Fortune Global 500 2026 #445"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Chengdu",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Siemens",
+  "lists": [
+   "Fortune Global 500 2026 #143",
+   "Fortune 500 Europe 2026 #32"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Industrials",
+  "status": "watchlisted"
+ },
+ {
+  "name": "Siemens Energy",
+  "lists": [
+   "Fortune Global 500 2026 #368",
+   "Fortune 500 Europe 2026 #101"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sika",
+  "lists": [
+   "Fortune 500 Europe 2026 #317"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Baar",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sinomach",
+  "lists": [
+   "Fortune Global 500 2026 #377"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sinopec Group",
+  "lists": [
+   "Fortune Global 500 2026 #12"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sinopharm",
+  "lists": [
+   "Fortune Global 500 2026 #129"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sistema",
+  "lists": [
+   "Fortune 500 Europe 2026 #282"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Skanska",
+  "lists": [
+   "Fortune 500 Europe 2026 #246"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Smurfit Westrock",
+  "lists": [
+   "Fortune 500 Europe 2026 #142"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Materials",
+  "status": "unreachable",
+  "rejected": "teamtailor:smurfitwestrock (board found, identity not verified)"
+ },
+ {
+  "name": "Société Générale",
+  "lists": [
+   "Fortune Global 500 2026 #103",
+   "Fortune 500 Europe 2026 #23"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sodexo",
+  "lists": [
+   "Fortune 500 Europe 2026 #161"
+  ],
+  "country": "France",
+  "hqCity": "Issy-les-Moulineaux",
+  "sector": "Hotels, Restaurants & Leisure",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Sodexo",
+  "jobs": 149
+ },
+ {
+  "name": "SoftBank Group",
+  "lists": [
+   "Fortune Global 500 2026 #300"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sompo Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #462"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sonae",
+  "lists": [
+   "Fortune 500 Europe 2026 #335"
+  ],
+  "country": "Portugal",
+  "hqCity": "Maia",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sony",
+  "lists": [
+   "Fortune Global 500 2026 #141"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sovcombank",
+  "lists": [
+   "Fortune 500 Europe 2026 #405"
+  ],
+  "country": "Russia",
+  "hqCity": "Kostroma",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Spotify Technology",
+  "lists": [
+   "Fortune 500 Europe 2026 #235"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "St. James's Place",
+  "lists": [
+   "Fortune Global 500 2026 #407",
+   "Fortune 500 Europe 2026 #112"
+  ],
+  "country": "U.K.",
+  "hqCity": "Cirencester",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "St1 Nordic",
+  "lists": [
+   "Fortune 500 Europe 2026 #466"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Standard Chartered",
+  "lists": [
+   "Fortune Global 500 2026 #397",
+   "Fortune 500 Europe 2026 #108"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Standard Life",
+  "lists": [
+   "Fortune Global 500 2026 #432",
+   "Fortune 500 Europe 2026 #116"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Starbucks",
+  "lists": [
+   "Fortune Global 500 2026 #446"
+  ],
+  "country": "U.S.",
+  "hqCity": "Seattle",
+  "sector": "Hotels, Restaurants & Leisure",
+  "status": "unreachable"
+ },
+ {
+  "name": "State Bank of India",
+  "lists": [
+   "Fortune Global 500 2026 #162"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "State Farm Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #70"
+  ],
+  "country": "U.S.",
+  "hqCity": "Bloomington",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "State Grid",
+  "lists": [
+   "Fortune Global 500 2026 #3"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "State Power Investment",
+  "lists": [
+   "Fortune Global 500 2026 #271"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Statkraft",
+  "lists": [
+   "Fortune 500 Europe 2026 #483"
+  ],
+  "country": "Norway",
+  "hqCity": "Oslo",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Stellantis",
+  "lists": [
+   "Fortune Global 500 2026 #43",
+   "Fortune 500 Europe 2026 #6"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Hoofddorp",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "StoneX Group",
+  "lists": [
+   "Fortune Global 500 2026 #69"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Stora Enso",
+  "lists": [
+   "Fortune 500 Europe 2026 #388"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Strabag",
+  "lists": [
+   "Fortune 500 Europe 2026 #213"
+  ],
+  "country": "Austria",
+  "hqCity": "Villach",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sumitomo",
+  "lists": [
+   "Fortune Global 500 2026 #324"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sumitomo Electric Industries",
+  "lists": [
+   "Fortune Global 500 2026 #490"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sumitomo Life Insurance",
+  "lists": [
+   "Fortune Global 500 2026 #408"
+  ],
+  "country": "Japan",
+  "hqCity": "Osaka",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Sumitomo Mitsui Financial Group",
+  "lists": [
+   "Fortune Global 500 2026 #190"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Suncor Energy",
+  "lists": [
+   "Fortune Global 500 2026 #472"
+  ],
+  "country": "Canada",
+  "hqCity": "Calgary, Alberta",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Susun Construction Group",
+  "lists": [
+   "Fortune Global 500 2026 #340"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shanghai",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Suzuki Motor",
+  "lists": [
+   "Fortune Global 500 2026 #384"
+  ],
+  "country": "Japan",
+  "hqCity": "Hamamatsu",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Svenska Handelsbanken",
+  "lists": [
+   "Fortune 500 Europe 2026 #300"
+  ],
+  "country": "Sweden",
+  "hqCity": "Stockholm",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Swatch Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #494"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Biel/Bienne",
+  "sector": "Apparel",
+  "status": "unreachable"
+ },
+ {
+  "name": "Swedbank",
+  "lists": [
+   "Fortune 500 Europe 2026 #358"
+  ],
+  "country": "Sweden",
+  "hqCity": "Sundbyberg",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Swiss Life Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #308"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Swiss Re",
+  "lists": [
+   "Fortune Global 500 2026 #360",
+   "Fortune 500 Europe 2026 #98"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Swisscom",
+  "lists": [
+   "Fortune 500 Europe 2026 #241"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Bern",
+  "sector": "Telecommunications",
+  "status": "unreachable",
+  "rejected": "recruitee:swisscom (board found, identity not verified)"
+ },
+ {
+  "name": "Sysco",
+  "lists": [
+   "Fortune Global 500 2026 #159"
+  ],
+  "country": "U.S.",
+  "hqCity": "Houston",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Südzucker",
+  "lists": [
+   "Fortune 500 Europe 2026 #415"
+  ],
+  "country": "Germany",
+  "hqCity": "Mannheim",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "T-Technologies",
+  "lists": [
+   "Fortune 500 Europe 2026 #267"
+  ],
+  "country": "Russia",
+  "hqCity": "Vladivostok",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "TD Synnex",
+  "lists": [
+   "Fortune Global 500 2026 #241"
+  ],
+  "country": "U.S.",
+  "hqCity": "Fremont",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "TE Connectivity",
+  "lists": [
+   "Fortune 500 Europe 2026 #259"
+  ],
+  "country": "Ireland",
+  "hqCity": "Galway",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "TIAA",
+  "lists": [
+   "Fortune Global 500 2026 #312"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "TJX",
+  "lists": [
+   "Fortune Global 500 2026 #251"
+  ],
+  "country": "U.S.",
+  "hqCity": "Framingham",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "TP",
+  "lists": [
+   "Fortune 500 Europe 2026 #365"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Business Services",
+  "status": "unreachable",
+  "rejected": "recruitee:tp (board found, identity not verified)"
+ },
+ {
+  "name": "TUI",
+  "lists": [
+   "Fortune 500 Europe 2026 #159"
+  ],
+  "country": "Germany",
+  "hqCity": "Hanover",
+  "sector": "Hotels, Restaurants & Leisure",
+  "status": "unreachable"
+ },
+ {
+  "name": "Taikang Insurance Group",
+  "lists": [
+   "Fortune Global 500 2026 #297"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Taiwan Semiconductor Manufacturing",
+  "lists": [
+   "Fortune Global 500 2026 #82"
+  ],
+  "country": "Taiwan",
+  "hqCity": "Hsinchu",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Talanx",
+  "lists": [
+   "Fortune Global 500 2026 #269",
+   "Fortune 500 Europe 2026 #70"
+  ],
+  "country": "Germany",
+  "hqCity": "Hanover",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Target",
+  "lists": [
+   "Fortune Global 500 2026 #96"
+  ],
+  "country": "U.S.",
+  "hqCity": "Minneapolis",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tata Motors Passenger Vehicles",
+  "lists": [
+   "Fortune Global 500 2026 #399"
+  ],
+  "country": "India",
+  "hqCity": "Mumbai",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tatneft",
+  "lists": [
+   "Fortune 500 Europe 2026 #209"
+  ],
+  "country": "Russia",
+  "hqCity": "Almetyevsk",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tauron Polska Energia",
+  "lists": [
+   "Fortune 500 Europe 2026 #438"
+  ],
+  "country": "Poland",
+  "hqCity": "Katowice",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Technip Energies",
+  "lists": [
+   "Fortune 500 Europe 2026 #468"
+  ],
+  "country": "France",
+  "hqCity": "Nanterre",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "TechnipFMC",
+  "lists": [
+   "Fortune 500 Europe 2026 #403"
+  ],
+  "country": "U.K.",
+  "hqCity": "Newcastle Upon Tyne",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Telecom Italia",
+  "lists": [
+   "Fortune 500 Europe 2026 #250"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Telefónica",
+  "lists": [
+   "Fortune Global 500 2026 #376",
+   "Fortune 500 Europe 2026 #105"
+  ],
+  "country": "Spain",
+  "hqCity": "Madrid",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Telenor",
+  "lists": [
+   "Fortune 500 Europe 2026 #485"
+  ],
+  "country": "Norway",
+  "hqCity": "Fornebu",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Telia",
+  "lists": [
+   "Fortune 500 Europe 2026 #443"
+  ],
+  "country": "Sweden",
+  "hqCity": "Solna",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tenaris",
+  "lists": [
+   "Fortune 500 Europe 2026 #357"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tencent Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #97"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Shenzhen",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tennet Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #333"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Arnhem",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tera Yatirim Menkul Degerler",
+  "lists": [
+   "Fortune 500 Europe 2026 #389"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ternium",
+  "lists": [
+   "Fortune 500 Europe 2026 #290"
+  ],
+  "country": "Luxembourg",
+  "hqCity": "Luxembourg",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tesco",
+  "lists": [
+   "Fortune Global 500 2026 #105",
+   "Fortune 500 Europe 2026 #24"
+  ],
+  "country": "U.K.",
+  "hqCity": "Welwyn Garden City",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tesla",
+  "lists": [
+   "Fortune Global 500 2026 #116"
+  ],
+  "country": "U.S.",
+  "hqCity": "Austin",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Thales Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #174"
+  ],
+  "country": "France",
+  "hqCity": "Meudon",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "Thermo Fisher Scientific",
+  "lists": [
+   "Fortune Global 500 2026 #356"
+  ],
+  "country": "U.S.",
+  "hqCity": "Waltham",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "ThyssenKrupp",
+  "lists": [
+   "Fortune Global 500 2026 #455",
+   "Fortune 500 Europe 2026 #126"
+  ],
+  "country": "Germany",
+  "hqCity": "Essen",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Thüga Holding",
+  "lists": [
+   "Fortune 500 Europe 2026 #469"
+  ],
+  "country": "Germany",
+  "hqCity": "Munich",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tofaş",
+  "lists": [
+   "Fortune 500 Europe 2026 #470"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tokio Marine Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #261"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tokyo Electric Power",
+  "lists": [
+   "Fortune Global 500 2026 #380"
+  ],
+  "country": "Japan",
+  "hqCity": "Tokyo",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "TongLing Nonferrous Metals Group",
+  "lists": [
+   "Fortune Global 500 2026 #436"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Tongling",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tongwei Group",
+  "lists": [
+   "Fortune Global 500 2026 #464"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Chengdu",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Toronto-Dominion Bank",
+  "lists": [
+   "Fortune Global 500 2026 #140"
+  ],
+  "country": "Canada",
+  "hqCity": "Toronto, Ontario",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "TotalEnergies",
+  "lists": [
+   "Fortune Global 500 2026 #40",
+   "Fortune 500 Europe 2026 #5"
+  ],
+  "country": "France",
+  "hqCity": "Courbevoie",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Toyota Motor",
+  "lists": [
+   "Fortune Global 500 2026 #14"
+  ],
+  "country": "Japan",
+  "hqCity": "Toyota",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Toyota Tsusho",
+  "lists": [
+   "Fortune Global 500 2026 #175"
+  ],
+  "country": "Japan",
+  "hqCity": "Nagoya",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Trafigura Group",
+  "lists": [
+   "Fortune Global 500 2026 #25"
+  ],
+  "country": "Singapore",
+  "hqCity": "Singapore",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Trane Technologies",
+  "lists": [
+   "Fortune 500 Europe 2026 #210"
+  ],
+  "country": "Ireland",
+  "hqCity": "Dublin",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Transneft",
+  "lists": [
+   "Fortune 500 Europe 2026 #263"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Transport for London",
+  "lists": [
+   "Fortune 500 Europe 2026 #408"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Travelers",
+  "lists": [
+   "Fortune Global 500 2026 #321"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tsingshan Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #254"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Wenzhou",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Turkish Airlines",
+  "lists": [
+   "Fortune 500 Europe 2026 #179"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Tyson Foods",
+  "lists": [
+   "Fortune Global 500 2026 #283"
+  ],
+  "country": "U.S.",
+  "hqCity": "Springdale",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "U.S. Bancorp",
+  "lists": [
+   "Fortune Global 500 2026 #373"
+  ],
+  "country": "U.S.",
+  "hqCity": "Minneapolis",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "U.S. Postal Service",
+  "lists": [
+   "Fortune Global 500 2026 #163"
+  ],
+  "country": "U.S.",
+  "hqCity": "Washington, D.C.",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "UBS Group",
+  "lists": [
+   "Fortune Global 500 2026 #172",
+   "Fortune 500 Europe 2026 #41"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "UCB",
+  "lists": [
+   "Fortune 500 Europe 2026 #440"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "UPM-Kymmene",
+  "lists": [
+   "Fortune 500 Europe 2026 #377"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "UPS",
+  "lists": [
+   "Fortune Global 500 2026 #133"
+  ],
+  "country": "U.S.",
+  "hqCity": "Atlanta",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "US Foods Holding",
+  "lists": [
+   "Fortune Global 500 2026 #412"
+  ],
+  "country": "U.S.",
+  "hqCity": "Rosemont",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Uber Technologies",
+  "lists": [
+   "Fortune Global 500 2026 #296"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Francisco",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Umicore",
+  "lists": [
+   "Fortune 500 Europe 2026 #204"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "UniCredit Group",
+  "lists": [
+   "Fortune Global 500 2026 #353",
+   "Fortune 500 Europe 2026 #96"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Unilever",
+  "lists": [
+   "Fortune Global 500 2026 #222",
+   "Fortune 500 Europe 2026 #58"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Household Products",
+  "status": "unreachable"
+ },
+ {
+  "name": "Uniper",
+  "lists": [
+   "Fortune Global 500 2026 #209",
+   "Fortune 500 Europe 2026 #55"
+  ],
+  "country": "Germany",
+  "hqCity": "Düsseldorf",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Unipol",
+  "lists": [
+   "Fortune 500 Europe 2026 #345"
+  ],
+  "country": "Italy",
+  "hqCity": "Bologna",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Uniqa Insurance Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #447"
+  ],
+  "country": "Austria",
+  "hqCity": "Vienna",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "United Aircraft",
+  "lists": [
+   "Fortune 500 Europe 2026 #430"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Aerospace & Defense",
+  "status": "unreachable"
+ },
+ {
+  "name": "United Airlines Holdings",
+  "lists": [
+   "Fortune Global 500 2026 #259"
+  ],
+  "country": "U.S.",
+  "hqCity": "Chicago",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "United Services Automobile Assn.",
+  "lists": [
+   "Fortune Global 500 2026 #301"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Antonio",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "UnitedHealth Group",
+  "lists": [
+   "Fortune Global 500 2026 #4"
+  ],
+  "country": "U.S.",
+  "hqCity": "Eden Prairie",
+  "sector": "Health Care",
+  "status": "unreachable"
+ },
+ {
+  "name": "Universal Music Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #311"
+  ],
+  "country": "Netherlands",
+  "hqCity": "Hilversum",
+  "sector": "Media",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "UniversalMusicGroup",
+  "jobs": 1
+ },
+ {
+  "name": "Unédic",
+  "lists": [
+   "Fortune 500 Europe 2026 #79"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "VTB Bank",
+  "lists": [
+   "Fortune Global 500 2026 #199",
+   "Fortune 500 Europe 2026 #50"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "VakıfBank",
+  "lists": [
+   "Fortune 500 Europe 2026 #143"
+  ],
+  "country": "Turkey",
+  "hqCity": "Istanbul",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vale",
+  "lists": [
+   "Fortune Global 500 2026 #424"
+  ],
+  "country": "Brazil",
+  "hqCity": "Rio de Janeiro",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Valeo",
+  "lists": [
+   "Fortune 500 Europe 2026 #188"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Valero Energy",
+  "lists": [
+   "Fortune Global 500 2026 #88"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Antonio",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vattenfall",
+  "lists": [
+   "Fortune 500 Europe 2026 #181"
+  ],
+  "country": "Sweden",
+  "hqCity": "Solna",
+  "sector": "Energy",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Vattenfall",
+  "jobs": 189
+ },
+ {
+  "name": "Veolia Environnement",
+  "lists": [
+   "Fortune Global 500 2026 #315",
+   "Fortune 500 Europe 2026 #83"
+  ],
+  "country": "France",
+  "hqCity": "Aubervilliers",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Verbund",
+  "lists": [
+   "Fortune 500 Europe 2026 #432"
+  ],
+  "country": "Austria",
+  "hqCity": "Vienna",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Verizon Communications",
+  "lists": [
+   "Fortune Global 500 2026 #60"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vestas Wind Systems",
+  "lists": [
+   "Fortune 500 Europe 2026 #212"
+  ],
+  "country": "Denmark",
+  "hqCity": "Aarhus",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vibra Energia",
+  "lists": [
+   "Fortune Global 500 2026 #492"
+  ],
+  "country": "Brazil",
+  "hqCity": "Rio de Janeiro",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vienna Insurance Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #292"
+  ],
+  "country": "Austria",
+  "hqCity": "Vienna",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vinci",
+  "lists": [
+   "Fortune Global 500 2026 #149",
+   "Fortune 500 Europe 2026 #36"
+  ],
+  "country": "France",
+  "hqCity": "Nanterre",
+  "sector": "Engineering & Construction",
+  "status": "unreachable",
+  "rejected": "ashby:vinci (board found, identity not verified)"
+ },
+ {
+  "name": "Viohalco",
+  "lists": [
+   "Fortune 500 Europe 2026 #467"
+  ],
+  "country": "Belgium",
+  "hqCity": "Brussels",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Visa",
+  "lists": [
+   "Fortune Global 500 2026 #403"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Francisco",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Vodafone Group",
+  "lists": [
+   "Fortune Global 500 2026 #331",
+   "Fortune 500 Europe 2026 #88"
+  ],
+  "country": "U.K.",
+  "hqCity": "Newbury",
+  "sector": "Telecommunications",
+  "status": "unreachable"
+ },
+ {
+  "name": "Voestalpine",
+  "lists": [
+   "Fortune 500 Europe 2026 #256"
+  ],
+  "country": "Austria",
+  "hqCity": "Linz",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Volkswagen",
+  "lists": [
+   "Fortune Global 500 2026 #13",
+   "Fortune 500 Europe 2026 #1"
+  ],
+  "country": "Germany",
+  "hqCity": "Wolfsburg",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Volvo Group",
+  "lists": [
+   "Fortune Global 500 2026 #322",
+   "Fortune 500 Europe 2026 #85"
+  ],
+  "country": "Sweden",
+  "hqCity": "Gothenburg",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "WPP",
+  "lists": [
+   "Fortune 500 Europe 2026 #248"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Business Services",
+  "status": "resolvable",
+  "ats": "greenhouse",
+  "token": "wpp",
+  "jobs": 187
+ },
+ {
+  "name": "WT Microelectronics",
+  "lists": [
+   "Fortune Global 500 2026 #431"
+  ],
+  "country": "Taiwan",
+  "hqCity": "New Taipei City",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Walmart",
+  "lists": [
+   "Fortune Global 500 2026 #2"
+  ],
+  "country": "U.S.",
+  "hqCity": "Bentonville",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Walt Disney",
+  "lists": [
+   "Fortune Global 500 2026 #117"
+  ],
+  "country": "U.S.",
+  "hqCity": "Burbank",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "Warner Bros. Discovery",
+  "lists": [
+   "Fortune Global 500 2026 #442"
+  ],
+  "country": "U.S.",
+  "hqCity": "New York",
+  "sector": "Media",
+  "status": "unreachable"
+ },
+ {
+  "name": "Webuild",
+  "lists": [
+   "Fortune 500 Europe 2026 #296"
+  ],
+  "country": "Italy",
+  "hqCity": "Milan",
+  "sector": "Engineering & Construction",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wells Fargo",
+  "lists": [
+   "Fortune Global 500 2026 #80"
+  ],
+  "country": "U.S.",
+  "hqCity": "San Francisco",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wendel",
+  "lists": [
+   "Fortune 500 Europe 2026 #420"
+  ],
+  "country": "France",
+  "hqCity": "Paris",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Westpac Banking",
+  "lists": [
+   "Fortune Global 500 2026 #440"
+  ],
+  "country": "Australia",
+  "hqCity": "Sydney",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Willis Towers Watson",
+  "lists": [
+   "Fortune 500 Europe 2026 #411"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wilmar International",
+  "lists": [
+   "Fortune Global 500 2026 #195"
+  ],
+  "country": "Singapore",
+  "hqCity": "Singapore",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wistron",
+  "lists": [
+   "Fortune Global 500 2026 #198"
+  ],
+  "country": "Taiwan",
+  "hqCity": "Taipei",
+  "sector": "Technology",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wittington Investments",
+  "lists": [
+   "Fortune 500 Europe 2026 #168"
+  ],
+  "country": "U.K.",
+  "hqCity": "London",
+  "sector": "Food, Beverages & Tobacco",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wm. Morrison Supermarkets",
+  "lists": [
+   "Fortune 500 Europe 2026 #219"
+  ],
+  "country": "U.K.",
+  "hqCity": "Bradford",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "Woolworths Group",
+  "lists": [
+   "Fortune Global 500 2026 #354"
+  ],
+  "country": "Australia",
+  "hqCity": "Bella Vista",
+  "sector": "Food & Drug Stores",
+  "status": "unreachable"
+ },
+ {
+  "name": "World Kinect",
+  "lists": [
+   "Fortune Global 500 2026 #452"
+  ],
+  "country": "U.S.",
+  "hqCity": "Miami",
+  "sector": "Energy",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wuchan Zhongda Group",
+  "lists": [
+   "Fortune Global 500 2026 #154"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Wärtsilä",
+  "lists": [
+   "Fortune 500 Europe 2026 #479"
+  ],
+  "country": "Finland",
+  "hqCity": "Helsinki",
+  "sector": "Industrials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Würth Group",
+  "lists": [
+   "Fortune 500 Europe 2026 #191"
+  ],
+  "country": "Germany",
+  "hqCity": "Künzelsau",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "X5 Group",
+  "lists": [
+   "Fortune Global 500 2026 #275",
+   "Fortune 500 Europe 2026 #73"
+  ],
+  "country": "Russia",
+  "hqCity": "Moscow",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "XMXYG",
+  "lists": [
+   "Fortune Global 500 2026 #227"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Xiamen",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Xiamen C&D",
+  "lists": [
+   "Fortune Global 500 2026 #112"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Xiamen",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Xiamen ITG Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #252"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Xiamen",
+  "sector": "Wholesalers",
+  "status": "unreachable"
+ },
+ {
+  "name": "Xiaomi",
+  "lists": [
+   "Fortune Global 500 2026 #232"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Beijing",
+  "sector": "Technology",
+  "status": "resolvable",
+  "ats": "smartrecruiters",
+  "token": "Xiaomi",
+  "jobs": 1
+ },
+ {
+  "name": "Yara International",
+  "lists": [
+   "Fortune 500 Europe 2026 #288"
+  ],
+  "country": "Norway",
+  "hqCity": "Oslo",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "ZF Friedrichshafen",
+  "lists": [
+   "Fortune Global 500 2026 #364",
+   "Fortune 500 Europe 2026 #99"
+  ],
+  "country": "Germany",
+  "hqCity": "Friedrichshafen",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zalando",
+  "lists": [
+   "Fortune 500 Europe 2026 #313"
+  ],
+  "country": "Germany",
+  "hqCity": "Berlin",
+  "sector": "Retailing",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zhejiang Communications Investment Group",
+  "lists": [
+   "Fortune Global 500 2026 #309"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Transportation",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zhejiang Geely Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #138"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Motor Vehicles & Parts",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zhejiang Hengyi Group",
+  "lists": [
+   "Fortune Global 500 2026 #201"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zhejiang Rongsheng Holding Group",
+  "lists": [
+   "Fortune Global 500 2026 #115"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Hangzhou",
+  "sector": "Chemicals",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zijin Mining Group",
+  "lists": [
+   "Fortune Global 500 2026 #325"
+  ],
+  "country": "Mainland China",
+  "hqCity": "Longyan",
+  "sector": "Materials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Zurich Insurance Group",
+  "lists": [
+   "Fortune Global 500 2026 #202",
+   "Fortune 500 Europe 2026 #52"
+  ],
+  "country": "Switzerland",
+  "hqCity": "Zurich",
+  "sector": "Financials",
+  "status": "unreachable"
+ },
+ {
+  "name": "Ørsted",
+  "lists": [
+   "Fortune 500 Europe 2026 #372"
+  ],
+  "country": "Denmark",
+  "hqCity": "Fredericia",
+  "sector": "Energy",
+  "status": "unreachable"
+ }
+]
