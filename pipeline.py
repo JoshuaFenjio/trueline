@@ -18,6 +18,7 @@
 
 import os
 import re
+import html as _html_mod
 import unicodedata
 import html
 import json
@@ -1017,8 +1018,14 @@ def _strip_html(html: Optional[str]) -> str:
     if not html:
         return ""
     text = re.sub(r"<[^>]+>", " ", html)
-    text = (text.replace("&amp;", "&").replace("&nbsp;", " ")
-                .replace("&lt;", "<").replace("&gt;", ">").replace("&#39;", "'"))
+    # Decode EVERY entity, not a hand-picked few. Greenhouse double-encodes its
+    # content, so after the &lt;/&gt; pass a pay range still reads
+    # "£325,000 &mdash; £390,000"; the old 5-entity list left "&mdash;" as text,
+    # the range regex couldn't see a dash, and only the LOWER bound was stored
+    # (every Anthropic London range collapsed to its minimum). Unescape twice
+    # for double-encoded input; a plain string is unchanged by either pass.
+    text = _html_mod.unescape(_html_mod.unescape(text))
+    text = text.replace("\xa0", " ")
     return re.sub(r"\s+", " ", text).strip()
 
 
