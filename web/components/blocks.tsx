@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ReactNode } from "react";
 import { Flag } from "@/components/Flag";
+import { CompanyLogo } from "@/components/CompanyLogo";
 import { JsonLd } from "@/components/Seo";
 import { breadcrumbLd } from "@/lib/seo";
 import { eur, eurK } from "@/lib/format";
@@ -197,7 +198,9 @@ export function RankTable({ rows, valueHead = "Median base", bars = true }: { ro
             <div className="relative flex h-10 items-center px-1">
               <span className="tnum w-8 shrink-0 text-right text-sm text-ink-faint">{i + 1}</span>
               {r.flagCountry !== undefined && <span className="ml-3 shrink-0"><Flag country={r.flagCountry} /></span>}
-              <span className={`${r.flagCountry !== undefined ? "ml-2" : "ml-4"} min-w-0 flex-[1_1_6rem] truncate`}>
+              {/* Company rows (they link to a company page) carry the logo. */}
+              {r.flagCountry === undefined && r.href?.startsWith("/companies/") && <span className="ml-3 shrink-0"><CompanyLogo name={r.label} size={20} rounded="rounded" /></span>}
+              <span className={`${r.flagCountry !== undefined || r.href?.startsWith("/companies/") ? "ml-2" : "ml-4"} min-w-0 flex-[1_1_6rem] truncate`}>
                 <span className="text-ink">{r.label}</span>
                 {r.sub && <span className="tnum ml-2 text-xs text-ink-faint">{r.sub}</span>}
               </span>

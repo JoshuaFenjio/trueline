@@ -1,34 +1,21 @@
 "use client";
 import { useState } from "react";
-import { companyMeta, logoDomain } from "@/lib/companyMeta";
+import { companyMeta } from "@/lib/companyMeta";
+import { slugify } from "@/lib/format";
 
-// Company logo with a resolution CHAIN: manual override (meta.logo — full URL or
-// local /logos/*) → DuckDuckGo icon (token-free) → Google favicon by domain →
-// letter-mark. Each source that errors advances to the next, so a domain DDG
-// happens to miss still resolves via Google before falling back.
-//
-// The domain itself comes from logoDomain(): the curated companyMeta website
-// first, then the machine-resolved map in lib/companyDomains, which covers
-// every scraped company we could verify (own-domain posting evidence, or a
-// name match confirmed against the site's own homepage title). A company we
-// could not verify stays a letter-mark — a wrong logo is worse than none.
+// Company logo: manual override (meta.logo — local /logos/*), else the
+// company's own-domain icon via /logo/<slug> (verified to load in a browser by
+// logo_sweep_v3.py + logo_verify_browser.mjs; 404 when we have none), else a
+// letter-mark. No third-party favicon service and no guessed domain: a wrong
+// logo is worse than none.
 export function CompanyLogo({
-  name, size = 32, rounded = "rounded-md", className = "", domain: domainProp,
-}: { name: string; size?: number; rounded?: string; className?: string; domain?: string }) {
+  name, size = 32, rounded = "rounded-md", className = "",
+}: { name: string; size?: number; rounded?: string; className?: string }) {
   const meta = companyMeta(name);
-  // logoDomain() adds the machine-resolved domains (lib/companyDomains) on top
-  // of the curated websites — good enough to fetch an icon from, never shown
-  // as a company fact.
-  const domain = domainProp || logoDomain(name);
   const [step, setStep] = useState(0);
-
   const sources: string[] = [];
   if (meta.logo) sources.push(meta.logo);
-  if (domain) {
-    sources.push(`https://icons.duckduckgo.com/ip3/${domain}.ico`);
-    sources.push(`https://www.google.com/s2/favicons?domain=${domain}&sz=64`);
-  }
-
+  sources.push(`/logo/${slugify(name)}`);
   const box = `flex shrink-0 items-center justify-center overflow-hidden ${rounded} ${className}`;
   const style = { width: size, height: size } as const;
 

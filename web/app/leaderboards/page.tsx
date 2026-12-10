@@ -7,6 +7,7 @@ import {
 import { SectionHeader, RankTable, toPayVMs, Chip, Breadcrumbs, PillButton } from "@/components/blocks";
 import { JsonLd } from "@/components/Seo";
 import { RowFilter } from "@/components/RowFilter";
+import { CompanyLogo } from "@/components/CompanyLogo";
 import { itemListLd } from "@/lib/seo";
 import { PayIndexTable, IndexRow } from "@/components/PayIndex";
 import { TopCities } from "@/components/TopCities";
@@ -193,6 +194,7 @@ export default async function Leaderboards({
               const inner = (
                 <div className="flex h-12 items-center gap-3 px-4">
                   <span className="tnum w-6 text-right text-sm text-ink-faint">{i + 1}</span>
+                  <CompanyLogo name={d.company} size={20} rounded="rounded" />
                   <span className="min-w-0 flex-1 truncate">{d.company} <span className="tnum ml-1 text-[11px] text-ink-faint">{d.shown} of {d.of} ads show pay</span></span>
                   <span className="mx-4 hidden w-40 sm:block"><span className="rank-track block"><span className="rank-fill" style={{ width: `${d.pct}%`, background: transparencyTone(d.pct) }} /></span></span>
                   <span className="tnum w-16 text-right font-semibold" style={{ color: transparencyTone(d.pct) }}>{pct(d.pct)}</span>

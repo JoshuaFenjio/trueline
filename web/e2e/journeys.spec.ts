@@ -219,3 +219,19 @@ test("Leaderboards: every table can be filtered", async ({ page }) => {
   await expect(page.locator("#countries li:visible")).toContainText("Germany");
   await expectNoSidewaysScroll(page);
 });
+
+test("Logos: verified company logos load and show on leaderboard rows", async ({ page }) => {
+  const r = await page.request.get("/logo/wise", { maxRedirects: 0 });
+  expect(r.status(), "/logo/wise redirects to the verified icon").toBe(302);
+  const miss = await page.request.get("/logo/no-such-company-xyz", { maxRedirects: 0 });
+  expect(miss.status(), "unknown company -> letter-mark, never a failing request").toBe(200);
+  expect(miss.headers()["x-logo"]).toBe("letter-mark");
+  await open(page, "/leaderboards");
+  const logos = page.locator('#overall img[src^="/logo/"]');
+  expect(await logos.count()).toBeGreaterThan(5);
+  // At least most of them actually rendered (letter-marks replace the rest).
+  await page.locator("#overall").scrollIntoViewIfNeeded();
+  await page.waitForTimeout(1500);
+  const rendered = await logos.evaluateAll((imgs) => imgs.filter((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth > 0).length);
+  expect(rendered).toBeGreaterThan(3);
+});
