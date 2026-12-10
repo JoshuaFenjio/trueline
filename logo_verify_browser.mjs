@@ -23,6 +23,12 @@ const domains = [...new Set(Object.values(plan).map(([d]) => d))];
 const result = {};
 let done = 0;
 
+// Render tests run on a NEUTRAL page (about:blank), as our site embeds icons:
+// testing from the company's own homepage let "Cross-Origin-Resource-Policy:
+// same-origin" icons pass and then fail on SalaryRadar.
+const neutral = await ctx.newPage();
+await neutral.goto("about:blank");
+
 async function verify(domain) {
   const page = await ctx.newPage();
   try {
@@ -43,7 +49,7 @@ async function verify(domain) {
       // declared icons may live on its CDN because its own homepage names them.
       if (!declared && reg(new URL(u).hostname) !== domain) continue;
       // Cross-origin render test from a neutral page, as the site will use it.
-      const ok = await page.evaluate((src) => new Promise((res) => {
+      const ok = await neutral.evaluate((src) => new Promise((res) => {
         const img = new Image(); const t = setTimeout(() => res(false), 10000);
         img.onload = () => { clearTimeout(t); res(img.naturalWidth > 0 && img.naturalHeight > 0); };
         img.onerror = () => { clearTimeout(t); res(false); };

@@ -51,6 +51,15 @@ jobs:
           cache-dependency-path: web/package-lock.json
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      # The run starts the moment Vercel reports the deploy; the first requests
+      # then hit cold serverless instances (and a cold data cache). Warm the
+      # key routes once so a journey isn't the first visitor.
+      - name: Warm up the deployment
+        run: |
+          for p in / /roles /roles/software-engineer /roles/product-manager/director \
+                   "/search?q=senior%20software%20engineer" /leaderboards /locations /companies/wise /logo/wise; do
+            curl -s -o /dev/null -m 120 -w "%{http_code} %{time_total}s $p\n" "$BASE_URL$p" || true
+          done
       - name: Run visitor journeys (375px + 1440px)
         id: run
         run: npx playwright test || echo "failed=1" >> "$GITHUB_OUTPUT"
