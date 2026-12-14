@@ -151,7 +151,24 @@ export default async function RolePage({ params }: { params: { role: string } })
             })} />
           )}
 
-          {/* Latest live ads for this family — near the top, because "what is
+          {/* EMEA pay map, scoped to this family. Clicking a country opens the
+              role x country view in place (facts first, then that market's
+              latest ads, then the map) instead of dropping the role by
+              navigating to the generic country page. */}
+          <section className="mt-8" data-pay-by-country>
+            <SectionHeader kicker="Across Europe" title={`${label} pay by country`} sub="Median advertised base per market for this role family, from ads posted in the last 12 months." />
+            <div className="mt-5">
+              <RolePayMap
+                data={payMap}
+                role={role}
+                label={label}
+                postingsByCountry={byCountry}
+                postingsHref={`/roles/${slugify(role)}/postings`}
+              />
+            </div>
+          </section>
+
+          {/* Latest live ads for this family — right under pay by country, because "what is
               actually open right now" is the first question a benchmark raises.
               Server-renders newest-first; the sort toggle is client-side over
               the rows already in the HTML. */}
@@ -225,22 +242,6 @@ export default async function RolePage({ params }: { params: { role: string } })
             </div>
           </section>
 
-          {/* EMEA pay map, scoped to this family. Clicking a country opens the
-              role x country view in place (facts first, then that market's
-              latest ads, then the map) instead of dropping the role by
-              navigating to the generic country page. */}
-          <section className="mt-10">
-            <SectionHeader kicker="Across Europe" title={`${label} pay by country`} sub="Median advertised base per market for this role family, from ads posted in the last 12 months." />
-            <div className="mt-5">
-              <RolePayMap
-                data={payMap}
-                role={role}
-                label={label}
-                postingsByCountry={byCountry}
-                postingsHref={`/roles/${slugify(role)}/postings`}
-              />
-            </div>
-          </section>
 
           {/* Job-demand insight — only when a real trend computes */}
           {showDemand && (

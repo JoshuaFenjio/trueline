@@ -121,6 +121,16 @@ test("Company page: a watchlist name (Uber) is honest, not a 404", async ({ page
   await expect(page.locator("h1")).toContainText("Uber");
 });
 
+test("Role page: pay by country sits under the salary range, above latest postings", async ({ page }) => {
+  await open(page, "/roles/software-engineer");
+  const y = async (loc: ReturnType<typeof page.locator>) => (await loc.first().boundingBox())!.y;
+  const range = await y(page.locator("[data-percentiles]"));
+  const map = await y(page.locator("[data-pay-by-country]"));
+  const latest = await y(page.getByText(/^Latest .* postings$/));
+  expect(range).toBeLessThan(map);
+  expect(map).toBeLessThan(latest);
+});
+
 test("Compare Wise vs Monzo", async ({ page }) => {
   await open(page, "/compare?companies=wise,monzo");
   await expect(page.getByText("Wise").first()).toBeVisible();
