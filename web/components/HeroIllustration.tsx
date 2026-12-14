@@ -55,7 +55,7 @@ export function HeroIllustration({ comp }: { comp: HomeComposition }) {
     cards.push(
       <Card key="role" label="Most in-demand role family" href={`/roles/${r.slug}`}>
         <div className="text-[15px] font-semibold leading-tight">{r.name}</div>
-        <div className="tnum mt-1 text-[10px] text-ink-faint">{r.activeN.toLocaleString()} live job ads tracked</div>
+        <div className="tnum mt-1 text-[10px] text-ink-faint">{r.activeN.toLocaleString()} job ads tracked over the last 12 months</div>
       </Card>
     );
   }

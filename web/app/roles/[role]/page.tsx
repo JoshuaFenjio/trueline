@@ -31,17 +31,17 @@ export async function generateMetadata({ params }: { params: { role: string } })
   const label = familyLabel(role);
   const plural = isGroupFamily(role) ? `${label} roles` : `${label}s`;
   const sp = hub.overall.spread;
-  const med = sp ? eur(sp.median) : "live data";
+  const med = sp ? eur(sp.median) : "12 months of job ads";
   const name = role === "Other" ? "Other Roles" : label;
   const y = currentYear();
-  const title = sp ? `${name} Salary in Europe ${y}: ${eurExact(sp.median)} median` : `${name} Salary in Europe ${y}: live job ads`;
+  const title = sp ? `${name} Salary in Europe ${y}: ${eurExact(sp.median)} median` : `${name} Salary in Europe ${y}: job ads from the last 12 months`;
   return {
     title,
     alternates: { canonical: `/roles/${params.role}` },
     robots: robotsFor(!!sp),
     description: sp
-      ? `Median advertised base salary for ${plural} across Europe: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By level, country, city and company.`
-      : `${plural} across Europe: ${hub.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
+      ? `Median advertised base salary for ${plural} across Europe: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By level, country, city and company.`
+      : `${plural} across Europe: ${hub.trackedN.toLocaleString("en-IE")} job ads tracked over the last 12 months, not yet 8 salaried ads to publish a median.`,
     openGraph: {
       title,
       images: [`/og?kicker=${encodeURIComponent(label + " · Europe")}&title=${encodeURIComponent(label + " salaries")}&value=${encodeURIComponent(hub.overall.spread ? "Median " + med : "Live from job boards")}`],
@@ -103,7 +103,7 @@ export default async function RolePage({ params }: { params: { role: string } })
     board,
     leader: hub.topCountries[0] ? { kind: "country", name: hub.topCountries[0].label, median: hub.topCountries[0].value } : null,
   }) : [];
-  const pctCaption = rs ? `Annual advertised base salary percentiles for ${plural} across Europe, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
+  const pctCaption = rs ? `Annual advertised base salary percentiles for ${plural} across Europe, from ${rs.n} salaried job ads posted in the last 12 months tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
 
   return (
     <div className="pb-4">
@@ -121,6 +121,7 @@ export default async function RolePage({ params }: { params: { role: string } })
             <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>{familyCategory(role)}</span>
             <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>Europe</span>
             <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>Advertised base</span>
+            <span className="rounded-full border px-3 py-1 text-[12px] text-ink-muted" style={{ background: "var(--surface-1)" }}>Ads from the last 12 months</span>
           </div>
         </div>
         <div className="flex items-center gap-2">
@@ -136,9 +137,9 @@ export default async function RolePage({ params }: { params: { role: string } })
         <>
           {/* Stat cards */}
           <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(sp.median)} sub={`from ${hub.overall.n} salaried job ads`} />
+            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(sp.median)} sub={`from ${hub.overall.n} salaried ads posted in the last 12 months`} />
             <StatCard icon={<Icon.scale size={15} />} label="Middle 50% of ads" value={`${eurK(sp.p25)}–${eurK(sp.p75)}`} sub="25th to 75th percentile" />
-            <StatCard icon={<Icon.briefcase size={15} />} label="Live job ads tracked" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
+            <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
             <StatCard icon={<Icon.refresh size={15} />} label="Data last refreshed" value={<span className="text-xl">{timeAgo(refreshed)}</span>} sub="Re-scraped 6-hourly" />
           </section>
 
@@ -162,7 +163,7 @@ export default async function RolePage({ params }: { params: { role: string } })
                   <span className="text-[15px] font-semibold">Latest {label} postings</span>
                 </div>
                 <Link href={`/roles/${slugify(role)}/postings`} className="arrow-link inline-flex items-center gap-1 text-xs">
-                  <span>All {hub.trackedN.toLocaleString()} live ads</span><span className="arw">→</span>
+                  <span>All {hub.liveN.toLocaleString()} live ads</span><span className="arw">→</span>
                 </Link>
               </div>
               <p className="mt-1.5 text-[12px] text-ink-faint">
@@ -229,7 +230,7 @@ export default async function RolePage({ params }: { params: { role: string } })
               latest ads, then the map) instead of dropping the role by
               navigating to the generic country page. */}
           <section className="mt-10">
-            <SectionHeader kicker="Across Europe" title={`${label} pay by country`} sub="Median advertised base per market for this role family, from live job ads." />
+            <SectionHeader kicker="Across Europe" title={`${label} pay by country`} sub="Median advertised base per market for this role family, from ads posted in the last 12 months." />
             <div className="mt-5">
               <RolePayMap
                 data={payMap}
@@ -315,7 +316,7 @@ export default async function RolePage({ params }: { params: { role: string } })
         </div>
         <div className="card flex flex-col">
           <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.doc size={15} /></span><span className="text-[15px] font-semibold">How we calculate</span></div>
-          <p className="mt-3 text-[14px] leading-relaxed text-ink-muted">Every figure is the median of advertised base salaries from live job postings, gated at 8 postings, currency-normalised, city-anchored. No guessed bonus or equity.</p>
+          <p className="mt-3 text-[14px] leading-relaxed text-ink-muted">Every figure is the median of advertised base salaries from job ads posted in the last 12 months, gated at 8 postings, currency-normalised, city-anchored. No guessed bonus or equity.</p>
           <div className="mt-auto pt-6"><PillButton href="/methodology">Read the methodology</PillButton></div>
         </div>
       </section>

@@ -23,6 +23,11 @@ const SECTIONS = [
     body: "Every figure is scraped from public job postings on companies’ own applicant tracking systems: Greenhouse, Lever, Ashby, SmartRecruiters, Recruitee and Teamtailor. We read the salary a company published itself. Where a posting exposes structured pay fields we use those; otherwise we parse the range conservatively from the job description and drop anything ambiguous.",
   },
   {
+    id: "window",
+    title: "The last 12 months, open and closed",
+    body: "Every median, sample gate, ranking, map and count is built from all ads we first saw in the last 12 months, whether still open or since filled. A role that was advertised in March and closed in May still tells you what that job paid. When an employer reposts the same job (same company, same title once punctuation and gender markers are stripped, same location, same advertised band), we count it once. ‘Latest postings’ lists are the exception: they only show ads that are open right now.",
+  },
+  {
     id: "base-not-tc",
     title: "Base salary, not total comp",
     body: "We report advertised base salary only. Bonuses, equity and benefits vary too much to compare honestly from a job ad, so we leave them out rather than guess. A base figure you can trust beats a total-comp number we invented.",
@@ -35,7 +40,7 @@ const SECTIONS = [
   {
     id: "sample-gates",
     title: "Sample gates: when we stay quiet",
-    body: "We never show a median from a handful of postings. A role-and-city query needs at least 8 recent salaried postings before we publish a number. Per-company medians need 3, per-city breakdowns need 5. Below the gate we say ‘not enough data yet’ instead of inventing a figure.",
+    body: "We never show a median from a handful of postings. A role-and-city query needs at least 8 salaried postings from the last 12 months before we publish a number. Per-company medians need 3, per-city breakdowns need 5. Below the gate we say ‘not enough data yet’ instead of inventing a figure.",
   },
   {
     id: "advertised-vs-offered",
@@ -64,7 +69,7 @@ async function datasetFacts() {
     refreshed, updated: monthYear(refreshed),
   };
   const description =
-    `SalaryRadar's live salary dataset: ${f.postings.toLocaleString("en-IE")} live job ads from ${f.companies.toLocaleString("en-IE")} employers across Europe, of which ${f.disclosed.toLocaleString("en-IE")} disclose pay and ${f.salaried.toLocaleString("en-IE")} carry an annual base salary usable for a median. ` +
+    `SalaryRadar's salary dataset: ${f.postings.toLocaleString("en-IE")} job ads posted in the last 12 months from ${f.companies.toLocaleString("en-IE")} employers across Europe, of which ${f.disclosed.toLocaleString("en-IE")} disclose pay and ${f.salaried.toLocaleString("en-IE")} carry an annual base salary usable for a median. ` +
     `Medians are published for ${f.roles} role families, ${f.countries} countries and ${f.cities} cities, each only once it has at least 8 salaried ads${f.updated ? `. Updated ${f.updated}` : ""}.`;
   return { ...f, description };
 }
@@ -104,7 +109,7 @@ export default async function MethodologyPage() {
           <p className="mt-2.5 leading-relaxed text-ink-muted">{ds.description}</p>
           <dl className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-4">
             {([
-              ["Live job ads", ds.postings], ["Disclose pay", ds.disclosed], ["Usable salaries", ds.salaried], ["Employers", ds.companies],
+              ["Job ads (12 months)", ds.postings], ["Disclose pay", ds.disclosed], ["Usable salaries", ds.salaried], ["Employers", ds.companies],
               ["Role families published", ds.roles], ["Countries published", ds.countries], ["Cities published", ds.cities],
             ] as [string, number][]).map(([k, v]) => (
               <div key={k}><dt className="text-[11px] text-ink-faint">{k}</dt><dd className="tnum mt-1 text-lg font-semibold">{v.toLocaleString("en-IE")}</dd></div>
@@ -126,7 +131,7 @@ export default async function MethodologyPage() {
           <p>
             Some role pages carry a separate, dashed card headed &ldquo;Official statistics&rdquo;. It shows what national statistics offices
             measure: the <em>actual</em> gross pay of <em>all</em> employees in an official occupation group, from employer surveys. Everything
-            else on SalaryRadar is <em>advertised</em> base salary from live job ads.
+            else on SalaryRadar is <em>advertised</em> base salary from ads posted in the last 12 months.
           </p>
           <p>The two differ for real reasons, so neither is &ldquo;right&rdquo;:</p>
           <ul className="list-disc space-y-1 pl-5">

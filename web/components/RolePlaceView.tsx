@@ -27,10 +27,10 @@ export function rolePlaceMetadata(hub: RolePlaceHub): Metadata {
   const y = currentYear();
   const title = sp
     ? `${label} Salary in ${inPlace(hub.place)} ${y}: ${eurExact(sp.median)} median`
-    : `${label} Salary in ${inPlace(hub.place)} ${y}: live job ads`;
+    : `${label} Salary in ${inPlace(hub.place)} ${y}: job ads from the last 12 months`;
   const description = sp
-    ? `Median advertised base salary for ${rolePlural(hub.role)} in ${inPlace(hub.place)}: ${eurExact(sp.median)}, from ${sp.n} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). Live from company job boards.`
-    : `${rolePlural(hub.role)} in ${inPlace(hub.place)}: ${hub.trackedN} live job ads tracked, not yet enough salaried ads (8) to publish a median.`;
+    ? `Median advertised base salary for ${rolePlural(hub.role)} in ${inPlace(hub.place)}: ${eurExact(sp.median)}, from ${sp.n} salaried job ads posted in the last 12 months (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). From company job boards.`
+    : `${rolePlural(hub.role)} in ${inPlace(hub.place)}: ${hub.trackedN} job ads tracked over the last 12 months, not yet enough salaried ads (8) to publish a median.`;
   return {
     title, description,
     alternates: { canonical: path },
@@ -58,7 +58,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
   const updated = monthYear(refreshed);
   const rs = sp ? roundSpread(sp) : null;
   const caption = rs
-    ? `Annual advertised base salary percentiles for ${plural} in ${inPlace(hub.place)}, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.`
+    ? `Annual advertised base salary percentiles for ${plural} in ${inPlace(hub.place)}, from ${rs.n} salaried job ads posted in the last 12 months tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.`
     : "";
   const lead = rs ? answerSentence({ subject: withArticle(roleNoun(hub.role)), place: hub.place, median: rs.median, n: rs.n, updated }) : null;
   const leaderRow = hub.cities[0] ?? hub.topCompanies[0] ?? null;
@@ -83,7 +83,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
           <Flag country={hub.country ?? hub.place} />
           <h1 className="t-h2">{label} salary in {inPlace(hub.place)}</h1>
         </div>
-        <p className="mt-3 max-w-xl text-ink-muted">Advertised base pay for {plural} in {inPlace(hub.place)}, live from company job boards.</p>
+        <p className="mt-3 max-w-xl text-ink-muted">Advertised base pay for {plural} in {inPlace(hub.place)}, from ads posted in the last 12 months on company job boards.</p>
         <div className="mt-3 flex flex-wrap gap-2 text-[12px]">
           <Link href={`/roles/${hub.slug}`} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>All {label} pay across Europe</Link>
           <Link href={placeHref} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>All roles in {inPlace(hub.place)}</Link>
@@ -107,9 +107,9 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
         <>
           {lead && <AnswerLead text={lead} />}
           <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <StatCard label="Median advertised base" value={eurExact(rs.median)} sub={`from ${rs.n} salaried job ads`} />
+            <StatCard label="Median advertised base" value={eurExact(rs.median)} sub={`from ${rs.n} salaried ads posted in the last 12 months`} />
             <StatCard label="Middle 50% of ads" value={`${eurK(rs.p25)}–${eurK(rs.p75)}`} sub="25th to 75th percentile" />
-            <StatCard label="Live job ads tracked" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
+            <StatCard label="Job ads, last 12 months" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
             <StatCard label={`vs ${label} across Europe`} value={vsRole == null ? "—" : `${vsRole >= 0 ? "+" : ""}${vsRole}%`} sub={hub.roleMedian ? `European median ${eur(hub.roleMedian)}` : undefined} />
           </section>
 
@@ -182,7 +182,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
         </div>
         <div className="card flex flex-col gap-3">
           <div className="text-[15px] font-semibold">How we calculate</div>
-          <p className="text-[14px] text-ink-muted">Medians of advertised base salaries from live job ads, gated at 8 salaried ads, currency-normalised to EUR.</p>
+          <p className="text-[14px] text-ink-muted">Medians of advertised base salaries from ads posted in the last 12 months, gated at 8 salaried ads, currency-normalised to EUR.</p>
           <div className="mt-1"><PillButton href="/methodology">Read the methodology</PillButton></div>
         </div>
       </section>

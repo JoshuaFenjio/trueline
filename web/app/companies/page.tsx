@@ -19,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `The Pay Index ${y}: ${board.length.toLocaleString("en-IE")} companies ranked on pay`,
-    description: `${board.length.toLocaleString("en-IE")} European employers that disclose salaries, ranked 0–100 on how their median advertised base compares with sector peers. Each needs 3+ salaried live job ads.`,
+    description: `${board.length.toLocaleString("en-IE")} European employers that disclose salaries, ranked 0–100 on how their median advertised base compares with sector peers. Each needs 3+ salaried job ads posted in the last 12 months.`,
   };
 }
 

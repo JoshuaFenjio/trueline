@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
   return {
     title,
     alternates: { canonical: `/companies/${params.slug}` },
-    description: `${c.company}: median advertised base ${eur(c.midpoint)} from ${c.n} salaried live job ads, ${ordinal(c.sectorRank)} of ${c.sectorTotal} in ${c.sector}; ${pct(c.disclosurePct)} of its ${c.activeN} live ads disclose pay.`,
+    description: `${c.company}: median advertised base ${eur(c.midpoint)} from ${c.n} salaried job ads posted in the last 12 months, ${ordinal(c.sectorRank)} of ${c.sectorTotal} in ${c.sector}; ${pct(c.disclosurePct)} of its ${c.activeN} ads in the last 12 months disclose pay.`,
     openGraph: {
       title,
       images: [`/og?kicker=${encodeURIComponent(c.sector + " · Pay Score " + c.payScore)}&title=${encodeURIComponent(c.company)}&value=${encodeURIComponent("Median " + eur(c.midpoint))}`],
@@ -72,7 +72,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
     return Math.min(min, (Date.now() - p.dateMs) / 86400000);
   }, Infinity);
   const subScores = [
-    { label: "Data volume", tier: tier(c.activeN, 30, 10), note: `${c.activeN} live job ads` },
+    { label: "Data volume", tier: tier(c.activeN, 30, 10), note: `${c.activeN} job ads posted in the last 12 months` },
     { label: "Role coverage", tier: tier(c.roles.length, 8, 4), note: `${c.roles.length} role families` },
     { label: "Geo coverage", tier: tier(c.markets.length, 5, 2), note: `${c.markets.length} countries` },
     { label: "Recency", tier: recentDays <= 21 ? "High" : recentDays <= 60 ? "Medium" : "Low", note: recentDays === Infinity ? "no dated ads" : `newest ${Math.round(recentDays)}d ago` },
@@ -161,7 +161,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
         <div className="flex flex-wrap items-end justify-between gap-3">
           <SectionHeader kicker="Open jobs" title="Latest salaried postings" />
           <span className="tnum text-[12px] text-ink-faint">
-            {c.n} of {c.activeN} live ads disclose pay
+            {c.n} of {c.activeN} ads in the last 12 months disclose pay
           </span>
         </div>
         {c.latest.length > 0 ? (
@@ -174,7 +174,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
         ) : (
           <div className="card mt-5">
             <p className="text-sm text-ink-muted">
-              No live {c.company} ad currently states a salary range we can verify. We track{" "}
+              No {c.company} ad in the last 12 months states a salary range we can verify. We track{" "}
               <span className="tnum text-ink">{c.activeN}</span> open role{c.activeN === 1 ? "" : "s"} here — the pay
               just isn&rsquo;t published on them.
             </p>
@@ -187,12 +187,12 @@ export default async function CompanyPage({ params }: { params: { slug: string }
         <SectionHeader
           kicker="Roles"
           title={`Roles ${c.company} hires for`}
-          sub={`All ${c.roles.length} role famil${c.roles.length === 1 ? "y" : "ies"} with live job ads. Median shown where 3+ of them disclose pay.`}
+          sub={`All ${c.roles.length} role famil${c.roles.length === 1 ? "y" : "ies"} with job ads posted in the last 12 months. Median shown where 3+ of them disclose pay.`}
         />
         <div className="card mt-5 !p-0">
           <div className="flex items-center gap-3 border-b px-4 py-2.5 text-[11px] text-ink-faint" style={{ borderColor: "var(--border)" }}>
             <span className="min-w-0 flex-1">Role family</span>
-            <span className="w-16 shrink-0 text-right">Live ads</span>
+            <span className="w-16 shrink-0 text-right">Ads, 12 mo</span>
             <span className="w-20 shrink-0 text-right">Disclose pay</span>
             <span className="w-24 shrink-0 text-right">Median base</span>
           </div>
@@ -283,14 +283,14 @@ export default async function CompanyPage({ params }: { params: { slug: string }
               </div>
             ))}
           </div>
-          <p className="mt-3 text-[12px] text-ink-faint">Based on {c.activeN} live job ads.</p>
+          <p className="mt-3 text-[12px] text-ink-faint">Based on {c.activeN} job ads posted in the last 12 months.</p>
         </div>
       </section>
 
       {/* 5. WHERE THEY HIRE. */}
       {c.markets.length > 0 && (
         <section className="mt-16 scroll-mt-24" id="locations">
-          <SectionHeader kicker="Locations" title={`Where ${c.company} hires`} sub="Live job ads by country. Median shown where 3+ disclose pay; dots mark office cities. Click a market for this company's ads there." />
+          <SectionHeader kicker="Locations" title={`Where ${c.company} hires`} sub="Job ads by country, last 12 months. Median shown where 3+ disclose pay; dots mark office cities. Click a market for this company's ads there." />
           <div className="mt-5">
             <CompanyHiresMap
               company={c.company}
@@ -311,7 +311,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
               <div>
                 <div className="text-[15px] font-semibold">Early coverage</div>
                 <p className="mt-1 max-w-prose text-[14px] text-ink-muted">
-                  We track {c.activeN} live job ad{c.activeN === 1 ? "" : "s"} at {c.company}
+                  We track {c.activeN} job ad{c.activeN === 1 ? "" : "s"} at {c.company}
                   {c.n > 0 && c.n < c.activeN ? <>, {c.n} disclosing pay</> : null}, across just {c.roles.length} role famil{c.roles.length === 1 ? "y" : "ies"}.
                   Coverage is still early here — help us sharpen it. Know a number?
                 </p>

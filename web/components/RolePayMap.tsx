@@ -53,7 +53,7 @@ export function RolePayMap({
                 <Flag country={sel.country} />
                 <div>
                   <div className="text-[15px] font-semibold">{label} in {sel.country}</div>
-                  <div className="text-[12px] text-ink-faint">Advertised base, live job ads only</div>
+                  <div className="text-[12px] text-ink-faint">Advertised base, job ads posted in the last 12 months only</div>
                 </div>
               </div>
               <button

@@ -64,7 +64,7 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
       <header className="mt-6">
         <span className="eyebrow-pill"><span className="eyebrow">Company comparison</span></span>
         <h1 className="t-h1 mt-5">Compare. Decide. <span className="accent-italic">Confidently.</span></h1>
-        <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-muted">Line up to three companies side by side on median base, transparency and role-by-role pay — live from job boards.</p>
+        <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink-muted">Line up to three companies side by side on median base, transparency and role-by-role pay — from ads posted in the last 12 months.</p>
       </header>
 
       <div className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
@@ -106,7 +106,7 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
                     <thead><tr className="border-b" style={{ borderColor: "var(--border)" }}><th className="px-5 py-3 text-left text-[12px] font-normal text-ink-faint">Metric</th>{cos.map((c) => <th key={c.slug} className="px-5 py-3 text-right font-medium">{c.company}</th>)}</tr></thead>
                     <tbody>
                       <tr className="border-t" style={{ borderColor: "var(--border)" }}><td className="px-5 py-3 text-ink-muted">Pay Score</td>{cos.map((c) => <td key={c.slug} className="px-5 py-3 text-right tnum font-semibold" style={{ color: scoreColor(c.payScore) }}>{c.payScore}</td>)}</tr>
-                      <tr className="border-t" style={{ borderColor: "var(--border)" }}><td className="px-5 py-3 text-ink-muted">Live job ads tracked</td>{cos.map((c) => <td key={c.slug} className="px-5 py-3 text-right tnum">{c.activeN}</td>)}</tr>
+                      <tr className="border-t" style={{ borderColor: "var(--border)" }}><td className="px-5 py-3 text-ink-muted">Job ads, last 12 months</td>{cos.map((c) => <td key={c.slug} className="px-5 py-3 text-right tnum">{c.activeN}</td>)}</tr>
                       <tr className="border-t" style={{ borderColor: "var(--border)" }}><td className="px-5 py-3 text-ink-muted">Job ads disclosing pay (own job board)</td>{cos.map((c) => <td key={c.slug} className="px-5 py-3 text-right tnum" style={{ color: c.disclosurePct == null ? undefined : c.disclosurePct >= 50 ? "var(--mint)" : c.disclosurePct < 25 ? "var(--ember)" : undefined }}>{pct(c.disclosurePct)}</td>)}</tr>
                       <tr className="border-t" style={{ borderColor: "var(--border)" }}><td className="px-5 py-3 text-ink-muted">Data recency</td>{cos.map((c) => { const d = recencyDays(c); return <td key={c.slug} className="px-5 py-3 text-right tnum text-ink-muted">{d == null ? "—" : `${d}d ago`}</td>; })}</tr>
                       <tr className="border-t" style={{ borderColor: "var(--border)" }}><td className="px-5 py-3 text-ink-muted">Geo coverage</td>{cos.map((c) => { const t = tier(c.markets.length, 5, 2); return <td key={c.slug} className="px-5 py-3 text-right"><span className="rounded-full px-2 py-0.5 text-[11px] font-medium" style={{ color: tierColor(t), background: `${tierColor(t)}1a` }}>{t}</span></td>; })}</tr>

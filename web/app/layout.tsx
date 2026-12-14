@@ -34,13 +34,13 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "SalaryRadar",
     title: "SalaryRadar: know what Europe actually pays you",
-    description: "Real European salary benchmarks from live job postings. Base pay, by role, level and city.",
+    description: "Real European salary benchmarks from job ads posted in the last 12 months. Base pay, by role, level and city.",
     url: SITE,
   },
   twitter: {
     card: "summary_large_image",
     title: "SalaryRadar: know what Europe actually pays you",
-    description: "Real European salary benchmarks from live job postings.",
+    description: "Real European salary benchmarks from job ads posted in the last 12 months.",
   },
 };
 

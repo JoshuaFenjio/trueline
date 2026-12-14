@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `Salaries by Country in Europe ${y}: ${board.length} countries ranked`,
-    description: `Median advertised base salary in ${board.length} European countries, each with at least 8 salaried ads, ranked, from ${n.toLocaleString("en-IE")} salaried live job ads.`,
+    description: `Median advertised base salary in ${board.length} European countries, each with at least 8 salaried ads, ranked, from ${n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months.`,
   };
 }
 
@@ -37,12 +37,12 @@ export default async function CountriesIndex() {
 
       <section className="mt-6 grid items-center gap-8 lg:grid-cols-[1fr_.7fr]">
         <div>
-          <span className="eyebrow-pill"><span className="eyebrow">{countries.length} countries · live</span></span>
+          <span className="eyebrow-pill"><span className="eyebrow">{countries.length} countries · last 12 months</span></span>
           <h1 className="t-h1 mt-5">Explore pay<br /><span className="accent-italic">by country across Europe.</span></h1>
-          <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">How tech pay compares across European markets, live from company job boards. A country median needs 8 salaried postings before it shows.</p>
+          <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">How tech pay compares across European markets, from ads posted in the last 12 months on company job boards. A country median needs 8 salaried postings before it shows.</p>
         </div>
         <div className="card-float p-6">
-          <div className="text-[12px] text-ink-faint">Countries with live job ads</div>
+          <div className="text-[12px] text-ink-faint">Countries with job ads in the last 12 months</div>
           <div className="tnum mt-1 text-3xl font-semibold">{countries.length}</div>
           <div className="mt-4 grid grid-cols-2 gap-4">
             <div><div className="tnum text-lg font-semibold">{eur(countries[0]?.median ?? 0)}</div><div className="text-[11px] text-ink-faint">Top-paying: {countries[0]?.country}</div></div>

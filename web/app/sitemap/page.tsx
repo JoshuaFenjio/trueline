@@ -6,7 +6,7 @@ import { getPublishedPages, type PageGroup } from "@/lib/publishing";
 export const revalidate = 3600;
 export const metadata: Metadata = {
   title: "All pages",
-  description: "Every published SalaryRadar benchmark page: salaries by role, level, country, city and company, each backed by at least 8 salaried live job ads.",
+  description: "Every published SalaryRadar benchmark page: salaries by role, level, country, city and company, each backed by at least 8 salaried job ads posted in the last 12 months.",
   alternates: { canonical: "/sitemap" },
 };
 

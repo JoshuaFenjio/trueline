@@ -84,7 +84,7 @@ export function CompanyHiresMap({
       {tip && tip.m && (
         <div className="pointer-events-none absolute z-20 w-48 rounded-xl border p-3 text-sm shadow-glow" style={{ left: Math.min(tip.x + 12, 560), top: tip.y + 12, background: "#fff", borderColor: "var(--border)" }}>
           <div className="font-semibold">{tip.m.country}</div>
-          <div className="tnum mt-1 text-ink">{tip.m.postings} live job ad{tip.m.postings === 1 ? "" : "s"}</div>
+          <div className="tnum mt-1 text-ink">{tip.m.postings} job ad{tip.m.postings === 1 ? "" : "s"} (12 mo)</div>
           <div className="tnum text-xs text-ink-faint">{tip.m.median != null ? `${eur(tip.m.median)} median base` : "median needs 3+ salaried ads"}</div>
         </div>
       )}
@@ -101,7 +101,7 @@ export function CompanyHiresMap({
               <div>
                 <div className="text-[15px] font-semibold">{company} in {sel.country}</div>
                 <div className="tnum text-[12px] text-ink-faint">
-                  {sel.postings} live job ad{sel.postings === 1 ? "" : "s"} · {sel.salaried} disclose pay
+                  {sel.postings} job ad{sel.postings === 1 ? "" : "s"} in 12 months · {sel.salaried} disclose pay
                   {sel.median != null ? ` · ${eur(sel.median)} median base` : " · median needs 3+ salaried ads"}
                 </div>
               </div>
@@ -124,7 +124,7 @@ export function CompanyHiresMap({
           <div className="flex items-center gap-3 border-b px-4 py-2.5 text-[11px] text-ink-faint" style={{ borderColor: "var(--border)" }}>
             <span className="w-[22px] shrink-0" />
             <span className="min-w-0 flex-1">Market</span>
-            <span className="w-20 shrink-0 text-right">Live job ads</span>
+            <span className="w-20 shrink-0 text-right">Ads, 12 mo</span>
             <span className="w-24 shrink-0 text-right">Median base</span>
           </div>
           <ol>
@@ -152,7 +152,7 @@ export function CompanyHiresMap({
         <div className="hidden lg:block">
           {mapEl}
           <div className="tnum mt-3 flex items-center gap-4 text-[11px] text-ink-faint">
-            <span className="flex items-center gap-1"><i className="inline-block h-2.5 w-2.5 rounded-[3px]" style={{ background: "rgba(15,118,110,0.85)" }} /> more live job ads</span>
+            <span className="flex items-center gap-1"><i className="inline-block h-2.5 w-2.5 rounded-[3px]" style={{ background: "rgba(15,118,110,0.85)" }} /> more job ads (last 12 months)</span>
             <span className="flex items-center gap-1"><i className="inline-block h-2 w-2 rounded-full" style={{ background: "var(--ink)" }} /> office city</span>
           </div>
         </div>

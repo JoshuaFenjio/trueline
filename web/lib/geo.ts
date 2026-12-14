@@ -165,7 +165,7 @@ export function cleanCityRaw(raw: string): string {
   s = s.replace(/\(.*?\)/g, " "); // drop "(Remote)" etc.
   s = s.split(" - ")[0]; // "Manchester - Main Office" -> "Manchester"
   s = s.replace(/\b(main office|head office|office|hq|headquarters)\b/gi, " ");
-  s = s.replace(/[·,/|].*$/, ""); // keep first segment
+  s = s.replace(/[·,/|;].*$/, ""); // keep first segment ("London; Remote" -> "London")
   return s.replace(/\s+/g, " ").trim();
 }
 
@@ -209,10 +209,27 @@ export function resolvePlace(rawCity: string | null, rawCountry: string | null, 
   if (COUNTRY_ALIASES[key]) {
     return { city: null, country: COUNTRY_ALIASES[key], remote: false };
   }
+  // Work-mode words wrapped around a place ("Hybrid Paris", "Spain Remote",
+  // "DE-Germany-Remote", "Remote in EMEA"): strip them and keep only what is
+  // left if it is a place we know. An unknown remainder is never minted as a
+  // city — it would become a "city" page named "Remote Europe".
+  if (MODE_RE.test(cleaned)) {
+    const remote = /remote/i.test(cleaned);
+    const rest = cleaned.split(/[\s\-–—]+/).filter((t) => t && !MODE_WORD.has(t.toLowerCase()) && !/^[a-z]{2}$/i.test(t)).join(" ").toLowerCase();
+    if (COUNTRY_ALIASES[rest]) return { city: null, country: COUNTRY_ALIASES[rest], remote };
+    if (CITY_COUNTRY[rest] || CITY_DISPLAY[rest]) {
+      return { city: CITY_DISPLAY[rest] || titleCase(rest), country: CITY_COUNTRY[CITY_DISPLAY[rest]?.toLowerCase() ?? rest] || CITY_COUNTRY[rest] || fallbackCountry || null, remote };
+    }
+    return { city: null, country: fallbackCountry, remote };
+  }
   const country = CITY_COUNTRY[key] || fallbackCountry || null;
   const city = CITY_DISPLAY[key] || titleCase(cleaned);
   return { city, country, remote: false };
 }
+
+const MODE_RE = /(?<![\w])(remote(ly)?|hybrid|distributed|on-?site|in-office|100%)(?![\w])/i;
+const MODE_WORD = new Set(["remote", "remotely", "hybrid", "distributed", "onsite", "on-site", "on", "site", "in-office", "office",
+  "100%", "fully", "role", "or", "within", "in", "the", "based", "first", "friendly", "from", "anywhere"]);
 
 // ---------------------------------------------------------------------------
 // Region classification (mirrors pipeline.py classify_region). Splits a posting

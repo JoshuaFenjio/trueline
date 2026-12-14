@@ -3,9 +3,9 @@ import { unstable_cache } from "next/cache";
 import { cache } from "react";
 import { getSupabase, isConfigured } from "./supabase";
 import {
-  annualMidpointEur, spread, percentileRank, median, Spread, computeTrend, Trend,
+  spread, percentileRank, median, Spread, computeTrend, Trend,
 } from "./stats";
-import { levelBucket, levelHasSignal, isTrainee, Level, LEVELS, levelSlug } from "./levels";
+import { isTrainee, Level, LEVELS, levelSlug } from "./levels";
 import { sectorOf, Sector } from "./sectors";
 import { resolvePlace, isMultiCountry } from "./geo";
 import { iso2 } from "./flags";
@@ -15,55 +15,13 @@ import { getServiceClient } from "./admin";
 export { isConfigured };
 
 // ---------------------------------------------------------------------------
-// Enriched posting + the single cached fetch (hourly revalidate)
+// The statistics corpus + the single cached fetch (hourly revalidate).
+// Row mapping, the window and repost dedupe live in ./corpus (pure, shared
+// with offline reports).
 // ---------------------------------------------------------------------------
-export interface Posting {
-  company: string;
-  ats: string | null; // source platform (greenhouse, ashby, personio, …)
-  fullFeed: boolean; // complete employer feed (counts toward disclosure rates)
-  sector: Sector;
-  roleFamily: string;
-  title: string; // raw advertised title (for distinct-title counts)
-  level: Level; // stored (pipeline.classify_level) or read-time levelBucket fallback
-  levelExplicit: boolean; // title carried a real seniority signal (level_source='explicit')
-  city: string | null;
-  country: string | null;
-  remote: boolean;
-  annual: number | null; // usable base for stats, or null
-  currency: string | null; // native currency (for EUR-only vs normalized views)
-  disclosed: boolean; // ad stated any salary (source !== none)
-  multiMarket: boolean; // spans an EMEA and a non-EMEA office
-  url: string | null;
-  dateMs: number; // posted_at parsed (temporal signal for trends)
-  // Advertised EUR band for DISPLAY only (never used in a median). Present only
-  // when the row is trusted enough to count in stats (annual !== null) AND the
-  // pair annualizes sanely — see annualizeRange. Null => show the midpoint.
-  band: { lo: number; hi: number } | null;
-}
-
-function parseDate(s: string | null): number {
-  if (!s) return 0;
-  const t = Date.parse(s);
-  return Number.isNaN(t) ? 0 : t;
-}
-
-// Currencies we trust as genuine EMEA base pay. A salary quoted in any other
-// currency on an (already EMEA-only) posting is US/global-band leakage — e.g.
-// Wolt publishing USD bands on Athens roles, ElevenLabs global USD across the
-// EU — not the local market, so we don't count it in medians or Pay Scores.
-const EMEA_CURRENCIES = new Set([
-  "EUR", "GBP", "CHF", "SEK", "DKK", "NOK", "PLN", "CZK", "HUF", "RON", "BGN",
-  "HRK", "ISK", "ILS", "AED", "SAR", "QAR", "KWD", "BHD", "OMR", "EGP", "ZAR",
-  "NGN", "KES", "MAD", "TND", "TRY", "UAH", "GEL", "RSD",
-]);
-
-// Feeds that only ever hand us ads WITH a salary (filtered at ingest in
-// new_sources.py, or salary-mandatory boards). Their salaries are real and
-// count in medians, but they must never count toward a disclosure RATE —
-// a feed that is 100% salaried by construction says nothing about how often
-// employers publish pay. Rates use complete employer feeds (ATS boards,
-// Personio) only: there we read every ad a company publishes.
-export const SALARY_FILTERED_FEEDS = new Set(["germantechjobs", "himalayas", "landing_jobs", "itjobs", "adzuna", "reed"]);
+import { mapRow, dedupeReposts, SELECT_COLS, WINDOW_DAYS, EMEA_CURRENCIES, SALARY_FILTERED_FEEDS, type Posting } from "./corpus";
+export { SALARY_FILTERED_FEEDS, WINDOW_LABEL, WINDOW_DAYS } from "./corpus";
+export type { Posting } from "./corpus";
 
 /**
  * THE disclosure rate, everywhere on the site: share of ads that state a
@@ -77,40 +35,10 @@ export function disclosureRate(rows: { fullFeed: boolean; disclosed: boolean }[]
   return { pct: Math.round((full.filter((p) => p.disclosed).length / full.length) * 100), base: full.length };
 }
 
-function mapRow(r: any): Posting | null {
-  // region / multi_market are tagged by the pipeline (see classify_region)
-  // and stored in Supabase — read them directly, no recompute.
-  const multiMarket = r.multi_market === true;
-  // Non-EMEA rows (e.g. "Lake Zurich, Illinois") are excluded entirely.
-  if (r.region === "NONEMEA") return null;
-
-  // 'parsed_suspect' rows disclosed a number our parser couldn't trust
-  // (OTE-as-base, inverted, or digit-grouping misparse) — treat as if no
-  // salary was stated: excluded from medians AND from transparency %.
-  const disclosed = r.salary_source && r.salary_source !== "none" && r.salary_source !== "parsed_suspect";
-  let annual = disclosed ? annualMidpointEur(r) : null;
-  // Reject non-EMEA-currency salaries as EMEA base pay.
-  if (annual !== null && !EMEA_CURRENCIES.has((r.currency || "EUR").toUpperCase())) annual = null;
-  // Intern / working-student / apprentice pay is a stipend — keep the row
-  // (still counts as disclosed) but exclude it from salary medians.
-  if (annual !== null && isTrainee(r.title)) annual = null;
-
-  // A location naming 2+ countries (or tagged multi_market by the pipeline)
-  // is a multi-market ad: no city, no single country — it stays in role,
-  // company and EMEA-wide figures but out of every city/country ranking.
-  const multi = multiMarket || isMultiCountry(r.location, r.city);
-  const place = multi ? { city: null, country: null, remote: true } : resolvePlace(r.city || r.location, r.country, r.currency);
-  // Display band: same trust gate as `annual` (so a band never appears on a row
-  // we wouldn't count), annualized as a pair so a monthly range can't invert.
-  const band = annual !== null ? annualizeRange(r.salary_eur_min, r.salary_eur_max, r.salary_period) : null;
-  return {
-    company: r.company, ats: r.ats || null, fullFeed: !SALARY_FILTERED_FEEDS.has(r.ats || ""), sector: sectorOf(r.company), roleFamily: r.role_family || "Other",
-    title: r.title || "", level: (r.level as Level) || levelBucket(r.title),
-    levelExplicit: r.level_source ? r.level_source === "explicit" : levelHasSignal(r.title),
-    city: place.city, country: place.country,
-    remote: place.remote || !!r.remote, annual, currency: r.currency || null, disclosed: !!disclosed, multiMarket: multi,
-    url: r.url || null, dateMs: parseDate(r.posted_at), band,
-  };
+function parseDate(s: string | null): number {
+  if (!s) return 0;
+  const t = Date.parse(s);
+  return Number.isNaN(t) ? 0 : t;
 }
 
 // Cache is SHARDED. The full Posting[] (~2.9MB) exceeds Next's 2MB
@@ -119,12 +47,18 @@ function mapRow(r: any): Posting | null {
 // well under 2MB) cached independently and keyed by shard index; getData()
 // stitches them. SHARDS gives ample headroom above the current ~9.3k rows.
 const SHARD_ROWS = 2000;
-// 40k-row capacity. Was 14 (28k) with ~27.3k active rows on 2026-11-18 —
-// within a few hundred ads of silently truncating every median. getData()
-// now warns loudly if the last shard ever fills.
-const SHARDS = 20;
-const SELECT_COLS =
-  "company,ats,role_family,title,city,location,country,remote,salary_eur_min,salary_eur_max,salary_period,salary_source,currency,level,level_source,url,posted_at,region,multi_market";
+// 120k-row capacity. Since 2026-12 the corpus is every ad first seen in the
+// last 12 months, open AND closed (~69.5k rows on 2026-12-14, growing until
+// the window starts rolling in June 2027). getData() warns loudly if the last
+// shard ever fills.
+const SHARDS = 60;
+
+// Window start, truncated to the UTC day so every shard filled on the same
+// day uses the same cutoff (shard windows stay aligned).
+function windowStartIso(): string {
+  const d = new Date(Date.now() - WINDOW_DAYS * 864e5);
+  return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate())).toISOString();
+}
 
 const _fetchShard = unstable_cache(
   async (shard: number): Promise<Posting[]> => {
@@ -142,8 +76,11 @@ const _fetchShard = unstable_cache(
       for (let attempt = 0; attempt < 3 && data === null; attempt++) {
         if (attempt) await new Promise((r) => setTimeout(r, 400 * attempt));
         const res = await sb
-          .from("job_postings").select(SELECT_COLS).eq("status", "active")
-          .order("company", { ascending: true }).order("url", { ascending: true })
+          .from("job_postings").select(SELECT_COLS).gte("first_seen", windowStartIso())
+          // Primary-key order: an index scan (a company sort over ~70k rows
+          // hit the statement timeout at deep offsets), and new rows append
+          // to the last shard instead of shifting every window.
+          .order("id", { ascending: true })
           .range(from, from + PAGE - 1);
         if (res.error) lastErr = res.error; else data = res.data ?? [];
       }
@@ -154,7 +91,7 @@ const _fetchShard = unstable_cache(
     }
     return out;
   },
-  ["trueline-shard-v35"],
+  ["trueline-shard-v36-12mo"],
   { revalidate: 3600 }
 );
 
@@ -163,8 +100,8 @@ const _fetchShard = unstable_cache(
 // shards from the data cache (/search did it 7 times: 10-65 s per query).
 export const getData = cache(async function getData(): Promise<Posting[]> {
   // Parallel cached shards, stitched. Warm requests hit N small cache entries
-  // (no Supabase round-trip); a stable company/url ordering keeps shard windows
-  // deterministic across requests so the same rows land in the same shard.
+  // (no Supabase round-trip); id ordering keeps shard windows deterministic
+  // across requests so the same rows land in the same shard.
   // At most 5 shards in flight. A cold cache used to fire all 20 at once
   // (40 PostgREST queries), which exhausted Supabase's small connection pool
   // ("Timed out acquiring connection from connection pool") whenever several
@@ -175,7 +112,8 @@ export const getData = cache(async function getData(): Promise<Posting[]> {
   }
   // A full last shard means rows beyond capacity were not fetched.
   if (shards[SHARDS - 1].length >= SHARD_ROWS * 0.9) console.error(`[data] shard capacity nearly exhausted: raise SHARDS (${SHARDS})`);
-  return shards.flat();
+  // Reposts collapse to one ad (company + normalised title + location + band).
+  return dedupeReposts(shards.flat());
 });
 
 const usable = (rows: Posting[]) => rows.filter((r) => r.annual !== null) as (Posting & { annual: number })[];
@@ -645,6 +583,7 @@ export const getCountryLeaderboard = async (): Promise<CountryRank[]> => {
 export interface RoleHub {
   role: string; slug: string;
   overall: Slice; trackedN: number; disclosedN: number;
+  liveN: number; // open right now (the "latest postings" list), not the 12-month count
   byLevel: { level: Level; slice: Slice }[];
   topCities: RankRow[]; topCountries: RankRow[]; topCompanies: RankRow[];
   trend: Trend;
@@ -658,6 +597,7 @@ export async function getRoleHub(role: string): Promise<RoleHub> {
     overall: sliceOf(rows, inRole),
     trackedN: rows.filter(inRole).length,
     disclosedN: rows.filter((p) => inRole(p) && p.disclosed).length,
+    liveN: rows.filter((p) => p.active && inRole(p)).length,
     // Level-sliced: only rows whose title carried a real seniority signal
     // (level_source='explicit'). Default-Mid rows are excluded so a level page
     // never counts an inferred level. The family overall (below) aggregates all.
@@ -1058,26 +998,6 @@ export interface CompanyDetail extends CompanyStat {
   postingsByCountry: Record<string, PostingVM[]>; // company x country live ads
 }
 
-// Annualize an advertised RANGE as a pair (not per-bound), so a monthly range
-// straddling the 25k threshold can't invert into "€204k–€55k". Swaps inverted
-// pairs, applies one period decision to both bounds, and rejects ratio > 3.
-function annualizeRange(min: number | null, max: number | null, period: string | null): { lo: number; hi: number } | null {
-  let lo = min && min > 0 ? min : null;
-  let hi = max && max > 0 ? max : null;
-  if (lo == null && hi == null) return null;
-  if (lo == null) lo = hi;
-  if (hi == null) hi = lo;
-  if (lo! > hi!) [lo, hi] = [hi, lo]; // swap inverted
-  if (lo! < 1000 && hi! >= 10_000) return null; // digit-grouping misparse
-  const p = (period || "year").toLowerCase();
-  // Period-aware width gate: annual bands up to 4x, monthly/hourly strict 3x.
-  if (hi! / lo! > (p === "year" ? 4 : 3)) return null;
-  let f = 1;
-  if (p === "month") f = hi! > 25_000 ? 1 : 12; // decide once from the top bound
-  else if (p === "hour") f = hi! <= 400 ? 1720 : 1;
-  return { lo: Math.round(lo! * f), hi: Math.round(hi! * f) };
-}
-
 function careersUrl(ats: string, token: string): string {
   switch (ats) {
     case "greenhouse": return `https://boards.greenhouse.io/${token}`;
@@ -1179,7 +1099,7 @@ export async function getCompanyBySlug(slug: string): Promise<CompanyDetail | nu
   // Company x country live ads, for the company-specific country view.
   const postingsByCountry: Record<string, PostingVM[]> = {};
   for (const p of compAll) {
-    if (!p.country) continue;
+    if (!p.active || !p.country) continue;
     (postingsByCountry[p.country] ||= []).push(toVM(p));
   }
   for (const k of Object.keys(postingsByCountry)) {
@@ -1195,7 +1115,7 @@ export async function getCompanyBySlug(slug: string): Promise<CompanyDetail | nu
 
   // Latest SALARIED ads, straight off the cached rows — same trust gates as the
   // medians, and one fewer Supabase round-trip than the old dedicated query.
-  const latest = dedupe(sortPostings(compAll.filter((p) => p.annual != null).map(toVM), "new")).slice(0, 8);
+  const latest = dedupe(sortPostings(compAll.filter((p) => p.active && p.annual != null).map(toVM), "new")).slice(0, 8);
 
   // Careers link (the only thing here that still needs a query).
   let careers: string | null = null;
@@ -1613,7 +1533,7 @@ export const getRolePostingsByCountry = async (role: string, per = 5): Promise<R
   const rows = await getData();
   const out: Record<string, PostingVM[]> = {};
   for (const p of rows) {
-    if (p.roleFamily !== role || !p.country) continue;
+    if (!p.active || p.roleFamily !== role || !p.country) continue;
     (out[p.country] ||= []).push(toVM(p));
   }
   for (const k of Object.keys(out)) out[k] = dedupe(sortPostings(out[k], "new")).slice(0, per);
@@ -1623,7 +1543,7 @@ export const getRolePostingsByCountry = async (role: string, per = 5): Promise<R
 /** Every live posting in a role family, for the filterable full list. */
 export const getRolePostingsAll = async (role: string): Promise<PostingVM[]> => {
   const rows = await getData();
-  return dedupe(sortPostings(rows.filter((p) => p.roleFamily === role).map(toVM), "new"));
+  return dedupe(sortPostings(rows.filter((p) => p.active && p.roleFamily === role).map(toVM), "new"));
 };
 
 // ---------------------------------------------------------------------------

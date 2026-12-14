@@ -199,7 +199,7 @@ function FullFooter({ refreshed, year }: { refreshed: string | null; year: numbe
           <div>
             <Logo size={30} tagline />
             <p className="mt-3 max-w-xs text-sm text-ink-muted">
-              Real base salaries from live job postings across Europe. Honest samples, no invented numbers.
+              Real base salaries from job ads posted in the last 12 months across Europe. Honest samples, no invented numbers.
             </p>
             <div className="mt-4 flex gap-2">
               <Social label="SalaryRadar on X" href="#">

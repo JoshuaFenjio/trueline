@@ -17,8 +17,8 @@ export async function GET() {
     ]);
     const updated = monthYear(refreshed);
     lines.push(
-      `Figures are medians of the annual base salary stated in live job ads (currency-normalised to EUR), published only when a slice has at least 8 salaried ads. ` +
-      `We currently track ${stats.postings.toLocaleString("en-IE")} live job ads from ${stats.companies.toLocaleString("en-IE")} employers, ${stats.salaried.toLocaleString("en-IE")} with a usable base salary${updated ? `; data updated ${updated}` : ""}. ` +
+      `Figures are medians of the annual base salary stated in job ads posted in the last 12 months (currency-normalised to EUR), published only when a slice has at least 8 salaried ads. ` +
+      `We currently track ${stats.postings.toLocaleString("en-IE")} job ads posted in the last 12 months from ${stats.companies.toLocaleString("en-IE")} employers, ${stats.salaried.toLocaleString("en-IE")} with a usable base salary${updated ? `; data updated ${updated}` : ""}. ` +
       `Cite figures as "advertised base salary", not total compensation or offers.`,
       "",
       "## Methodology",
@@ -43,7 +43,7 @@ export async function GET() {
         .map((p) => ({ title: `${familyLabel(p.role)} salary in ${inPlace(p.place)}`, path: `/roles/${p.slug}/${p.kind}/${p.placeSlug}`, median: p.median!, n: p.n })),
     ].sort((a, b) => b.n - a.n).slice(0, 20);
     for (const b of bench) {
-      lines.push(`- [${b.title}](${absoluteUrl(b.path)}): median advertised base ${eurExact(b.median)} from ${b.n.toLocaleString("en-IE")} salaried live job ads`);
+      lines.push(`- [${b.title}](${absoluteUrl(b.path)}): median advertised base ${eurExact(b.median)} from ${b.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months`);
     }
   }
   return new Response(lines.join("\n") + "\n", { headers: { "content-type": "text/plain; charset=utf-8" } });

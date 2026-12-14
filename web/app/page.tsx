@@ -52,7 +52,7 @@ export async function generateMetadata({
     return {
       alternates: { canonical: "/" },
       title: { absolute: `SalaryRadar: Europe salary benchmarks ${new Date().getUTCFullYear()} · ${eur(comp.emeaMedian)} European median` },
-      description: `Real salary benchmarks from live job ads across Europe: an European median advertised base of ${eur(comp.emeaMedian)} from ${comp.salaried.toLocaleString("en-IE")} salaried ads. Search by role, level and city.`,
+      description: `Real salary benchmarks from ads posted in the last 12 months across Europe: an European median advertised base of ${eur(comp.emeaMedian)} from ${comp.salaried.toLocaleString("en-IE")} salaried ads. Search by role, level and city.`,
     };
   }
   const r = await searchSalaries({ role: searchParams.role, level: searchParams.level, city: searchParams.city });
@@ -69,7 +69,7 @@ export async function generateMetadata({
     // On-site search results: not indexed (they duplicate the real role×city
     // pages), but links are followed.
     robots: { index: false, follow: true },
-    description: `${slice}: ${figure} base, from ${r.n} live job postings. Real European salary benchmarks.`,
+    description: `${slice}: ${figure} base, from ${r.n} salaried job ads posted in the last 12 months. Real European salary benchmarks.`,
     openGraph: { title, images: [og] },
     twitter: { card: "summary_large_image", title, images: [og] },
   };
@@ -136,7 +136,7 @@ export default async function Home({
       <section className="grid grid-cols-1 items-center gap-10 pt-10 md:pt-14 lg:grid-cols-[minmax(0,45fr)_minmax(0,55fr)] lg:gap-12">
         <div>
           <p className="text-[13px] leading-relaxed text-ink-faint">
-            <span className="font-medium text-ink-muted">Live salary data</span>
+            <span className="font-medium text-ink-muted">Salary data from ads posted in the last 12 months</span>
             {" · "}<span className="font-semibold text-ink">{stats.companies.toLocaleString()}</span> companies
             {" · "}<span className="font-semibold text-ink">{stats.titles.toLocaleString()}</span> distinct job titles
             {" · "}<span className="font-semibold text-ink">{countryNames.length}</span> countries
@@ -146,7 +146,7 @@ export default async function Home({
             <span className="accent-italic">actually</span> pays.
           </h1>
           <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">
-            Real base salaries from live job postings across Europe.
+            Real base salaries from job ads posted in the last 12 months across Europe.
           </p>
 
           <div className="mt-7">
@@ -270,7 +270,7 @@ export default async function Home({
           nothing here is a placeholder. */}
       <section className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5 md:mt-10">
         <LensCard href="/roles" kicker="Roles" title="Salaries by role" line={`${roleIdx.filter((r) => r.name !== "Other" && r.median != null).length} role families benchmarked across Europe.`} accent />
-        <LensCard href="/locations" kicker="Cities" title="Salaries by city" line={`${mapData.cities.length} cities with enough live ads to rank.`} />
+        <LensCard href="/locations" kicker="Cities" title="Salaries by city" line={`${mapData.cities.length} cities with enough ads to rank.`} />
         <LensCard href="/locations/countries" kicker="Countries" title="Salaries by country" line={`${countryNames.length} markets, compared on median base.`} />
         <LensCard href="/companies" kicker="Companies" title="The Pay Index" line={`${board.length} employers scored against their sector.`} />
         <LensCard href="/compare" kicker="Compare" title="Side by side" line="Put two or three employers against each other." />

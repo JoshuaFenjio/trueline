@@ -32,7 +32,7 @@ export function LocationView({ hub, related = [] }: { hub: LocationHub; related?
         </div>
       </div>
       <p className="mt-3 text-[13px] text-ink-muted">
-        We track <span className="tnum font-medium text-ink">{hub.trackedN}</span> live job ads in {hub.name};{" "}
+        We track <span className="tnum font-medium text-ink">{hub.trackedN}</span> job ads posted in the last 12 months in {hub.name};{" "}
         <span className="tnum font-medium text-ink">{hub.disclosedN}</span> disclose pay.
       </p>
 

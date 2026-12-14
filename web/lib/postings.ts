@@ -71,7 +71,8 @@ export function dedupe(rows: PostingVM[]): PostingVM[] {
   return out;
 }
 
-/** Latest live postings for a predicate, newest first, capped. */
+/** Latest live postings for a predicate, newest first, capped. Open ads only:
+ *  closed ads count in the 12-month statistics but are never listed as live. */
 export function latestFor(rows: Posting[], pred: (p: Posting) => boolean, limit = 12): PostingVM[] {
-  return dedupe(sortPostings(rows.filter(pred).map(toVM), "new")).slice(0, limit);
+  return dedupe(sortPostings(rows.filter((p) => p.active && pred(p)).map(toVM), "new")).slice(0, limit);
 }

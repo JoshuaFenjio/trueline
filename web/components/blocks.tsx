@@ -309,7 +309,7 @@ export function GatedState({ n, gate = 8, what, tracked }: { n: number; gate?: n
       </h3>
       <p className="mx-auto mt-2 max-w-md text-sm text-ink-muted">
         {tracked && tracked > n ? (
-          <>We track <span className="tnum text-ink">{tracked}</span> live role{tracked === 1 ? "" : "s"} for {what}, but only <span className="tnum text-ink">{n}</span> passed our salary checks. </>
+          <>We track <span className="tnum text-ink">{tracked}</span> role{tracked === 1 ? "" : "s"} for {what} in the last 12 months, but only <span className="tnum text-ink">{n}</span> passed our salary checks. </>
         ) : (
           <>We have <span className="tnum text-ink">{n}</span> reliable salaried posting{n === 1 ? "" : "s"} for {what}. </>
         )}

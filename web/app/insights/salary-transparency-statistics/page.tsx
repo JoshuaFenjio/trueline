@@ -28,7 +28,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     ...base,
     title: `Salary Transparency Statistics ${y}: ${s.pct}% of job ads state pay`,
-    description: `${s.pct}% of ${fmt(s.tracked)} live job ads on employers' own job boards across Europe tracked by ${BRAND} state a salary. Disclosure rates by country and job-board platform, medians by country, and EU Pay Transparency Directive context.`,
+    description: `${s.pct}% of ${fmt(s.tracked)} job ads posted in the last 12 months on employers' own job boards across Europe tracked by ${BRAND} state a salary. Disclosure rates by country and job-board platform, medians by country, and EU Pay Transparency Directive context.`,
   };
 }
 
@@ -47,13 +47,13 @@ export default async function TransparencyStatsPage() {
   // Each statistic is a complete, citable sentence: subject, figure, sample,
   // source and date — so it survives being quoted on its own.
   const stats: string[] = [
-    `On employers' own job boards, ${s.pct}% of the ${fmt(s.tracked)} live job ads across ${EMEA_PLACE} tracked by ${BRAND} state a salary${upd}.`,
-    `On employers' own job boards in EU member states, ${s.eu.pct}% of ${fmt(s.eu.tracked)} live job ads state a salary, compared with ${s.nonEu.pct}% of ${fmt(s.nonEu.tracked)} ads in countries outside the EU${s.nonEuCountries.length ? ` (largest: ${s.nonEuCountries.map(inPlace).join(", ")})` : ""}, per ${BRAND} data${upd}.`,
+    `On employers' own job boards, ${s.pct}% of the ${fmt(s.tracked)} job ads posted in the last 12 months across ${EMEA_PLACE} tracked by ${BRAND} state a salary${upd}.`,
+    `On employers' own job boards in EU member states, ${s.eu.pct}% of ${fmt(s.eu.tracked)} job ads posted in the last 12 months state a salary, compared with ${s.nonEu.pct}% of ${fmt(s.nonEu.tracked)} ads in countries outside the EU${s.nonEuCountries.length ? ` (largest: ${s.nonEuCountries.map(inPlace).join(", ")})` : ""}, per ${BRAND} data${upd}.`,
   ];
-  if (hi && lo && hi !== lo) stats.push(`Among countries with at least 100 live job ads tracked by ${BRAND}, pay disclosure on employers' own job boards is highest in ${inPlace(hi.name)} (${hi.pct}% of ${fmt(hi.tracked)} ads) and lowest in ${inPlace(lo.name)} (${lo.pct}% of ${fmt(lo.tracked)} ads)${upd}.`);
-  if (atsHi && atsLo && atsHi !== atsLo) stats.push(`By job-board platform, ${atsHi.pct}% of the ${fmt(atsHi.tracked)} live job ads published through ${atsLabel(atsHi.name)} state a salary, versus ${atsLo.pct}% of ${fmt(atsLo.tracked)} on ${atsLabel(atsLo.name)}, per ${BRAND} data${upd}.`);
-  if (s.emeaMedian) stats.push(`The median advertised base salary across all ${fmt(s.salaried)} salaried live job ads in ${EMEA_PLACE} tracked by ${BRAND} is ${eurExact(s.emeaMedian)}${upd}.`);
-  if (medians[0]) stats.push(`Among countries with at least 100 live employer job-board ads and 15 salaried ads, ${inPlace(medians[0].name)} has the highest median advertised base salary at ${eurExact(medians[0].median!)}, from ${fmt(medians[0].n)} salaried ads tracked by ${BRAND}${upd}.`);
+  if (hi && lo && hi !== lo) stats.push(`Among countries with at least 100 job ads tracked over the last 12 months by ${BRAND}, pay disclosure on employers' own job boards is highest in ${inPlace(hi.name)} (${hi.pct}% of ${fmt(hi.tracked)} ads) and lowest in ${inPlace(lo.name)} (${lo.pct}% of ${fmt(lo.tracked)} ads)${upd}.`);
+  if (atsHi && atsLo && atsHi !== atsLo) stats.push(`By job-board platform, ${atsHi.pct}% of the ${fmt(atsHi.tracked)} job ads posted in the last 12 months published through ${atsLabel(atsHi.name)} state a salary, versus ${atsLo.pct}% of ${fmt(atsLo.tracked)} on ${atsLabel(atsLo.name)}, per ${BRAND} data${upd}.`);
+  if (s.emeaMedian) stats.push(`The median advertised base salary across all ${fmt(s.salaried)} salaried job ads posted in the last 12 months in ${EMEA_PLACE} tracked by ${BRAND} is ${eurExact(s.emeaMedian)}${upd}.`);
+  if (medians[0]) stats.push(`Among countries with at least 100 employer job-board ads in the last 12 months and 15 salaried ads, ${inPlace(medians[0].name)} has the highest median advertised base salary at ${eurExact(medians[0].median!)}, from ${fmt(medians[0].n)} salaried ads tracked by ${BRAND}${upd}.`);
 
   const directive = "The EU Pay Transparency Directive (Directive (EU) 2023/970) had to be transposed into national law by 7 June 2026. It requires employers to give job applicants information on the initial pay, or its range, for a position — in the vacancy notice or before the interview.";
 
@@ -79,7 +79,7 @@ export default async function TransparencyStatsPage() {
 
       <section className="mt-10">
         <h2 className="text-xl font-semibold">Pay disclosure and median salary by country</h2>
-        <p className="mt-1 text-[13px] text-ink-faint">Countries with at least 100 live ads on employers&rsquo; own job boards. Median (all salaried ads) shown once a country has 8.</p>
+        <p className="mt-1 text-[13px] text-ink-faint">Countries with at least 100 ads in the last 12 months on employers&rsquo; own job boards. Median (all salaried ads) shown once a country has 8.</p>
         <div className="mt-4 card overflow-x-auto !p-0">
           <table className="w-full text-sm">
             <thead><tr className="text-left text-[12px] text-ink-faint"><th className="px-4 py-2.5">Country</th><th className="px-4 py-2.5 text-right">Employer-board ads</th><th className="px-4 py-2.5 text-right">State pay</th><th className="px-4 py-2.5 text-right">Median base</th></tr></thead>
@@ -99,10 +99,10 @@ export default async function TransparencyStatsPage() {
 
       <section className="mt-10">
         <h2 className="text-xl font-semibold">Pay disclosure by job-board platform</h2>
-        <p className="mt-1 text-[13px] text-ink-faint">Platforms with at least 100 live job ads. Boards marked &ldquo;salaried only&rdquo; list only ads that carry a salary, so their rate reflects the board&rsquo;s rules, not employer behaviour.</p>
+        <p className="mt-1 text-[13px] text-ink-faint">Platforms with at least 100 job ads posted in the last 12 months. Boards marked &ldquo;salaried only&rdquo; list only ads that carry a salary, so their rate reflects the board&rsquo;s rules, not employer behaviour.</p>
         <div className="mt-4 card overflow-x-auto !p-0">
           <table className="w-full text-sm">
-            <thead><tr className="text-left text-[12px] text-ink-faint"><th className="px-4 py-2.5">Platform</th><th className="px-4 py-2.5 text-right">Live ads</th><th className="px-4 py-2.5 text-right">State pay</th></tr></thead>
+            <thead><tr className="text-left text-[12px] text-ink-faint"><th className="px-4 py-2.5">Platform</th><th className="px-4 py-2.5 text-right">Ads, 12 mo</th><th className="px-4 py-2.5 text-right">State pay</th></tr></thead>
             <tbody>
               {s.byAts.map((a) => (
                 <tr key={a.name} className="border-t" style={{ borderColor: "var(--border)" }}>
@@ -124,14 +124,14 @@ export default async function TransparencyStatsPage() {
       <FaqBlock faqs={faqs} />
 
       <section className="mt-10 text-[13px] text-ink-faint">
-        <p>Method: every live job ad on the company job boards and platforms we read, deduplicated; a salary counts as disclosed when the ad states one we can parse and trust. Medians are of annual base salary, currency-normalised to EUR. See the <Link href="/methodology" className="underline">methodology</Link>.</p>
+        <p>Method: every job ad posted in the last 12 months on the company job boards and platforms we read, deduplicated; a salary counts as disclosed when the ad states one we can parse and trust. Medians are of annual base salary, currency-normalised to EUR. See the <Link href="/methodology" className="underline">methodology</Link>.</p>
       </section>
 
       <JsonLd data={datasetLd({
         name: "SalaryRadar salary transparency statistics",
         description: stats.join(" "),
         path: PATH, dateModified: refreshed,
-        variableMeasured: ["Share of job ads on employers' own job boards stating a salary", "Live job ads tracked", "Median advertised annual base salary (EUR)"],
+        variableMeasured: ["Share of job ads on employers' own job boards stating a salary", "Job ads tracked (last 12 months)", "Median advertised annual base salary (EUR)"],
         spatialCoverage: "Europe",
         keywords: ["pay transparency", "salary disclosure", "EU Pay Transparency Directive", "job ads"],
       })} />

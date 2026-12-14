@@ -23,7 +23,7 @@ export async function generateMetadata({
 }: {
   searchParams: { sector?: string; role?: string; crole?: string };
 }): Promise<Metadata> {
-  let kicker = "Leaderboards", title = `Who pays most in Europe ${new Date().getUTCFullYear()}`, value = "Live from company job boards";
+  let kicker = "Leaderboards", title = `Who pays most in Europe ${new Date().getUTCFullYear()}`, value = "From ads posted in the last 12 months";
   if (searchParams.sector) { kicker = "Top payers · by sector"; title = searchParams.sector; value = "Highest-paying companies"; }
   else if (searchParams.role) { kicker = "Top payers · by role"; title = searchParams.role; value = "Who pays this role most"; }
   else if (searchParams.crole) { kicker = "By country · " + searchParams.crole; title = "Which countries pay most"; value = searchParams.crole; }
@@ -95,12 +95,12 @@ export default async function Leaderboards({
       {/* Hero */}
       <section className="mt-6 grid items-center gap-10 min-[900px]:grid-cols-[1fr_.85fr]">
         <div>
-          <span className="eyebrow-pill"><span className="eyebrow">Live pay rankings · {countries.length} countries</span></span>
+          <span className="eyebrow-pill"><span className="eyebrow">Pay rankings · {countries.length} countries · last 12 months</span></span>
           <h1 className="t-h1 mt-5">
             Europe&rsquo;s real pay.<br /><span className="accent-italic">Ranked with transparency.</span>
           </h1>
           <p className="mt-4 max-w-lg text-lg leading-relaxed text-ink-muted">
-            Live rankings from real European job-board data. Every company, role and country here is a link. Medians need 8+ postings; company midpoints need 3+.
+            Rankings from ads posted in the last 12 months on European job boards. Every company, role and country here is a link. Medians need 8+ postings; company midpoints need 3+.
           </p>
         </div>
         {comp.emeaMedian > 0 && (

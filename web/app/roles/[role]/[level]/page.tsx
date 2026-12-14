@@ -45,17 +45,17 @@ export async function generateMetadata({ params }: { params: { role: string; lev
   const label = familyLabel(role);
   const plural = isGroupFamily(role) ? `${label} roles` : `${label}s`;
   const sp = hub.overall.spread;
-  const med = sp ? eur(sp.median) : "live data";
+  const med = sp ? eur(sp.median) : "12 months of job ads";
   const stem = levelTitleStem(level, label).replace(/ salary/, " Salary");
   const y = currentYear();
-  const title = sp ? `${stem} in Europe ${y}: ${eurExact(sp.median)} median` : `${stem} in Europe ${y}: live job ads`;
+  const title = sp ? `${stem} in Europe ${y}: ${eurExact(sp.median)} median` : `${stem} in Europe ${y}: job ads from the last 12 months`;
   return {
     title,
     alternates: { canonical: `/roles/${params.role}/${params.level}` },
     robots: robotsFor(!!sp),
     description: sp
-      ? `Median advertised base salary for ${levelPhrase(level, plural)} across Europe: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried live job ads (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By country and company.`
-      : `${levelPhrase(level, plural)} across Europe: ${hub.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads with a stated level to publish a median.`,
+      ? `Median advertised base salary for ${levelPhrase(level, plural)} across Europe: ${eurExact(sp.median)}, from ${sp.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months (middle 50% ${eurExact(sp.p25)}–${eurExact(sp.p75)}). By country and company.`
+      : `${levelPhrase(level, plural)} across Europe: ${hub.trackedN.toLocaleString("en-IE")} job ads tracked over the last 12 months, not yet 8 salaried ads with a stated level to publish a median.`,
     openGraph: {
       title,
       images: [`/og?kicker=${encodeURIComponent(level + " · " + label)}&title=${encodeURIComponent(levelHeading(level, label))}&value=${encodeURIComponent(hub.overall.spread ? "Median " + med : "Live from job boards")}`],
@@ -127,7 +127,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
     board,
     leader: hub.topCountries[0] ? { kind: "country", name: hub.topCountries[0].label, median: hub.topCountries[0].value } : null,
   }) : [];
-  const pctCaption = rs ? `Annual advertised base salary percentiles for ${levelPhrase(level, plural)} across Europe, from ${rs.n} salaried live job ads tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
+  const pctCaption = rs ? `Annual advertised base salary percentiles for ${levelPhrase(level, plural)} across Europe, from ${rs.n} salaried job ads posted in the last 12 months tracked by SalaryRadar${updated ? ` (updated ${updated})` : ""}.` : "";
 
   return (
     <div className="pb-4">
@@ -143,7 +143,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
             <h1 className="t-h2">{levelHeading(level, label)}</h1>
           </div>
           <p className="mt-3 max-w-xl text-ink-muted">
-            Advertised base pay for {levelRolesPhrase(level, label)} across Europe, live from company job boards.
+            Advertised base pay for {levelRolesPhrase(level, label)} across Europe, from ads posted in the last 12 months on company job boards.
           </p>
         </div>
       </header>
@@ -182,10 +182,10 @@ export default async function RoleLevelPage({ params }: { params: { role: string
         <>
           {/* Stat cards */}
           <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(sp.median)} sub={`from ${hub.overall.n} salaried job ads`} />
+            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(sp.median)} sub={`from ${hub.overall.n} salaried ads posted in the last 12 months`} />
             <StatCard icon={<Icon.scale size={15} />} label="Middle 50% of ads" value={`${eurK(sp.p25)}–${eurK(sp.p75)}`} sub="25th to 75th percentile" />
             <StatCard icon={<Icon.spark size={15} />} label="Top 10% of ads (P90)" value={eurK(sp.p90)} sub="Best-paid tenth" />
-            <StatCard icon={<Icon.briefcase size={15} />} label="Live job ads tracked" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
+            <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
           </section>
 
           {rs && <section className="mt-6"><PercentileStrip spread={rs} caption={pctCaption} /></section>}

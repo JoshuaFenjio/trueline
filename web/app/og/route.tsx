@@ -20,7 +20,7 @@ export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
   const kicker = (searchParams.get("kicker") || "European salary intelligence").slice(0, 64);
   const title = (searchParams.get("title") || "Know what Europe actually pays").slice(0, 40);
-  const value = (searchParams.get("value") || "Live from company job boards").slice(0, 70);
+  const value = (searchParams.get("value") || "From ads posted in the last 12 months").slice(0, 70);
 
   const [regular, bold, brand] = await Promise.all([
     loadFont("geist-mono", 400), loadFont("geist-mono", 700), loadFont("schibsted-grotesk", 800),
@@ -72,7 +72,7 @@ export async function GET(req: Request) {
 
         {/* Footer */}
         <div style={{ display: "flex", color: "#98A1AD", fontSize: 24 }}>
-          Advertised base salaries · live from company job boards · salaryradar
+          Advertised base salaries · ads from the last 12 months · salaryradar
         </div>
       </div>
     ),

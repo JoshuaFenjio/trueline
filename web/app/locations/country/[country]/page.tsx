@@ -22,17 +22,17 @@ export async function generateMetadata({ params }: { params: { country: string }
   const country = await countryFromSlug(params.country);
   if (!country) return { title: "Country not found" };
   const d = await getCountryDetail(country);
-  const med = d.median ? eur(d.median) : "live data";
+  const med = d.median ? eur(d.median) : "12 months of job ads";
   const y = currentYear();
   const at = inPlace(country);
-  const title = d.median != null ? `Salaries in ${at} ${y}: ${eurExact(d.median)} median` : `Salaries in ${at} ${y}: live job ads`;
+  const title = d.median != null ? `Salaries in ${at} ${y}: ${eurExact(d.median)} median` : `Salaries in ${at} ${y}: job ads from the last 12 months`;
   return {
     title,
     alternates: { canonical: `/locations/country/${params.country}` },
     robots: robotsFor(d.median != null),
     description: d.median != null
-      ? `Median advertised base salary in ${at} across all tracked roles: ${eurExact(d.median)}, from ${d.n.toLocaleString("en-IE")} salaried live job ads. Pay by role family, city and top-paying employers.`
-      : `${country}: ${d.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
+      ? `Median advertised base salary in ${at} across all tracked roles: ${eurExact(d.median)}, from ${d.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months. Pay by role family, city and top-paying employers.`
+      : `${country}: ${d.trackedN.toLocaleString("en-IE")} job ads tracked over the last 12 months, not yet 8 salaried ads to publish a median.`,
     openGraph: { title, images: [`/og?kicker=${encodeURIComponent(country + " · Europe")}&title=${encodeURIComponent("Salaries in " + country)}&value=${encodeURIComponent(d.median ? "Median " + med : "Live from job boards")}`] },
   };
 }
@@ -89,8 +89,8 @@ export default async function CountryPage({ params }: { params: { country: strin
         <>
           {/* Stat row */}
           <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried job ads`} />
-            <StatCard icon={<Icon.briefcase size={15} />} label="Live job ads tracked" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
+            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried ads posted in the last 12 months`} />
+            <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
             <StatCard icon={<Icon.shield size={15} />} label="Job ads that disclose pay" value={d.disclosurePct == null ? "—" : `${d.disclosurePct}%`} sub={d.disclosurePct == null ? "no employer-board ads here" : `of ${d.disclosureBase.toLocaleString()} ads on employers' own job boards`} />
             <StatCard icon={<Icon.globe size={15} />} label="Rank by median pay in Europe" value={d.medianRank ? `#${d.medianRank}` : "—"} sub={d.medianRank ? `of ${d.total} countries with a median` : undefined} />
           </section>
@@ -127,7 +127,7 @@ export default async function CountryPage({ params }: { params: { country: strin
                       </li>
                     ))}
                   </ul>
-                ) : <Donut segments={segments} centerLabel={d.trackedN.toLocaleString()} centerSub="live job ads" />}
+                ) : <Donut segments={segments} centerLabel={d.trackedN.toLocaleString()} centerSub="job ads posted in the last 12 months" />}
               </div>
             </div>
           </section>

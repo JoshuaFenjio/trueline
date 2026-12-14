@@ -21,16 +21,16 @@ export async function generateMetadata({ params }: { params: { city: string } })
   const city = await cityFromSlug(params.city);
   if (!city) return { title: "City not found" };
   const d = await getCityDetail(city);
-  const med = d.median ? eur(d.median) : "live data";
+  const med = d.median ? eur(d.median) : "12 months of job ads";
   const y = currentYear();
-  const title = d.median != null ? `Salaries in ${city} ${y}: ${eurExact(d.median)} median` : `Salaries in ${city} ${y}: live job ads`;
+  const title = d.median != null ? `Salaries in ${city} ${y}: ${eurExact(d.median)} median` : `Salaries in ${city} ${y}: job ads from the last 12 months`;
   return {
     title,
     alternates: { canonical: `/locations/${params.city}` },
     robots: robotsFor(d.median != null),
     description: d.median != null
-      ? `Median advertised base salary in ${city} across all tracked roles: ${eurExact(d.median)}, from ${d.n.toLocaleString("en-IE")} salaried live job ads. Pay by role family, top-paying employers${d.country ? ` and how ${city} compares with ${d.country}` : ""}.`
-      : `${city}: ${d.trackedN.toLocaleString("en-IE")} live job ads tracked, not yet 8 salaried ads to publish a median.`,
+      ? `Median advertised base salary in ${city} across all tracked roles: ${eurExact(d.median)}, from ${d.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months. Pay by role family, top-paying employers${d.country ? ` and how ${city} compares with ${d.country}` : ""}.`
+      : `${city}: ${d.trackedN.toLocaleString("en-IE")} job ads tracked over the last 12 months, not yet 8 salaried ads to publish a median.`,
     openGraph: { title, images: [`/og?kicker=${encodeURIComponent(city + " · Europe")}&title=${encodeURIComponent("Salaries in " + city)}&value=${encodeURIComponent(d.median ? "Median " + med : "Live from job boards")}`] },
   };
 }
@@ -68,7 +68,7 @@ export default async function CityPage({ params }: { params: { city: string } })
           tinted silhouette otherwise). See PlaceHero. */}
       <PlaceHero title={city} photoName={city} flagCountry={d.country}>
         {d.country && <Link href={`/locations/country/${slugify(d.country)}`} className="underline-offset-2 hover:underline">{d.country}</Link>}
-        <span className="eyebrow-pill"><span className="eyebrow">{d.trackedN.toLocaleString()} live job ads tracked</span></span>
+        <span className="eyebrow-pill"><span className="eyebrow">{d.trackedN.toLocaleString()} job ads tracked over the last 12 months</span></span>
       </PlaceHero>
 
       {d.median == null ? (
@@ -78,8 +78,8 @@ export default async function CityPage({ params }: { params: { city: string } })
           {lead && <AnswerLead text={lead} />}
           {/* Stat cards */}
           <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
-            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried job ads`} />
-            <StatCard icon={<Icon.briefcase size={15} />} label="Live job ads tracked" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
+            <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried ads posted in the last 12 months`} />
+            <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
             <StatCard icon={<Icon.target size={15} />} label="Salaried job ads" value={d.n.toLocaleString()} sub="the sample behind the median" />
             <StatCard icon={<Icon.shield size={15} />} label="Job ads that disclose pay" value={d.disclosurePct == null ? "—" : `${d.disclosurePct}%`} sub={d.disclosurePct == null ? "no employer-board ads here" : `of ${d.disclosureBase.toLocaleString()} ads on employers' own job boards`} />
           </section>
