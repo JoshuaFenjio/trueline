@@ -1,0 +1,2149 @@
+{
+ "meta": {
+  "gate": 8,
+  "licence": "Open Database License (ODbL) 1.0",
+  "licenceUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "population": "Full-time employed respondents in Europe; self-reported total annual compensation, converted to EUR",
+  "source": "Stack Overflow Annual Developer Survey",
+  "sourceUrl": "https://survey.stackoverflow.co/",
+  "usdPerEur": {
+   "2024": 1.0741,
+   "2025": 1.1601,
+   "2026": 1.1373
+  },
+  "years": [
+   2024,
+   2025,
+   2026
+  ]
+ },
+ "roles": {
+  "Backend": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 124481,
+      "n": 44
+     },
+     {
+      "country": "United Kingdom",
+      "median": 94883,
+      "n": 220
+     },
+     {
+      "country": "Denmark",
+      "median": 93850,
+      "n": 37
+     },
+     {
+      "country": "Ireland",
+      "median": 85000,
+      "n": 15
+     },
+     {
+      "country": "Austria",
+      "median": 84000,
+      "n": 27
+     },
+     {
+      "country": "Norway",
+      "median": 79295,
+      "n": 42
+     },
+     {
+      "country": "Netherlands",
+      "median": 79000,
+      "n": 101
+     },
+     {
+      "country": "Germany",
+      "median": 75000,
+      "n": 259
+     },
+     {
+      "country": "Finland",
+      "median": 72000,
+      "n": 16
+     },
+     {
+      "country": "Belgium",
+      "median": 65000,
+      "n": 29
+     },
+     {
+      "country": "Poland",
+      "median": 63093,
+      "n": 97
+     },
+     {
+      "country": "Cyprus",
+      "median": 63000,
+      "n": 8
+     },
+     {
+      "country": "Estonia",
+      "median": 62250,
+      "n": 8
+     },
+     {
+      "country": "Lithuania",
+      "median": 59400,
+      "n": 15
+     },
+     {
+      "country": "Romania",
+      "median": 56853,
+      "n": 26
+     },
+     {
+      "country": "France",
+      "median": 55000,
+      "n": 131
+     },
+     {
+      "country": "Sweden",
+      "median": 53284,
+      "n": 91
+     },
+     {
+      "country": "Czechia",
+      "median": 52005,
+      "n": 44
+     },
+     {
+      "country": "Spain",
+      "median": 51625,
+      "n": 106
+     },
+     {
+      "country": "Bulgaria",
+      "median": 51136,
+      "n": 17
+     },
+     {
+      "country": "Serbia",
+      "median": 50639,
+      "n": 14
+     },
+     {
+      "country": "Slovenia",
+      "median": 50000,
+      "n": 9
+     },
+     {
+      "country": "Ukraine",
+      "median": 44676,
+      "n": 237
+     },
+     {
+      "country": "Latvia",
+      "median": 44257,
+      "n": 9
+     },
+     {
+      "country": "Hungary",
+      "median": 43193,
+      "n": 32
+     },
+     {
+      "country": "Portugal",
+      "median": 42000,
+      "n": 29
+     },
+     {
+      "country": "Croatia",
+      "median": 42000,
+      "n": 10
+     },
+     {
+      "country": "Italy",
+      "median": 40000,
+      "n": 94
+     },
+     {
+      "country": "Slovakia",
+      "median": 36000,
+      "n": 11
+     },
+     {
+      "country": "Greece",
+      "median": 32200,
+      "n": 33
+     },
+     {
+      "country": "Turkey",
+      "median": 31660,
+      "n": 29
+     }
+    ],
+    "median": 61905,
+    "n": 1852,
+    "p25": 44273,
+    "p75": 85000
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 130122,
+      "n": 44
+     },
+     {
+      "country": "Ireland",
+      "median": 104500,
+      "n": 22
+     },
+     {
+      "country": "United Kingdom",
+      "median": 92999,
+      "n": 208
+     },
+     {
+      "country": "Denmark",
+      "median": 82777,
+      "n": 28
+     },
+     {
+      "country": "Norway",
+      "median": 79222,
+      "n": 32
+     },
+     {
+      "country": "Serbia",
+      "median": 78496,
+      "n": 8
+     },
+     {
+      "country": "Netherlands",
+      "median": 75000,
+      "n": 84
+     },
+     {
+      "country": "Germany",
+      "median": 75000,
+      "n": 235
+     },
+     {
+      "country": "Austria",
+      "median": 70000,
+      "n": 35
+     },
+     {
+      "country": "Romania",
+      "median": 67676,
+      "n": 28
+     },
+     {
+      "country": "Estonia",
+      "median": 66500,
+      "n": 10
+     },
+     {
+      "country": "Finland",
+      "median": 66000,
+      "n": 12
+     },
+     {
+      "country": "Belgium",
+      "median": 65000,
+      "n": 21
+     },
+     {
+      "country": "Sweden",
+      "median": 63246,
+      "n": 80
+     },
+     {
+      "country": "France",
+      "median": 62000,
+      "n": 109
+     },
+     {
+      "country": "Portugal",
+      "median": 60000,
+      "n": 38
+     },
+     {
+      "country": "Spain",
+      "median": 57500,
+      "n": 66
+     },
+     {
+      "country": "Czechia",
+      "median": 56483,
+      "n": 59
+     },
+     {
+      "country": "Poland",
+      "median": 55484,
+      "n": 85
+     },
+     {
+      "country": "Slovakia",
+      "median": 50000,
+      "n": 16
+     },
+     {
+      "country": "Bulgaria",
+      "median": 49026,
+      "n": 30
+     },
+     {
+      "country": "Turkey",
+      "median": 48966,
+      "n": 20
+     },
+     {
+      "country": "Greece",
+      "median": 45000,
+      "n": 23
+     },
+     {
+      "country": "Italy",
+      "median": 40000,
+      "n": 65
+     },
+     {
+      "country": "Croatia",
+      "median": 40000,
+      "n": 11
+     },
+     {
+      "country": "Hungary",
+      "median": 38633,
+      "n": 16
+     },
+     {
+      "country": "Ukraine",
+      "median": 30474,
+      "n": 74
+     }
+    ],
+    "median": 67778,
+    "n": 1488,
+    "p25": 48414,
+    "p75": 90000
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 123525,
+      "n": 21
+     },
+     {
+      "country": "Denmark",
+      "median": 105948,
+      "n": 13
+     },
+     {
+      "country": "Ireland",
+      "median": 100000,
+      "n": 9
+     },
+     {
+      "country": "United Kingdom",
+      "median": 99402,
+      "n": 107
+     },
+     {
+      "country": "Norway",
+      "median": 90798,
+      "n": 16
+     },
+     {
+      "country": "Germany",
+      "median": 78000,
+      "n": 154
+     },
+     {
+      "country": "Estonia",
+      "median": 77000,
+      "n": 8
+     },
+     {
+      "country": "Netherlands",
+      "median": 76500,
+      "n": 62
+     },
+     {
+      "country": "Belgium",
+      "median": 70000,
+      "n": 15
+     },
+     {
+      "country": "Czechia",
+      "median": 68436,
+      "n": 20
+     },
+     {
+      "country": "Austria",
+      "median": 67500,
+      "n": 12
+     },
+     {
+      "country": "Sweden",
+      "median": 66442,
+      "n": 34
+     },
+     {
+      "country": "Spain",
+      "median": 65400,
+      "n": 42
+     },
+     {
+      "country": "France",
+      "median": 58733,
+      "n": 56
+     },
+     {
+      "country": "Poland",
+      "median": 58030,
+      "n": 48
+     },
+     {
+      "country": "Hungary",
+      "median": 54577,
+      "n": 10
+     },
+     {
+      "country": "Portugal",
+      "median": 52800,
+      "n": 20
+     },
+     {
+      "country": "Romania",
+      "median": 47784,
+      "n": 12
+     },
+     {
+      "country": "Greece",
+      "median": 40000,
+      "n": 15
+     },
+     {
+      "country": "Italy",
+      "median": 40000,
+      "n": 27
+     },
+     {
+      "country": "Slovakia",
+      "median": 39000,
+      "n": 9
+     },
+     {
+      "country": "Ukraine",
+      "median": 37413,
+      "n": 36
+     }
+    ],
+    "median": 70000,
+    "n": 796,
+    "p25": 51075,
+    "p75": 93812
+   }
+  },
+  "Data Analyst": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 70000,
+      "n": 8
+     },
+     {
+      "country": "United Kingdom",
+      "median": 55744,
+      "n": 15
+     },
+     {
+      "country": "Ukraine",
+      "median": 28727,
+      "n": 10
+     }
+    ],
+    "median": 44483,
+    "n": 73,
+    "p25": 32023,
+    "p75": 69673
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 69500,
+      "n": 8
+     },
+     {
+      "country": "United Kingdom",
+      "median": 56327,
+      "n": 12
+     }
+    ],
+    "median": 52904,
+    "n": 44,
+    "p25": 35821,
+    "p75": 70000
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 63150,
+      "n": 13
+     }
+    ],
+    "median": 63150,
+    "n": 35,
+    "p25": 47000,
+    "p75": 81930
+   }
+  },
+  "Data Engineer": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Netherlands",
+      "median": 77500,
+      "n": 16
+     },
+     {
+      "country": "United Kingdom",
+      "median": 75906,
+      "n": 29
+     },
+     {
+      "country": "Germany",
+      "median": 75000,
+      "n": 27
+     },
+     {
+      "country": "Ukraine",
+      "median": 52858,
+      "n": 14
+     },
+     {
+      "country": "France",
+      "median": 52000,
+      "n": 25
+     },
+     {
+      "country": "Spain",
+      "median": 43000,
+      "n": 10
+     }
+    ],
+    "median": 64000,
+    "n": 198,
+    "p25": 49250,
+    "p75": 80125
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 86251,
+      "n": 18
+     },
+     {
+      "country": "Germany",
+      "median": 80280,
+      "n": 27
+     },
+     {
+      "country": "France",
+      "median": 63500,
+      "n": 14
+     },
+     {
+      "country": "Spain",
+      "median": 60000,
+      "n": 15
+     },
+     {
+      "country": "Poland",
+      "median": 43517,
+      "n": 10
+     }
+    ],
+    "median": 60623,
+    "n": 160,
+    "p25": 45000,
+    "p75": 84539
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 80000,
+      "n": 13
+     },
+     {
+      "country": "United Kingdom",
+      "median": 74843,
+      "n": 17
+     },
+     {
+      "country": "Spain",
+      "median": 66000,
+      "n": 8
+     }
+    ],
+    "median": 65000,
+    "n": 79,
+    "p25": 50058,
+    "p75": 82459
+   }
+  },
+  "Data Scientist": {
+   "2025": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 92500,
+      "n": 26
+     },
+     {
+      "country": "United Kingdom",
+      "median": 58087,
+      "n": 18
+     },
+     {
+      "country": "France",
+      "median": 51000,
+      "n": 18
+     }
+    ],
+    "median": 62500,
+    "n": 115,
+    "p25": 46570,
+    "p75": 95000
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 80000,
+      "n": 11
+     },
+     {
+      "country": "United Kingdom",
+      "median": 56133,
+      "n": 10
+     },
+     {
+      "country": "France",
+      "median": 50000,
+      "n": 8
+     }
+    ],
+    "median": 69250,
+    "n": 54,
+    "p25": 54590,
+    "p75": 89076
+   }
+  },
+  "DevOps/Platform": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 142894,
+      "n": 12
+     },
+     {
+      "country": "Denmark",
+      "median": 95593,
+      "n": 9
+     },
+     {
+      "country": "United Kingdom",
+      "median": 91918,
+      "n": 34
+     },
+     {
+      "country": "Germany",
+      "median": 85000,
+      "n": 61
+     },
+     {
+      "country": "Portugal",
+      "median": 78400,
+      "n": 10
+     },
+     {
+      "country": "Netherlands",
+      "median": 70000,
+      "n": 20
+     },
+     {
+      "country": "Sweden",
+      "median": 64163,
+      "n": 18
+     },
+     {
+      "country": "Spain",
+      "median": 60000,
+      "n": 19
+     },
+     {
+      "country": "Poland",
+      "median": 59536,
+      "n": 14
+     },
+     {
+      "country": "France",
+      "median": 54250,
+      "n": 36
+     },
+     {
+      "country": "Ukraine",
+      "median": 45504,
+      "n": 24
+     },
+     {
+      "country": "Italy",
+      "median": 45000,
+      "n": 12
+     },
+     {
+      "country": "Czechia",
+      "median": 38944,
+      "n": 9
+     }
+    ],
+    "median": 68537,
+    "n": 338,
+    "p25": 47489,
+    "p75": 92790
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 138940,
+      "n": 13
+     },
+     {
+      "country": "Norway",
+      "median": 93704,
+      "n": 9
+     },
+     {
+      "country": "United Kingdom",
+      "median": 88011,
+      "n": 33
+     },
+     {
+      "country": "Germany",
+      "median": 80000,
+      "n": 80
+     },
+     {
+      "country": "Netherlands",
+      "median": 80000,
+      "n": 33
+     },
+     {
+      "country": "Austria",
+      "median": 69000,
+      "n": 10
+     },
+     {
+      "country": "Sweden",
+      "median": 67764,
+      "n": 13
+     },
+     {
+      "country": "Spain",
+      "median": 59500,
+      "n": 22
+     },
+     {
+      "country": "France",
+      "median": 50633,
+      "n": 39
+     },
+     {
+      "country": "Portugal",
+      "median": 50200,
+      "n": 8
+     },
+     {
+      "country": "Italy",
+      "median": 48000,
+      "n": 13
+     },
+     {
+      "country": "Poland",
+      "median": 47046,
+      "n": 13
+     },
+     {
+      "country": "Ukraine",
+      "median": 37042,
+      "n": 14
+     }
+    ],
+    "median": 67000,
+    "n": 351,
+    "p25": 50000,
+    "p75": 90176
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 131581,
+      "n": 10
+     },
+     {
+      "country": "United Kingdom",
+      "median": 92970,
+      "n": 30
+     },
+     {
+      "country": "Netherlands",
+      "median": 90000,
+      "n": 21
+     },
+     {
+      "country": "Germany",
+      "median": 76800,
+      "n": 49
+     },
+     {
+      "country": "Spain",
+      "median": 70000,
+      "n": 11
+     },
+     {
+      "country": "France",
+      "median": 48093,
+      "n": 21
+     }
+    ],
+    "median": 75000,
+    "n": 213,
+    "p25": 53175,
+    "p75": 105000
+   }
+  },
+  "Engineering Manager": {
+   "2024": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 130465,
+      "n": 43
+     },
+     {
+      "country": "Germany",
+      "median": 100000,
+      "n": 25
+     },
+     {
+      "country": "Ukraine",
+      "median": 95432,
+      "n": 14
+     },
+     {
+      "country": "France",
+      "median": 80000,
+      "n": 18
+     },
+     {
+      "country": "Greece",
+      "median": 60000,
+      "n": 11
+     },
+     {
+      "country": "Spain",
+      "median": 58000,
+      "n": 15
+     },
+     {
+      "country": "Italy",
+      "median": 56500,
+      "n": 8
+     }
+    ],
+    "median": 90000,
+    "n": 196,
+    "p25": 69377,
+    "p75": 120000
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 117348,
+      "n": 43
+     },
+     {
+      "country": "Germany",
+      "median": 103000,
+      "n": 44
+     },
+     {
+      "country": "Netherlands",
+      "median": 88000,
+      "n": 9
+     },
+     {
+      "country": "Spain",
+      "median": 80500,
+      "n": 17
+     },
+     {
+      "country": "France",
+      "median": 80000,
+      "n": 16
+     },
+     {
+      "country": "Poland",
+      "median": 73392,
+      "n": 9
+     },
+     {
+      "country": "Italy",
+      "median": 68750,
+      "n": 10
+     }
+    ],
+    "median": 95000,
+    "n": 221,
+    "p25": 77000,
+    "p75": 125563
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 122790,
+      "n": 41
+     },
+     {
+      "country": "Germany",
+      "median": 115500,
+      "n": 30
+     },
+     {
+      "country": "Poland",
+      "median": 90077,
+      "n": 8
+     },
+     {
+      "country": "France",
+      "median": 85000,
+      "n": 10
+     }
+    ],
+    "median": 100000,
+    "n": 142,
+    "p25": 81215,
+    "p75": 134485
+   }
+  },
+  "Frontend": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 112551,
+      "n": 8
+     },
+     {
+      "country": "United Kingdom",
+      "median": 83023,
+      "n": 62
+     },
+     {
+      "country": "Denmark",
+      "median": 82722,
+      "n": 10
+     },
+     {
+      "country": "Norway",
+      "median": 76245,
+      "n": 16
+     },
+     {
+      "country": "Ireland",
+      "median": 67000,
+      "n": 8
+     },
+     {
+      "country": "Germany",
+      "median": 63250,
+      "n": 74
+     },
+     {
+      "country": "Netherlands",
+      "median": 63000,
+      "n": 35
+     },
+     {
+      "country": "Austria",
+      "median": 60000,
+      "n": 9
+     },
+     {
+      "country": "Czechia",
+      "median": 54500,
+      "n": 16
+     },
+     {
+      "country": "France",
+      "median": 49566,
+      "n": 30
+     },
+     {
+      "country": "Sweden",
+      "median": 49510,
+      "n": 22
+     },
+     {
+      "country": "Poland",
+      "median": 47002,
+      "n": 14
+     },
+     {
+      "country": "Spain",
+      "median": 44150,
+      "n": 22
+     },
+     {
+      "country": "Greece",
+      "median": 35000,
+      "n": 9
+     },
+     {
+      "country": "Ukraine",
+      "median": 33765,
+      "n": 74
+     },
+     {
+      "country": "Italy",
+      "median": 33500,
+      "n": 30
+     },
+     {
+      "country": "Portugal",
+      "median": 30000,
+      "n": 9
+     }
+    ],
+    "median": 54000,
+    "n": 509,
+    "p25": 36471,
+    "p75": 71703
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 78624,
+      "n": 39
+     },
+     {
+      "country": "Germany",
+      "median": 69500,
+      "n": 68
+     },
+     {
+      "country": "Sweden",
+      "median": 67005,
+      "n": 15
+     },
+     {
+      "country": "Austria",
+      "median": 62580,
+      "n": 11
+     },
+     {
+      "country": "Netherlands",
+      "median": 60556,
+      "n": 20
+     },
+     {
+      "country": "Czechia",
+      "median": 55676,
+      "n": 8
+     },
+     {
+      "country": "Greece",
+      "median": 51312,
+      "n": 9
+     },
+     {
+      "country": "France",
+      "median": 50500,
+      "n": 30
+     },
+     {
+      "country": "Bulgaria",
+      "median": 49612,
+      "n": 11
+     },
+     {
+      "country": "Spain",
+      "median": 42000,
+      "n": 15
+     },
+     {
+      "country": "Italy",
+      "median": 38000,
+      "n": 13
+     },
+     {
+      "country": "Poland",
+      "median": 37637,
+      "n": 11
+     },
+     {
+      "country": "Ukraine",
+      "median": 32042,
+      "n": 30
+     }
+    ],
+    "median": 56018,
+    "n": 343,
+    "p25": 42000,
+    "p75": 76638
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 73500,
+      "n": 31
+     },
+     {
+      "country": "United Kingdom",
+      "median": 68666,
+      "n": 20
+     },
+     {
+      "country": "Netherlands",
+      "median": 62000,
+      "n": 11
+     },
+     {
+      "country": "France",
+      "median": 49000,
+      "n": 8
+     },
+     {
+      "country": "Spain",
+      "median": 45000,
+      "n": 14
+     },
+     {
+      "country": "Poland",
+      "median": 42771,
+      "n": 10
+     },
+     {
+      "country": "Italy",
+      "median": 33500,
+      "n": 10
+     }
+    ],
+    "median": 59848,
+    "n": 168,
+    "p25": 42000,
+    "p75": 83855
+   }
+  },
+  "Hardware/Embedded": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 103734,
+      "n": 14
+     },
+     {
+      "country": "Denmark",
+      "median": 93850,
+      "n": 9
+     },
+     {
+      "country": "Norway",
+      "median": 73849,
+      "n": 10
+     },
+     {
+      "country": "Germany",
+      "median": 70995,
+      "n": 96
+     },
+     {
+      "country": "Austria",
+      "median": 69000,
+      "n": 15
+     },
+     {
+      "country": "Belgium",
+      "median": 64000,
+      "n": 8
+     },
+     {
+      "country": "United Kingdom",
+      "median": 63453,
+      "n": 44
+     },
+     {
+      "country": "Netherlands",
+      "median": 57500,
+      "n": 22
+     },
+     {
+      "country": "Sweden",
+      "median": 55430,
+      "n": 14
+     },
+     {
+      "country": "France",
+      "median": 51000,
+      "n": 29
+     },
+     {
+      "country": "Italy",
+      "median": 42000,
+      "n": 17
+     },
+     {
+      "country": "Poland",
+      "median": 41472,
+      "n": 23
+     },
+     {
+      "country": "Spain",
+      "median": 39750,
+      "n": 10
+     },
+     {
+      "country": "Ukraine",
+      "median": 38946,
+      "n": 16
+     }
+    ],
+    "median": 60000,
+    "n": 358,
+    "p25": 47000,
+    "p75": 80000
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 128252,
+      "n": 19
+     },
+     {
+      "country": "United Kingdom",
+      "median": 73929,
+      "n": 37
+     },
+     {
+      "country": "Austria",
+      "median": 72000,
+      "n": 8
+     },
+     {
+      "country": "Germany",
+      "median": 71400,
+      "n": 66
+     },
+     {
+      "country": "Belgium",
+      "median": 68809,
+      "n": 9
+     },
+     {
+      "country": "Netherlands",
+      "median": 60000,
+      "n": 18
+     },
+     {
+      "country": "Finland",
+      "median": 59000,
+      "n": 10
+     },
+     {
+      "country": "Sweden",
+      "median": 58729,
+      "n": 23
+     },
+     {
+      "country": "France",
+      "median": 50000,
+      "n": 40
+     },
+     {
+      "country": "Poland",
+      "median": 47046,
+      "n": 23
+     },
+     {
+      "country": "Italy",
+      "median": 45000,
+      "n": 21
+     }
+    ],
+    "median": 60467,
+    "n": 340,
+    "p25": 45000,
+    "p75": 84000
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 108488,
+      "n": 9
+     },
+     {
+      "country": "Austria",
+      "median": 82000,
+      "n": 9
+     },
+     {
+      "country": "Germany",
+      "median": 76765,
+      "n": 53
+     },
+     {
+      "country": "United Kingdom",
+      "median": 70166,
+      "n": 30
+     },
+     {
+      "country": "Sweden",
+      "median": 60114,
+      "n": 10
+     },
+     {
+      "country": "Netherlands",
+      "median": 54500,
+      "n": 18
+     },
+     {
+      "country": "France",
+      "median": 54000,
+      "n": 12
+     },
+     {
+      "country": "Italy",
+      "median": 45000,
+      "n": 13
+     }
+    ],
+    "median": 66329,
+    "n": 202,
+    "p25": 50000,
+    "p75": 87415
+   }
+  },
+  "IT/SysAdmin": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 51600,
+      "n": 19
+     }
+    ],
+    "median": 46800,
+    "n": 53,
+    "p25": 35000,
+    "p75": 64917
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 68649,
+      "n": 8
+     },
+     {
+      "country": "Germany",
+      "median": 55200,
+      "n": 18
+     },
+     {
+      "country": "France",
+      "median": 42500,
+      "n": 8
+     }
+    ],
+    "median": 45000,
+    "n": 71,
+    "p25": 36600,
+    "p75": 64542
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 55000,
+      "n": 15
+     }
+    ],
+    "median": 50000,
+    "n": 49,
+    "p25": 40000,
+    "p75": 66225
+   }
+  },
+  "ML/AI Engineer": {
+   "2025": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 120869,
+      "n": 19
+     },
+     {
+      "country": "Germany",
+      "median": 82500,
+      "n": 14
+     },
+     {
+      "country": "France",
+      "median": 60000,
+      "n": 13
+     }
+    ],
+    "median": 75000,
+    "n": 99,
+    "p25": 51110,
+    "p75": 109740
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 112265,
+      "n": 13
+     },
+     {
+      "country": "France",
+      "median": 95000,
+      "n": 8
+     }
+    ],
+    "median": 86000,
+    "n": 59,
+    "p25": 56490,
+    "p75": 106009
+   }
+  },
+  "Mobile": {
+   "2024": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 92511,
+      "n": 35
+     },
+     {
+      "country": "Germany",
+      "median": 75000,
+      "n": 47
+     },
+     {
+      "country": "Austria",
+      "median": 62000,
+      "n": 11
+     },
+     {
+      "country": "Netherlands",
+      "median": 61000,
+      "n": 12
+     },
+     {
+      "country": "France",
+      "median": 51000,
+      "n": 14
+     },
+     {
+      "country": "Spain",
+      "median": 51000,
+      "n": 24
+     },
+     {
+      "country": "Poland",
+      "median": 46080,
+      "n": 11
+     },
+     {
+      "country": "Ukraine",
+      "median": 43573,
+      "n": 46
+     },
+     {
+      "country": "Italy",
+      "median": 41000,
+      "n": 9
+     }
+    ],
+    "median": 58000,
+    "n": 275,
+    "p25": 38700,
+    "p75": 79500
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 82437,
+      "n": 26
+     },
+     {
+      "country": "Czechia",
+      "median": 81547,
+      "n": 8
+     },
+     {
+      "country": "Germany",
+      "median": 78000,
+      "n": 48
+     },
+     {
+      "country": "Netherlands",
+      "median": 72000,
+      "n": 11
+     },
+     {
+      "country": "Spain",
+      "median": 60000,
+      "n": 14
+     },
+     {
+      "country": "France",
+      "median": 60000,
+      "n": 19
+     },
+     {
+      "country": "Ukraine",
+      "median": 53810,
+      "n": 8
+     },
+     {
+      "country": "Poland",
+      "median": 51280,
+      "n": 24
+     },
+     {
+      "country": "Turkey",
+      "median": 43538,
+      "n": 8
+     },
+     {
+      "country": "Italy",
+      "median": 42500,
+      "n": 10
+     }
+    ],
+    "median": 67000,
+    "n": 229,
+    "p25": 45702,
+    "p75": 85000
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 109342,
+      "n": 12
+     },
+     {
+      "country": "Germany",
+      "median": 85773,
+      "n": 21
+     },
+     {
+      "country": "Poland",
+      "median": 76790,
+      "n": 14
+     },
+     {
+      "country": "Portugal",
+      "median": 58000,
+      "n": 9
+     }
+    ],
+    "median": 75000,
+    "n": 120,
+    "p25": 56622,
+    "p75": 92000
+   }
+  },
+  "Product Manager": {
+   "2024": {
+    "countries": [],
+    "median": 68742,
+    "n": 34,
+    "p25": 45610,
+    "p75": 102834
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 87500,
+      "n": 8
+     }
+    ],
+    "median": 76500,
+    "n": 38,
+    "p25": 65250,
+    "p75": 100000
+   },
+   "2026": {
+    "countries": [],
+    "median": 74454,
+    "n": 29,
+    "p25": 63000,
+    "p75": 93555
+   }
+  },
+  "Project Manager": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 77000,
+      "n": 12
+     },
+     {
+      "country": "Italy",
+      "median": 39000,
+      "n": 8
+     }
+    ],
+    "median": 57376,
+    "n": 44,
+    "p25": 40000,
+    "p75": 82616
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 85625,
+      "n": 12
+     }
+    ],
+    "median": 80000,
+    "n": 46,
+    "p25": 51053,
+    "p75": 101570
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 75000,
+      "n": 9
+     }
+    ],
+    "median": 75000,
+    "n": 27,
+    "p25": 50000,
+    "p75": 100000
+   }
+  },
+  "QA/Test": {
+   "2024": {
+    "countries": [
+     {
+      "country": "United Kingdom",
+      "median": 91028,
+      "n": 10
+     },
+     {
+      "country": "Germany",
+      "median": 68500,
+      "n": 14
+     },
+     {
+      "country": "Ukraine",
+      "median": 33306,
+      "n": 42
+     }
+    ],
+    "median": 46500,
+    "n": 114,
+    "p25": 31072,
+    "p75": 67000
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 62000,
+      "n": 13
+     },
+     {
+      "country": "Ukraine",
+      "median": 29200,
+      "n": 12
+     }
+    ],
+    "median": 52507,
+    "n": 80,
+    "p25": 38502,
+    "p75": 66158
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Germany",
+      "median": 50000,
+      "n": 8
+     }
+    ],
+    "median": 54665,
+    "n": 32,
+    "p25": 46179,
+    "p75": 65000
+   }
+  },
+  "Software Engineer": {
+   "2024": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 103734,
+      "n": 113
+     },
+     {
+      "country": "Ireland",
+      "median": 91000,
+      "n": 32
+     },
+     {
+      "country": "Denmark",
+      "median": 80443,
+      "n": 45
+     },
+     {
+      "country": "Norway",
+      "median": 74067,
+      "n": 77
+     },
+     {
+      "country": "United Kingdom",
+      "median": 68790,
+      "n": 426
+     },
+     {
+      "country": "Germany",
+      "median": 66000,
+      "n": 480
+     },
+     {
+      "country": "Finland",
+      "median": 65000,
+      "n": 51
+     },
+     {
+      "country": "Austria",
+      "median": 62188,
+      "n": 83
+     },
+     {
+      "country": "Netherlands",
+      "median": 60345,
+      "n": 126
+     },
+     {
+      "country": "Sweden",
+      "median": 53284,
+      "n": 120
+     },
+     {
+      "country": "Lithuania",
+      "median": 51600,
+      "n": 17
+     },
+     {
+      "country": "Belgium",
+      "median": 50000,
+      "n": 54
+     },
+     {
+      "country": "France",
+      "median": 47000,
+      "n": 243
+     },
+     {
+      "country": "Romania",
+      "median": 46206,
+      "n": 27
+     },
+     {
+      "country": "Poland",
+      "median": 46172,
+      "n": 77
+     },
+     {
+      "country": "Bulgaria",
+      "median": 44999,
+      "n": 30
+     },
+     {
+      "country": "Portugal",
+      "median": 44000,
+      "n": 49
+     },
+     {
+      "country": "Slovenia",
+      "median": 41970,
+      "n": 17
+     },
+     {
+      "country": "Estonia",
+      "median": 40400,
+      "n": 10
+     },
+     {
+      "country": "Spain",
+      "median": 40000,
+      "n": 110
+     },
+     {
+      "country": "Croatia",
+      "median": 40000,
+      "n": 17
+     },
+     {
+      "country": "Slovakia",
+      "median": 38000,
+      "n": 12
+     },
+     {
+      "country": "Ukraine",
+      "median": 37242,
+      "n": 133
+     },
+     {
+      "country": "Czechia",
+      "median": 36881,
+      "n": 44
+     },
+     {
+      "country": "Hungary",
+      "median": 36308,
+      "n": 38
+     },
+     {
+      "country": "Italy",
+      "median": 35000,
+      "n": 141
+     },
+     {
+      "country": "Greece",
+      "median": 30000,
+      "n": 41
+     },
+     {
+      "country": "Serbia",
+      "median": 24814,
+      "n": 14
+     },
+     {
+      "country": "Turkey",
+      "median": 24176,
+      "n": 39
+     }
+    ],
+    "median": 56600,
+    "n": 2703,
+    "p25": 40000,
+    "p75": 78380
+   },
+   "2025": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 117564,
+      "n": 93
+     },
+     {
+      "country": "Ireland",
+      "median": 92000,
+      "n": 33
+     },
+     {
+      "country": "Denmark",
+      "median": 82040,
+      "n": 52
+     },
+     {
+      "country": "United Kingdom",
+      "median": 74223,
+      "n": 367
+     },
+     {
+      "country": "Austria",
+      "median": 69300,
+      "n": 58
+     },
+     {
+      "country": "Norway",
+      "median": 68148,
+      "n": 57
+     },
+     {
+      "country": "Germany",
+      "median": 65000,
+      "n": 467
+     },
+     {
+      "country": "Netherlands",
+      "median": 65000,
+      "n": 124
+     },
+     {
+      "country": "Estonia",
+      "median": 63600,
+      "n": 11
+     },
+     {
+      "country": "Finland",
+      "median": 62750,
+      "n": 50
+     },
+     {
+      "country": "Lithuania",
+      "median": 57250,
+      "n": 10
+     },
+     {
+      "country": "Sweden",
+      "median": 55115,
+      "n": 109
+     },
+     {
+      "country": "Bulgaria",
+      "median": 51120,
+      "n": 19
+     },
+     {
+      "country": "Belgium",
+      "median": 50000,
+      "n": 42
+     },
+     {
+      "country": "Spain",
+      "median": 50000,
+      "n": 104
+     },
+     {
+      "country": "France",
+      "median": 49976,
+      "n": 184
+     },
+     {
+      "country": "Latvia",
+      "median": 46000,
+      "n": 10
+     },
+     {
+      "country": "Poland",
+      "median": 44128,
+      "n": 53
+     },
+     {
+      "country": "Romania",
+      "median": 42393,
+      "n": 24
+     },
+     {
+      "country": "Slovenia",
+      "median": 42000,
+      "n": 17
+     },
+     {
+      "country": "Czechia",
+      "median": 41555,
+      "n": 34
+     },
+     {
+      "country": "Hungary",
+      "median": 40877,
+      "n": 34
+     },
+     {
+      "country": "Portugal",
+      "median": 40000,
+      "n": 51
+     },
+     {
+      "country": "Serbia",
+      "median": 38613,
+      "n": 10
+     },
+     {
+      "country": "Italy",
+      "median": 37500,
+      "n": 93
+     },
+     {
+      "country": "Slovakia",
+      "median": 33595,
+      "n": 10
+     },
+     {
+      "country": "Ukraine",
+      "median": 32975,
+      "n": 59
+     },
+     {
+      "country": "Croatia",
+      "median": 30000,
+      "n": 11
+     },
+     {
+      "country": "Greece",
+      "median": 26500,
+      "n": 30
+     },
+     {
+      "country": "Turkey",
+      "median": 25103,
+      "n": 18
+     }
+    ],
+    "median": 60000,
+    "n": 2255,
+    "p25": 43167,
+    "p75": 82000
+   },
+   "2026": {
+    "countries": [
+     {
+      "country": "Switzerland",
+      "median": 107413,
+      "n": 57
+     },
+     {
+      "country": "Ireland",
+      "median": 100000,
+      "n": 22
+     },
+     {
+      "country": "Norway",
+      "median": 90798,
+      "n": 29
+     },
+     {
+      "country": "Denmark",
+      "median": 85662,
+      "n": 35
+     },
+     {
+      "country": "United Kingdom",
+      "median": 73966,
+      "n": 214
+     },
+     {
+      "country": "Austria",
+      "median": 72500,
+      "n": 34
+     },
+     {
+      "country": "Germany",
+      "median": 70000,
+      "n": 275
+     },
+     {
+      "country": "Netherlands",
+      "median": 65000,
+      "n": 83
+     },
+     {
+      "country": "Finland",
+      "median": 60000,
+      "n": 17
+     },
+     {
+      "country": "Sweden",
+      "median": 59391,
+      "n": 56
+     },
+     {
+      "country": "Spain",
+      "median": 55867,
+      "n": 48
+     },
+     {
+      "country": "Belgium",
+      "median": 52500,
+      "n": 21
+     },
+     {
+      "country": "Czechia",
+      "median": 50866,
+      "n": 19
+     },
+     {
+      "country": "France",
+      "median": 49400,
+      "n": 140
+     },
+     {
+      "country": "Hungary",
+      "median": 47061,
+      "n": 15
+     },
+     {
+      "country": "Portugal",
+      "median": 45000,
+      "n": 15
+     },
+     {
+      "country": "Bulgaria",
+      "median": 43200,
+      "n": 11
+     },
+     {
+      "country": "Ukraine",
+      "median": 39109,
+      "n": 29
+     },
+     {
+      "country": "Turkey",
+      "median": 35262,
+      "n": 8
+     },
+     {
+      "country": "Italy",
+      "median": 34500,
+      "n": 50
+     },
+     {
+      "country": "Poland",
+      "median": 33523,
+      "n": 33
+     },
+     {
+      "country": "Greece",
+      "median": 31139,
+      "n": 13
+     }
+    ],
+    "median": 64319,
+    "n": 1266,
+    "p25": 48000,
+    "p75": 85369
+   }
+  }
+ }
+}

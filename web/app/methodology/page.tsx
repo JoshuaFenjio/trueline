@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/Seo";
 import { datasetLd, monthYear } from "@/lib/seo";
 import { OFFICIAL, SOC_MAP, ISCO_MAP } from "@/lib/officialStats";
 import { familyLabel } from "@/lib/roleNames";
+import { DEV_SURVEY_META } from "@/lib/devSurvey";
 
 export const revalidate = 3600;
 
@@ -158,6 +159,29 @@ export default async function MethodologyPage() {
               <li>Every other role family: unmapped (no card).</li>
             </ul>
           </details>
+        </div>
+      </section>
+
+      <section id="developer-survey" className="card mt-8 scroll-mt-24" data-dev-survey-method>
+        <h2 className="text-[17px] font-semibold">Developer survey: self-reported pay, shown alongside — never mixed in</h2>
+        <div className="mt-2.5 space-y-3 leading-relaxed text-ink-muted">
+          <p>
+            Some role pages carry a second dashed card, &ldquo;Developer survey (self-reported, YEAR)&rdquo;. It comes from the{" "}
+            <a href={DEV_SURVEY_META.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">Stack Overflow Annual Developer Survey</a>{" "}
+            ({DEV_SURVEY_META.years.join(", ")}): what developers told the survey they earn, not what an employer advertised.
+          </p>
+          <ul className="list-disc space-y-1 pl-5">
+            <li><b>Who counts.</b> Respondents in a European country who are employed full-time (part-time hours and full-time students are left out).</li>
+            <li><b>What is measured.</b> Total annual compensation as reported (salary plus bonuses), so it runs differently from our base-only figures.</li>
+            <li><b>Euros.</b> Euro-paid answers are used as given; the rest use the survey&rsquo;s own USD conversion, turned into euros at the same rate the survey applied to euro answers that year.</li>
+            <li><b>Roles.</b> A survey job option is matched to one of our roles only when it is clearly the same job (e.g. &ldquo;Developer, back-end&rdquo; → Backend Engineer). Broad options such as &ldquo;Data scientist or machine learning specialist&rdquo; or &ldquo;Architect&rdquo; are not matched at all.</li>
+            <li><b>Gate.</b> A figure shows only with at least {DEV_SURVEY_META.gate} matching respondents — the same bar as our own medians. Answers under €5,000 or over €1m a year are dropped as typos.</li>
+          </ul>
+          <p>These figures never feed any SalaryRadar median, sample gate, ranking, Pay Score or structured data.</p>
+          <p className="text-[13px]">
+            Contains information from the <a href={DEV_SURVEY_META.sourceUrl} target="_blank" rel="noopener noreferrer" className="underline">{DEV_SURVEY_META.source}</a>,
+            which is made available here under the <a href={DEV_SURVEY_META.licenceUrl} target="_blank" rel="noopener noreferrer" className="underline">{DEV_SURVEY_META.licence}</a>.
+          </p>
         </div>
       </section>
 

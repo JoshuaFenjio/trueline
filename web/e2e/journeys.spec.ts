@@ -131,6 +131,16 @@ test("Role page: pay by country sits under the salary range, above latest postin
   expect(map).toBeLessThan(latest);
 });
 
+test("Developer survey card: separate, labelled self-reported, with ODbL attribution", async ({ page }) => {
+  await open(page, "/roles/backend");
+  const card = page.locator("[data-dev-survey]");
+  await expect(card).toContainText(/Developer survey \(self-reported, 20\d\d\)/);
+  await expect(card).toContainText("Open Database License");
+  await expect(card).toContainText("never blended");
+  // Never inside the advertised percentile strip.
+  expect(await page.locator("[data-percentiles] [data-dev-survey]").count()).toBe(0);
+});
+
 test("Compare Wise vs Monzo", async ({ page }) => {
   await open(page, "/compare?companies=wise,monzo");
   await expect(page.getByText("Wise").first()).toBeVisible();

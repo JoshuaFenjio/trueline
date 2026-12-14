@@ -7,6 +7,8 @@ import { Flag } from "@/components/Flag";
 import { Icon } from "@/components/icons";
 import { JsonLd, PercentileStrip, AnswerLead, FaqBlock } from "@/components/Seo";
 import { OfficialStatsCard } from "@/components/OfficialStatsCard";
+import { DevSurveyCard } from "@/components/DevSurveyCard";
+import { devSurveyFor } from "@/lib/devSurvey";
 import { officialForRoleCountry } from "@/lib/officialStats";
 import { familyLabel } from "@/lib/roleNames";
 import { isManagementLevel } from "@/lib/levels";
@@ -154,6 +156,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
           </section>
 
           {hub.kind === "country" && (() => { const fig = officialForRoleCountry(hub.role, hub.place); return fig ? <OfficialStatsCard fig={fig} /> : null; })()}
+          {hub.kind === "country" && (() => { const fig = devSurveyFor(hub.role, hub.place); return fig ? <DevSurveyCard fig={fig} label={familyLabel(hub.role)} /> : null; })()}
 
           {faqs.length > 0 && <FaqBlock faqs={faqs} />}
 
