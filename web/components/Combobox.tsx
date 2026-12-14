@@ -7,7 +7,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 // clear row (placeholder text) is always offered so it doubles as a dropdown.
 export function Combobox({
   options, value, onChange, placeholder, clearValue = "", className = "", inputClassName = "field w-full px-3 py-2 text-sm",
-  labelOf, optionLabelOf, allowFreeText = false,
+  labelOf, optionLabelOf, allowFreeText = false, limit = 30, ariaLabel,
 }: {
   options: string[]; value: string; onChange: (v: string) => void; placeholder: string;
   clearValue?: string; className?: string; inputClassName?: string;
@@ -24,6 +24,10 @@ export function Combobox({
   // discarded on blur. Filter/picker uses leave this off: there, a value that
   // isn't an option would filter to nothing.
   allowFreeText?: boolean;
+  // Max rows rendered. Short lists (roles, ~60) pass Infinity so the whole
+  // list scrolls; long ones (cities) stay capped and rely on typing.
+  limit?: number;
+  ariaLabel?: string;
 }) {
   const label = labelOf ?? ((v: string) => v);
   const rowLabel = optionLabelOf ?? label;
@@ -55,12 +59,12 @@ export function Combobox({
           return ap - bp || rowLabel(a).localeCompare(rowLabel(b));
         });
     }
-    const rowsOut = opts.slice(0, 30).map((o) => ({ label: rowLabel(o), v: o, clear: false }));
+    const rowsOut = opts.slice(0, limit).map((o) => ({ label: rowLabel(o), v: o, clear: false }));
     // The clear row doubles as "show everything" for filter comboboxes. On a
     // free-text field it is only useful once there is something to clear.
     const showClear = !allowFreeText || value !== clearValue;
     return showClear ? [{ label: placeholder, v: clearValue, clear: true }, ...rowsOut] : rowsOut;
-  }, [input, options, placeholder, clearValue, optionLabelOf, labelOf, allowFreeText, value]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [input, options, placeholder, clearValue, optionLabelOf, labelOf, allowFreeText, value, limit]); // eslint-disable-line react-hooks/exhaustive-deps
 
   function commit(v: string) {
     committedRef.current = true;
@@ -110,6 +114,7 @@ export function Combobox({
         }}
         placeholder={placeholder}
         role="combobox"
+        aria-label={ariaLabel}
         aria-expanded={open}
         aria-autocomplete="list"
         className={inputClassName}

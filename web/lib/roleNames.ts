@@ -60,13 +60,21 @@ export function isGroupFamily(family: string | null | undefined): boolean {
 }
 
 /**
- * Label for type-ahead / suggestion lists, where a bare "Operations" would read
- * as a job title. Groups get an explicit suffix; real roles are left alone.
+ * Label for type-ahead / suggestion lists. Same as familyLabel: the user is
+ * picking a role, so no "— role family" taxonomy suffix.
  */
 export function familySuggestLabel(family: string | null | undefined): string {
-  if (!family) return "";
-  const label = familyLabel(family);
-  return isGroupFamily(family) ? `${label} — role family` : label;
+  return family ? familyLabel(family) : "";
+}
+
+/**
+ * Options for every role selector: alphabetical by the label people read.
+ * "Other" is a bucket, not a role — dropped from pickers, or kept LAST where
+ * someone may genuinely need it (the add-salary form).
+ */
+export function roleOptions(roles: string[], other: "drop" | "last" = "drop"): string[] {
+  const named = roles.filter((r) => r && r !== "Other").sort((a, b) => familyLabel(a).localeCompare(familyLabel(b), "en"));
+  return other === "last" && roles.includes("Other") ? [...named, "Other"] : named;
 }
 
 // ---------------------------------------------------------------------------

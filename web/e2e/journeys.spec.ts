@@ -144,7 +144,7 @@ test("Add salary: fill the form up to submit (never submits)", async ({ page }) 
     await box.click(); await box.fill(typed);
     await form.getByRole("option", { name: option }).first().locator("button").dispatchEvent("mousedown");
   };
-  await pick("Role family", "Software", /Software Engineer/);
+  await pick("Role", "Software", /Software Engineer/);
   await form.locator('input[name="exact_title"]').fill("Senior Software Engineer");
   await pick("Company", "Wise", /^Wise/);
   await form.locator('input[name="base_eur"]').fill("75000");
@@ -166,7 +166,7 @@ test("Every footer link resolves", async ({ page }) => {
 
 test("Pay map role search understands levels and offers Request / Add your salary", async ({ page }) => {
   await open(page, "/");
-  const box = page.getByRole("combobox", { name: "Role family" }).first();
+  const box = page.getByRole("combobox", { name: "Role", exact: true }).first();
   await box.scrollIntoViewIfNeeded();
   await box.click();
   await box.fill("lead data scientist");

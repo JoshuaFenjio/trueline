@@ -13,7 +13,7 @@ import { searchHref } from "@/lib/parseQuery";
 import { levelHeading, type Level } from "@/lib/levels";
 import { Flag } from "@/components/Flag";
 import { eur, slugify } from "@/lib/format";
-import { familyLabel, familySuggestLabel } from "@/lib/roleNames";
+import { familyLabel } from "@/lib/roleNames";
 
 // topojson NAME -> our canonical country name
 const NAME_ALIAS: Record<string, string> = { "Czech Republic": "Czechia" };
@@ -79,7 +79,7 @@ export function EuropePayMap({
     <div className="mb-5 flex flex-wrap items-center gap-3">
       {!hideRoleSelect && (
         <>
-          <label className="text-[11px] text-ink-faint">Role family</label>
+          <label className="text-[11px] text-ink-faint">Role</label>
           <RoleTypeahead roles={data.roles} value={role} onPick={(r, lv) => { pickRole(r); setLevelHint(lv ?? null); }} className="w-52" inputClassName="filter-pill w-full" />
         </>
       )}
@@ -224,7 +224,7 @@ export function EuropePayMap({
             </CountryRow>
           </li>
         ))}
-        {ranked.length === 0 && <li className="px-4 py-6 text-sm text-ink-faint">No country clears the 8-salaried-ad gate for this role family yet.</li>}
+        {ranked.length === 0 && <li className="px-4 py-6 text-sm text-ink-faint">No country clears the 8-salaried-ad gate for this role yet.</li>}
       </ol>
       <Link href="/locations/countries" className="arrow-link flex items-center justify-center gap-1 border-t px-4 py-2.5 text-xs" style={{ borderColor: "var(--border)" }}>
         View all countries <span className="arw">→</span>
@@ -260,13 +260,13 @@ export function EuropePayMap({
             <span className="tnum" style={{ color: finding.deltaPct >= 0 ? "var(--mint)" : "var(--ember)" }}>
               {finding.deltaPct >= 0 ? "+" : ""}{finding.deltaPct}%
             </span>{" "}
-            {finding.deltaPct >= 0 ? "above" : "below"} the European median for {role === "All roles" ? "all role families" : familyLabel(role)}.
+            {finding.deltaPct >= 0 ? "above" : "below"} the European median for {role === "All roles" ? "all roles" : familyLabel(role)}.
           </p>
           <p className="mt-2 text-sm text-ink-muted">
             Median <span className="tnum text-ink">{eur(finding.median)}</span> base here versus{" "}
             <span className="tnum text-ink">{eur(rp.emeaMedian)}</span> across Europe.
           </p>
-          <p className="mt-1 text-sm text-ink-muted">From <span className="tnum text-ink">{finding.n}</span> salaried postings that clear the gate.</p>
+          <p className="mt-1 text-sm text-ink-muted">From <span className="tnum text-ink">{finding.n}</span> salaried ads posted in the last 12 months.</p>
           <div className="mt-5">
             <Link href={`/locations/country/${finding.slug}`} className="pill-btn">
               <span>Explore {finding.country}</span><span className="arw">→</span>
@@ -274,7 +274,7 @@ export function EuropePayMap({
           </div>
         </>
       ) : (
-        <p className="mt-4 text-sm text-ink-muted">Not enough data to name a leader for {role === "All roles" ? "all role families" : familyLabel(role)} yet. We name a leader once a country has 15 salaried ads (the table lists every country from 8).</p>
+        <p className="mt-4 text-sm text-ink-muted">Not enough data to name a leader for {role === "All roles" ? "all roles" : familyLabel(role)} yet. We name a leader once a country has 15 salaried ads (the table lists every country from 8).</p>
       )}
     </div>
   );
@@ -329,7 +329,7 @@ export function EuropePayMap({
                 </CountryRow>
               </li>
             ))}
-            {ranked.length === 0 && <li className="px-4 py-6 text-sm text-ink-faint">No country clears the 8-salaried-ad gate for this role family yet.</li>}
+            {ranked.length === 0 && <li className="px-4 py-6 text-sm text-ink-faint">No country clears the 8-salaried-ad gate for this role yet.</li>}
           </ol>
         </div>
         <div className="hidden lg:block">{mapEl}{legendEl}</div>

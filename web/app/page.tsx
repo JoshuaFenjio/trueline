@@ -286,7 +286,7 @@ export default async function Home({
       {result !== null && (() => {
         const roleLabel = result.role === "Any" ? "All roles" : result.role;
         // Display name; roleLabel stays the canonical key for data lookups + URLs.
-        const roleDisplay = result.role === "Any" ? "All role families" : familyLabel(result.role);
+        const roleDisplay = result.role === "Any" ? "All roles" : familyLabel(result.role);
         const roleRp = europe.data[roleLabel] ?? europe.data["All roles"];
         return (
           <section id="results" className="mx-auto mt-10 max-w-5xl scroll-mt-20">

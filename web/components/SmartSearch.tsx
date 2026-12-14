@@ -48,6 +48,7 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
       if (out.filter((x) => x.kind === "company").length >= 4) break;
     }
     for (const r of roles) {
+      if (r === "Other") continue; // a bucket, not a role
       // Match the stored key OR its display name, so "backend engineer" finds
       // the family stored as "Backend".
       if (`${r} ${familyLabel(r)}`.toLowerCase().includes(s)) {
@@ -112,7 +113,7 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
               shows a broken image. */}
           {s.kind === "company" && <CompanyLogo name={s.label} size={18} rounded="rounded" />}
           <span className="min-w-0 flex-1 truncate">{s.label}</span>
-          <span className="shrink-0 text-[10px] text-ink-faint">{s.kind}</span>
+          <span className="shrink-0 text-[10px] text-ink-faint">{s.kind === "role family" ? "role" : s.kind}</span>
         </button>
       ))}
       {noRoleMatch && (

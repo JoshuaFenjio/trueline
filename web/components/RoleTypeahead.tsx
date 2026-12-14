@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { parseQuery } from "@/lib/parseQuery";
-import { familyLabel, familySuggestLabel } from "@/lib/roleNames";
+import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { levelHeading, type Level } from "@/lib/levels";
 
 // Role picker with the SAME understanding as the main search: lib/parseQuery
@@ -13,7 +13,7 @@ import { levelHeading, type Level } from "@/lib/levels";
 type Sug = { role: string; level?: Level; label: string };
 
 export function RoleTypeahead({
-  roles, value, onPick, placeholder = "All role families", allValue = "All roles", className = "", inputClassName = "",
+  roles, value, onPick, placeholder = "All roles", allValue = "All roles", className = "", inputClassName = "",
 }: {
   roles: string[]; value: string; onPick: (role: string, level?: Level) => void;
   placeholder?: string; allValue?: string; className?: string; inputClassName?: string;
@@ -23,19 +23,22 @@ export function RoleTypeahead({
   const [active, setActive] = useState(-1);
   const qt = q.trim();
 
+  // Every role, alphabetical, "Other" left out; the list scrolls.
+  const sorted = useMemo(() => roleOptions(roles), [roles]);
   const sugs = useMemo<Sug[]>(() => {
     const out: Sug[] = [];
-    if (!qt) return roles.slice(0, 8).map((r) => ({ role: r, label: familySuggestLabel(r) }));
-    const p = parseQuery(qt, { roles, cities: [], companies: [] });
-    if (p.role) out.push({ role: p.role, level: p.level, label: p.level ? levelHeading(p.level, familyLabel(p.role)) : familySuggestLabel(p.role) });
+    if (!qt) return sorted.map((r) => ({ role: r, label: familyLabel(r) }));
+    // The parsed match (which understands levels and synonyms) leads; then
+    // every role whose name contains the text, prefix matches first.
+    const p = parseQuery(qt, { roles: sorted, cities: [], companies: [] });
+    if (p.role && p.role !== "Other") out.push({ role: p.role, level: p.level, label: p.level ? levelHeading(p.level, familyLabel(p.role)) : familyLabel(p.role) });
     const s = qt.toLowerCase();
-    for (const r of roles) {
-      if (out.some((o) => o.role === r && !o.level)) continue;
-      if (`${r} ${familyLabel(r)}`.toLowerCase().includes(s)) out.push({ role: r, label: familySuggestLabel(r) });
-      if (out.length >= 8) break;
-    }
+    const hits = sorted.filter((r) => !out.some((o) => o.role === r && !o.level) && `${r} ${familyLabel(r)}`.toLowerCase().includes(s));
+    const starts = (r: string) => (familyLabel(r).toLowerCase().startsWith(s) || familyLabel(r).toLowerCase().includes(" " + s) ? 0 : 1);
+    hits.sort((a, b) => starts(a) - starts(b));
+    for (const r of hits) out.push({ role: r, label: familyLabel(r) });
     return out;
-  }, [qt, roles]);
+  }, [qt, sorted]);
   const noMatch = qt.length >= 2 && sugs.length === 0;
 
   function pick(s: Sug | null) {
@@ -53,7 +56,7 @@ export function RoleTypeahead({
   return (
     <div className={`relative ${className}`}>
       <input
-        role="combobox" aria-expanded={open} aria-autocomplete="list" aria-label="Role family"
+        role="combobox" aria-expanded={open} aria-autocomplete="list" aria-label="Role"
         value={shown} placeholder={placeholder}
         onFocus={() => { setOpen(true); setQ(""); }}
         onBlur={() => setTimeout(() => setOpen(false), 150)}
@@ -62,7 +65,7 @@ export function RoleTypeahead({
         className={inputClassName}
       />
       {open && (
-        <ul role="listbox" className="surface absolute z-40 mt-1.5 max-h-72 w-72 max-w-[85vw] overflow-auto rounded-xl border p-1 shadow-glow">
+        <ul role="listbox" className="surface absolute z-40 mt-1.5 max-h-80 w-72 max-w-[85vw] overflow-auto rounded-xl border p-1 shadow-glow">
           {!qt && (
             <li role="option" aria-selected={false}>
               <button type="button" onMouseDown={(e) => { e.preventDefault(); pick(null); }} className="w-full rounded-lg px-3 py-2 text-left text-sm text-ink-muted hover:bg-[var(--surface-3)]">{placeholder}</button>

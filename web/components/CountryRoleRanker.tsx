@@ -2,7 +2,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Combobox } from "./Combobox";
-import { familyLabel, familySuggestLabel } from "@/lib/roleNames";
+import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { Flag } from "./Flag";
 import { eur, slugify } from "@/lib/format";
 import type { EuropePayData } from "@/lib/data";
@@ -11,6 +11,7 @@ import type { EuropePayData } from "@/lib/data";
 // gate (n>=8) as the homepage Europe pay map's role selector, standalone here.
 export function CountryRoleRanker({ data }: { data: EuropePayData }) {
   const [role, setRole] = useState("All roles");
+  const options = useMemo(() => roleOptions(data.roles), [data.roles]);
   const rp = data.data[role] ?? data.data["All roles"];
   const ranked = useMemo(
     () => [...rp.countries].filter((c) => c.median != null).sort((a, b) => b.median! - a.median!),
@@ -22,18 +23,19 @@ export function CountryRoleRanker({ data }: { data: EuropePayData }) {
     <div className="surface rounded-card p-5">
       <div className="flex flex-wrap items-center gap-3">
         <Combobox
-          options={data.roles}
+          options={options}
           value={role}
           onChange={(v) => setRole(v || "All roles")}
           labelOf={familyLabel}
-          optionLabelOf={familySuggestLabel}
-          placeholder="All role families"
+          placeholder="All roles"
+          ariaLabel="Role"
+          limit={Infinity}
           clearValue="All roles"
           className="w-56"
           inputClassName="filter-pill w-full"
         />
         <span className="text-xs text-ink-faint">
-          Ranked by median base for {role === "All roles" ? "all role families" : familyLabel(role)} · gated at 8 salaried job ads
+          Ranked by median base for {role === "All roles" ? "all roles" : familyLabel(role)} · gated at 8 salaried job ads
         </span>
         <span className="tnum ml-auto text-xs text-ink-faint">European median {eur(rp.emeaMedian)}</span>
       </div>
@@ -56,7 +58,7 @@ export function CountryRoleRanker({ data }: { data: EuropePayData }) {
           </li>
         ))}
         {ranked.length === 0 && (
-          <li className="py-6 text-center text-sm text-ink-faint">No country clears the 8-salaried-ad gate for this role family yet.</li>
+          <li className="py-6 text-center text-sm text-ink-faint">No country clears the 8-salaried-ad gate for this role yet.</li>
         )}
       </ol>
     </div>

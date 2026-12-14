@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Combobox } from "@/components/Combobox";
 import { PrimaryButton } from "@/components/ui";
 import { Icon } from "@/components/icons";
-import { familySuggestLabel, familyLabel } from "@/lib/roleNames";
+import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { LEVELS, isManagementLevel, type Level } from "@/lib/levels";
 
 export interface AddOptions {
@@ -52,14 +52,15 @@ export function AddSalaryForm({
       <input type="hidden" name="country" value={country} />
 
       <Row>
-        <Field label="Role family *" hint="Pick the closest — we'll refine it from your exact title.">
+        <Field label="Role *" hint="Pick the closest — we'll refine it from your exact title.">
           <Combobox
-            options={options.roles}
+            options={roleOptions(options.roles, "last")}
             value={role}
             onChange={setRole}
             labelOf={familyLabel}
-            optionLabelOf={familySuggestLabel}
-            placeholder="Search role families…"
+            placeholder="Search roles…"
+            ariaLabel="Role"
+            limit={Infinity}
             inputClassName="field w-full px-3 py-3"
             allowFreeText
           />
