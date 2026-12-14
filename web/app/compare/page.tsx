@@ -1,8 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getCompanyBySlug, getCompaniesBoard, isConfigured } from "@/lib/data";
+import { getCompanyBySlug, getCompaniesBoard, getCompareRole, roleFromSlug, isConfigured } from "@/lib/data";
 import type { CompanyDetail } from "@/lib/data";
 import { CompareBuilder } from "@/components/CompareBuilder";
+import { CompareRolePicker } from "@/components/CompareRolePicker";
+import { Flag } from "@/components/Flag";
+import type { PostingVM } from "@/lib/postings";
 import { ShareButton } from "@/components/ShareButton";
 import { CompanyHiresMap } from "@/components/CompanyHiresMap";
 import { CompanyLogo } from "@/components/CompanyLogo";
@@ -11,23 +14,50 @@ import { Breadcrumbs } from "@/components/blocks";
 import { Icon } from "@/components/icons";
 import { familyLabel } from "@/lib/roleNames";
 import { scoreColor } from "@/components/ui";
-import { eur, pct } from "@/lib/format";
+import { eur, eurK, pct, slugify, timeAgoMs } from "@/lib/format";
 import { SITE_URL as SITE } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-function parseSlugs(sp: { companies?: string }): string[] {
+type SP = { companies?: string; role?: string };
+function parseSlugs(sp: SP): string[] {
   return (sp.companies || "").split(",").map((s) => s.trim()).filter(Boolean).slice(0, 3);
 }
+// ?role= takes a slug ("data-engineer"); "Other" is a bucket, not a role.
+async function parseRole(sp: SP): Promise<string | null> {
+  if (!sp.role) return null;
+  const r = await roleFromSlug(slugify(sp.role));
+  return r && r !== "Other" ? r : null;
+}
 
-export async function generateMetadata({ searchParams }: { searchParams: { companies?: string } }): Promise<Metadata> {
+export async function generateMetadata({ searchParams }: { searchParams: SP }): Promise<Metadata> {
   const slugs = parseSlugs(searchParams);
+  const role = await parseRole(searchParams);
   if (slugs.length < 2) return { title: "Compare companies", alternates: { canonical: "/compare" }, description: "Compare tech companies side by side on pay, transparency and role-by-role medians." };
   const cos = (await Promise.all(slugs.map((s) => getCompanyBySlug(s)))).filter(Boolean) as CompanyDetail[];
   const names = cos.map((c) => c.company);
-  const title = `${names.join(" vs ")}: who pays more?`;
+  const forRole = role ? ` for ${familyLabel(role)}` : "";
+  const title = `${names.join(" vs ")}${forRole}: who pays more?`;
   const og = `/og?kicker=${encodeURIComponent("Compare · Europe")}&title=${encodeURIComponent(names.join(" vs "))}&value=${encodeURIComponent("Pay, transparency and role medians")}`;
-  return { title, alternates: { canonical: `/compare?companies=${[...slugs].sort().join(",")}` }, description: `${names.join(", ")} compared on Pay Score, median base, transparency and role-by-role pay.`, openGraph: { title: `${title} · SalaryRadar`, images: [og] }, twitter: { card: "summary_large_image", images: [og] } };
+  return { title, alternates: { canonical: `/compare?companies=${[...slugs].sort().join(",")}${role ? `&role=${slugify(role)}` : ""}` }, description: `${names.join(", ")} compared on Pay Score, median base, transparency and role-by-role pay.`, openGraph: { title: `${title} · SalaryRadar`, images: [og] }, twitter: { card: "summary_large_image", images: [og] } };
+}
+
+// One posting, sized for a narrow comparison card: title on its own line(s),
+// then place · age, then the band — nothing squeezed side by side.
+function CompactPosting({ p }: { p: PostingVM }) {
+  const where = p.city ?? p.country ?? (p.remote ? "Remote" : "");
+  const pay = p.lo != null && p.hi != null ? (p.lo === p.hi ? eurK(p.lo) : `${eurK(p.lo)}–${eurK(p.hi)}`) : p.midpoint != null ? eurK(p.midpoint) : null;
+  const ago = p.dateMs ? timeAgoMs(p.dateMs) : "";
+  const title = p.url ? <a href={p.url} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)]">{p.title}</a> : p.title;
+  return (
+    <li className="border-t py-2.5 first:border-t-0" style={{ borderColor: "var(--border)" }}>
+      <div className="text-[13px] font-medium leading-snug">{title}</div>
+      <div className="mt-1 flex items-center justify-between gap-2 text-[12px]">
+        <span className="flex min-w-0 items-center gap-1.5 text-ink-faint">{p.country && <Flag country={p.country} />}<span className="truncate">{[where, ago].filter(Boolean).join(" · ")}</span></span>
+        {pay && <span className="tnum shrink-0 font-medium">{pay}</span>}
+      </div>
+    </li>
+  );
 }
 
 function recencyDays(c: CompanyDetail): number | null {
@@ -38,11 +68,17 @@ function recencyDays(c: CompanyDetail): number | null {
 function tier(n: number, hi: number, mid: number) { return n >= hi ? "High" : n >= mid ? "Medium" : "Low"; }
 function tierColor(t: string) { return t === "High" ? "var(--mint)" : t === "Medium" ? "var(--accent)" : "var(--ink-faint)"; }
 
-export default async function ComparePage({ searchParams }: { searchParams: { companies?: string } }) {
+export default async function ComparePage({ searchParams }: { searchParams: SP }) {
   if (!isConfigured) return <p className="py-24 text-center text-ink-muted">Supabase not configured.</p>;
   const slugs = parseSlugs(searchParams);
-  const [cosRaw, board] = await Promise.all([Promise.all(slugs.map((s) => getCompanyBySlug(s))), getCompaniesBoard()]);
+  const [cosRaw, board, role] = await Promise.all([Promise.all(slugs.map((s) => getCompanyBySlug(s))), getCompaniesBoard(), parseRole(searchParams)]);
   const cos = cosRaw.filter(Boolean) as CompanyDetail[];
+  // Roles worth offering: any role at least one of these companies has a
+  // salaried ad for. The chosen role is always offered, even if thin.
+  const roleChoices = [...new Set([...cos.flatMap((c) => c.roles.filter((r) => r.salariedN > 0).map((r) => r.role)), ...(role ? [role] : [])])];
+  const byRole = role && cos.length >= 2 ? await getCompareRole(cos.map((c) => ({ company: c.company, slug: c.slug })), role) : null;
+  const bestRole = byRole ? Math.max(0, ...byRole.map((r) => r.median ?? 0)) : 0;
+  const cols = cos.length >= 3 ? "lg:grid-cols-3" : "lg:grid-cols-2";
   const all = board.map((c) => ({ name: c.company, slug: c.slug }));
 
   const sectorMid = new Map<string, number[]>();
@@ -50,7 +86,7 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
   const sectorAvg = (s: string) => { const v = sectorMid.get(s) || []; return v.length ? v.reduce((x, y) => x + y, 0) / v.length : 0; };
 
   const roleCount = new Map<string, number>();
-  for (const c of cos) for (const r of c.roles) if (r.companyMedian != null) roleCount.set(r.role, (roleCount.get(r.role) || 0) + 1);
+  for (const c of cos) for (const r of c.roles) if (r.companyMedian != null && r.role !== "Other") roleCount.set(r.role, (roleCount.get(r.role) || 0) + 1);
   const roles = [...roleCount.entries()].filter(([, n]) => n >= 2).map(([r]) => r).slice(0, 10);
   const roleMed = (c: CompanyDetail, role: string) => c.roles.find((r) => r.role === role)?.companyMedian ?? null;
 
@@ -99,6 +135,41 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
                 </div>
               </section>
 
+              <section id="by-role" className="scroll-mt-24" data-compare-role>
+                <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+                  <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.briefcase size={15} /></span><span className="text-[15px] font-semibold">{role ? <>Compare for <span className="text-[var(--accent)]">{familyLabel(role)}</span></> : "Compare by role"}</span></div>
+                  <CompareRolePicker roles={roleChoices} role={role} companies={cos.map((c) => c.slug)} />
+                </div>
+                {!byRole ? (
+                  <p className="card text-sm text-ink-muted">Pick a role to see each company&rsquo;s median, range and salaried postings for it side by side.</p>
+                ) : (
+                  <div className={`grid gap-4 ${cols}`}>
+                    {byRole.map((r) => (
+                      <div key={r.slug} className="card flex min-w-0 flex-col">
+                        <Link href={`/companies/${r.slug}`} className="flex items-center gap-2.5 hover:text-[var(--accent)]"><CompanyLogo name={r.company} size={24} /><span className="font-medium">{r.company}</span></Link>
+                        {r.median != null ? (
+                          <>
+                            <div className="mt-3 text-[11px] text-ink-faint">Median advertised base</div>
+                            <div className="tnum text-2xl font-semibold" style={{ color: byRole.filter((x) => x.median != null).length > 1 && r.median === bestRole ? "var(--mint)" : undefined }}>{eur(r.median)}</div>
+                            <div className="tnum mt-1 text-[12px] text-ink-muted">Range {eur(r.lo)}–{eur(r.hi)} <span className="text-ink-faint">(lowest–highest ad)</span></div>
+                            <div className="tnum mt-0.5 text-[12px] text-ink-faint">n = {r.n} salaried ads, last 12 months</div>
+                          </>
+                        ) : (
+                          <>
+                            <div className="mt-3 text-lg font-semibold text-ink-muted">Not enough yet</div>
+                            <div className="tnum mt-1 text-[12px] text-ink-faint">{r.n === 0 ? "No" : `Only ${r.n}`} salaried {familyLabel(role!)} ad{r.n === 1 ? "" : "s"} in the last 12 months; a company median needs 3.</div>
+                          </>
+                        )}
+                        <div className="mt-4 border-t pt-3" style={{ borderColor: "var(--border)" }}>
+                          <div className="text-[12px] font-medium">Open salaried postings{r.openSalaried > r.postings.length ? ` · latest ${r.postings.length} of ${r.openSalaried}` : r.openSalaried ? ` · ${r.openSalaried}` : ""}</div>
+                          {r.postings.length ? <ul className="mt-1">{r.postings.map((p, i) => <CompactPosting key={(p.url ?? p.title) + i} p={p} />)}</ul> : <p className="mt-2 text-[13px] text-ink-faint">No open salaried {familyLabel(role!)} ads at {r.company} right now.</p>}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </section>
+
               <section>
                 <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.shield size={15} /></span><span className="text-[15px] font-semibold">Transparency &amp; data quality</span></div>
                 <div className="card overflow-x-auto !p-0">
@@ -117,10 +188,10 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
 
               {roles.length > 0 && (
                 <section>
-                  <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.briefcase size={15} /></span><span className="text-[15px] font-semibold">Median by role family</span></div>
+                  <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.briefcase size={15} /></span><span className="text-[15px] font-semibold">Median by role</span></div>
                   <div className="card overflow-x-auto !p-0">
                     <table className="w-full min-w-[420px] text-sm">
-                      <thead><tr className="border-b" style={{ borderColor: "var(--border)" }}><th className="px-5 py-3 text-left text-[12px] font-normal text-ink-faint">Role family</th>{cos.map((c) => <th key={c.slug} className="px-5 py-3 text-right font-medium">{c.company}</th>)}</tr></thead>
+                      <thead><tr className="border-b" style={{ borderColor: "var(--border)" }}><th className="px-5 py-3 text-left text-[12px] font-normal text-ink-faint">Role</th>{cos.map((c) => <th key={c.slug} className="px-5 py-3 text-right font-medium">{c.company}</th>)}</tr></thead>
                       <tbody>
                         {roles.map((role) => {
                           const vals = cos.map((c) => roleMed(c, role));
@@ -138,17 +209,6 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
                 </section>
               )}
 
-              <section>
-                <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.globe size={15} /></span><span className="text-[15px] font-semibold">Hiring footprint</span></div>
-                <div className="grid gap-4 md:grid-cols-3">
-                  {cos.map((c) => (
-                    <div key={c.slug} className="card !p-3">
-                      <div className="px-1 pb-2 text-[13px] font-medium">{c.company}</div>
-                      {c.markets.length ? <CompanyHiresMap company={c.company} markets={c.markets} offices={c.offices} /> : <p className="px-1 pb-2 text-sm text-ink-faint">No location data.</p>}
-                    </div>
-                  ))}
-                </div>
-              </section>
             </div>
           )}
         </div>
@@ -156,7 +216,7 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
         <aside className="space-y-6 lg:sticky lg:top-20 lg:self-start">
           <div className="card">
             <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.scale size={15} /></span><span className="text-[15px] font-semibold">Companies</span></div>
-            <div className="mt-4"><CompareBuilder all={all} selected={cos.map((c) => c.slug)} /></div>
+            <div className="mt-4"><CompareBuilder all={all} selected={cos.map((c) => c.slug)} role={role ? slugify(role) : null} /></div>
           </div>
           {cos.length >= 2 && (
             <div className="card">
@@ -174,6 +234,24 @@ export default async function ComparePage({ searchParams }: { searchParams: { co
           )}
         </aside>
       </div>
+
+      {/* Hiring footprint spans the full width: one card per company, map on
+          top and the country table below it; side by side from 1024px,
+          stacked under it. */}
+      {cos.length >= 2 && (
+        <section className="mt-10" data-footprint>
+          <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.globe size={15} /></span><span className="text-[15px] font-semibold">Hiring footprint</span><span className="text-[12px] text-ink-faint">· job ads by country, last 12 months</span></div>
+          <div className={`grid gap-4 ${cols}`}>
+            {cos.map((c) => (
+              <div key={c.slug} className="card min-w-0">
+                <Link href={`/companies/${c.slug}`} className="mb-3 flex items-center gap-2.5 hover:text-[var(--accent)]"><CompanyLogo name={c.company} size={24} /><span className="font-medium">{c.company}</span></Link>
+                {c.markets.length ? <CompanyHiresMap company={c.company} markets={c.markets} offices={c.offices} variant="stacked" /> : <p className="text-sm text-ink-faint">No location data.</p>}
+              </div>
+            ))}
+          </div>
+          <p className="mt-3 text-[12px] text-ink-faint">European markets only; we have no pay data for markets outside Europe.</p>
+        </section>
+      )}
     </div>
   );
 }

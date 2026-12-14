@@ -4,14 +4,15 @@ import { useRouter } from "next/navigation";
 
 interface Co { name: string; slug: string }
 
-export function CompareBuilder({ all, selected }: { all: Co[]; selected: string[] }) {
+export function CompareBuilder({ all, selected, role }: { all: Co[]; selected: string[]; role?: string | null }) {
   const router = useRouter();
   const [q, setQ] = useState("");
   const chosen = selected.map((s) => all.find((a) => a.slug === s)).filter(Boolean) as Co[];
 
   function go(slugs: string[]) {
     const uniq = Array.from(new Set(slugs)).slice(0, 3);
-    router.push(uniq.length ? `/compare?companies=${uniq.join(",")}` : "/compare");
+    // Keep the chosen role (?role=) while companies change.
+    router.push(uniq.length ? `/compare?companies=${uniq.join(",")}${role ? `&role=${role}` : ""}` : "/compare");
   }
   const add = (slug: string) => { setQ(""); go([...selected, slug]); };
   const remove = (slug: string) => go(selected.filter((s) => s !== slug));

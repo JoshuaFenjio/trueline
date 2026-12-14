@@ -128,6 +128,25 @@ test("Compare Wise vs Monzo", async ({ page }) => {
   await expect(page.getByText("Pay Score").first()).toBeVisible();
 });
 
+test("Compare: hiring footprint names every country, no sideways scroll", async ({ page }) => {
+  await open(page, "/compare?companies=wise,monzo");
+  const fp = page.locator("[data-footprint]");
+  await expect(fp).toContainText("United Kingdom");
+  await expect(fp.locator("svg").first()).toBeVisible(); // the map shows at every width
+  await expectNoSidewaysScroll(page);
+});
+
+test("Compare by role: ?role= deep link shows each company's figure or 'Not enough yet'", async ({ page }) => {
+  await open(page, "/compare?companies=wise,monzo&role=software-engineer");
+  const sec = page.locator("[data-compare-role]");
+  await expect(sec).toContainText("Compare for Software Engineer");
+  for (const co of ["Wise", "Monzo"]) await expect(sec).toContainText(co);
+  // Every company card is either a median (with n) or an honest "not enough yet".
+  const text = await sec.innerText();
+  expect((text.match(/Median advertised base|Not enough yet/g) || []).length).toBeGreaterThanOrEqual(2);
+  await expectNoSidewaysScroll(page);
+});
+
 test("Leaderboards list countries and companies", async ({ page }) => {
   await open(page, "/leaderboards");
   await expect(page.locator("h1")).toBeVisible();

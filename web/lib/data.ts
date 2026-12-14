@@ -1168,6 +1168,31 @@ export async function getCompare(slugs: string[]): Promise<CompareCompany[]> {
   return out;
 }
 
+// Compare by role — one role across 2–3 companies ("Wise vs Monzo for Data
+// Engineer"). Median and range publish at the company gate (n >= 3 salaried
+// ads in the 12-month window), else the cell says "not enough yet". The
+// postings are the company's OPEN salaried ads for that role.
+export interface CompareRoleCell {
+  company: string; slug: string;
+  n: number; median: number | null; lo: number | null; hi: number | null;
+  postings: PostingVM[]; openSalaried: number;
+}
+export async function getCompareRole(companies: { company: string; slug: string }[], role: string): Promise<CompareRoleCell[]> {
+  const rows = await getData();
+  return companies.map(({ company, slug }) => {
+    const mine = (p: Posting) => p.company === company && p.roleFamily === role && p.annual !== null;
+    const vals = usable(rows).filter(mine).map((p) => p.annual).sort((a, b) => a - b);
+    const ok = vals.length >= N_COMPANY;
+    return {
+      company, slug, n: vals.length,
+      median: ok ? Math.round(median(vals)) : null,
+      lo: ok ? vals[0] : null, hi: ok ? vals[vals.length - 1] : null,
+      postings: latestFor(rows, mine, 6),
+      openSalaried: rows.filter((p) => p.active && mine(p)).length,
+    };
+  });
+}
+
 // ---------------------------------------------------------------------------
 // City map data — salaried count + median per city (for the EMEA bubble map).
 // ---------------------------------------------------------------------------
