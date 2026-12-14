@@ -23,7 +23,8 @@ for (const [target, from] of ROUTES) {
   const fb = [], ct = [];
   for (let i = 0; i < RUNS; i++) {
     const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-    await page.goto(BASE + from + (from.includes("?") ? "&" : "?") + "t=" + Date.now() + i, { waitUntil: "networkidle" });
+    await page.goto(BASE + from + (from.includes("?") ? "&" : "?") + "t=" + Date.now() + i, { waitUntil: "load", timeout: 60000 });
+    await page.waitForTimeout(2500); // settle (networkidle can hang on a slow background prefetch)
     const link = page.locator(`a[href="${target}"]:visible`).first();
     await link.scrollIntoViewIfNeeded();
     await page.waitForTimeout(1000);
