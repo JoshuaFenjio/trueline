@@ -1,10 +1,25 @@
 "use client";
 import { useEffect } from "react";
+import { useRouter } from "next/navigation";
 
 // Progressive enhancement over the <details>-based nav menus: opening one closes
 // the others, a click outside closes all, Escape closes all. Without JS the
 // <details> menus still open/close on click (no-JS fallback intact).
 export function NavEnhancer() {
+  const router = useRouter();
+  // Prefetch every internal link in the header once the browser is idle.
+  // <Link> only prefetches links it sees in the viewport, and the menu links
+  // live inside closed <details>, so the first click on "Salaries → Roles"
+  // used to wait on the server.
+  useEffect(() => {
+    const go = () => {
+      const hrefs = new Set(Array.from(document.querySelectorAll<HTMLAnchorElement>("header a[href^='/']")).map((a) => a.getAttribute("href")!));
+      hrefs.forEach((h) => router.prefetch(h));
+    };
+    const w = window as any;
+    const id = w.requestIdleCallback ? w.requestIdleCallback(go, { timeout: 3000 }) : setTimeout(go, 1500);
+    return () => (w.cancelIdleCallback ? w.cancelIdleCallback(id) : clearTimeout(id));
+  }, [router]);
   useEffect(() => {
     const menus = () => Array.from(document.querySelectorAll("details[data-navmenu]")) as HTMLDetailsElement[];
     const onToggle = (e: Event) => {

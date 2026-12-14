@@ -16,6 +16,10 @@ import { eur, eurK, slugify } from "@/lib/format";
 
 export const revalidate = 3600;
 export const dynamicParams = true;
+// Nothing pre-built; each page renders on its first visit and is then served
+// from the ISR cache for the hour. Without this, Next 14 rendered these routes
+// on EVERY request (2-3 s per click).
+export async function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: { params: { city: string } }): Promise<Metadata> {
   const city = await cityFromSlug(params.city);

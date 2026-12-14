@@ -29,6 +29,10 @@ function tierColor(t: string) { return t === "High" ? "var(--mint)" : t === "Med
 
 export const revalidate = 3600;
 export const dynamicParams = true;
+// Nothing pre-built; each page renders on its first visit and is then served
+// from the ISR cache for the hour. Without this, Next 14 rendered these routes
+// on EVERY request (2-3 s per click).
+export async function generateStaticParams() { return []; }
 
 function ordinal(n: number): string {
   const s = ["th", "st", "nd", "rd"], v = n % 100;

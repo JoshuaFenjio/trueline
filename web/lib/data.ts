@@ -98,7 +98,23 @@ const _fetchShard = unstable_cache(
 // cache(): one load per server request. Pages and routes call several helpers
 // that each call getData(); without this every call re-read and re-parsed all
 // shards from the data cache (/search did it 7 times: 10-65 s per query).
+// The stitched corpus is also kept in process memory for a few minutes. The
+// cached helpers at the bottom of this file each run in their own
+// unstable_cache scope, where React's per-request cache() doesn't reach — so
+// without this every helper re-read and re-parsed all ~32 shards (~64k rows),
+// which stalled the build and cost warm instances seconds per page. Shards
+// still revalidate hourly; this adds at most MEM_TTL of staleness.
+const MEM_TTL = 10 * 60 * 1000;
+let mem: { at: number; rows: Promise<Posting[]> } | null = null;
 export const getData = cache(async function getData(): Promise<Posting[]> {
+  if (mem && Date.now() - mem.at < MEM_TTL) return mem.rows;
+  const rows = loadCorpus();
+  mem = { at: Date.now(), rows };
+  derived.clear(); // results computed from the previous corpus (see memo)
+  rows.catch(() => { if (mem?.rows === rows) mem = null; }); // never keep a failed load
+  return rows;
+});
+async function loadCorpus(): Promise<Posting[]> {
   // Parallel cached shards, stitched. Warm requests hit N small cache entries
   // (no Supabase round-trip); id ordering keeps shard windows deterministic
   // across requests so the same rows land in the same shard.
@@ -114,7 +130,7 @@ export const getData = cache(async function getData(): Promise<Posting[]> {
   if (shards[SHARDS - 1].length >= SHARD_ROWS * 0.9) console.error(`[data] shard capacity nearly exhausted: raise SHARDS (${SHARDS})`);
   // Reposts collapse to one ad (company + normalised title + location + band).
   return dedupeReposts(shards.flat());
-});
+}
 
 const usable = (rows: Posting[]) => rows.filter((r) => r.annual !== null) as (Posting & { annual: number })[];
 
@@ -175,7 +191,7 @@ export const getLastRefreshed = unstable_cache(
 // ---------------------------------------------------------------------------
 // Live stats (home pill)
 // ---------------------------------------------------------------------------
-export const getLiveStats = async () => {
+const _getLiveStats = async () => {
   const rows = await getData();
   const u = usable(rows);
   return {
@@ -264,19 +280,19 @@ const _companiesBoard = async (): Promise<CompanyStat[]> => {
 // ---------------------------------------------------------------------------
 // Lists / reverse lookups
 // ---------------------------------------------------------------------------
-export const getRoleFamilies = async (): Promise<string[]> => {
+const _getRoleFamilies = async (): Promise<string[]> => {
   const rows = await getData();
   const c = new Map<string, number>();
   for (const r of usable(rows)) c.set(r.roleFamily, (c.get(r.roleFamily) || 0) + 1);
   return [...c.entries()].sort((a, b) => b[1] - a[1]).map(([k]) => k);
 };
-export const getCityList = async (): Promise<{ city: string; n: number }[]> => {
+const _getCityList = async (): Promise<{ city: string; n: number }[]> => {
   const rows = await getData();
   const c = new Map<string, number>();
   for (const r of usable(rows)) if (r.city) c.set(r.city, (c.get(r.city) || 0) + 1);
   return [...c.entries()].map(([city, n]) => ({ city, n })).sort((a, b) => b.n - a.n);
 };
-export const getCountryList = async (): Promise<{ country: string; n: number }[]> => {
+const _getCountryList = async (): Promise<{ country: string; n: number }[]> => {
   const rows = await getData();
   const c = new Map<string, number>();
   for (const r of usable(rows)) if (r.country) c.set(r.country, (c.get(r.country) || 0) + 1);
@@ -300,9 +316,9 @@ function indexBy(rows: Posting[], key: (p: Posting) => string | null): IndexEnti
     }))
     .sort((a, b) => (b.median ?? 0) - (a.median ?? 0) || b.n - a.n);
 }
-export const getRoleIndex = async (): Promise<IndexEntity[]> => indexBy(await getData(), (p) => p.roleFamily);
+const _getRoleIndex = async (): Promise<IndexEntity[]> => indexBy(await getData(), (p) => p.roleFamily);
 // Most-active roles by new postings in the last 30 days (real recency signal).
-export const getRoleActivity = async (): Promise<{ role: string; slug: string; recentN: number }[]> => {
+const _getRoleActivity = async (): Promise<{ role: string; slug: string; recentN: number }[]> => {
   const rows = await getData();
   const now = Date.now(), cutoff = now - 30 * 24 * 60 * 60 * 1000;
   const m = new Map<string, number>();
@@ -312,8 +328,8 @@ export const getRoleActivity = async (): Promise<{ role: string; slug: string; r
   }
   return [...m.entries()].map(([role, recentN]) => ({ role, slug: slugify(role), recentN })).sort((a, b) => b.recentN - a.recentN);
 };
-export const getCountryIndex = async (): Promise<IndexEntity[]> => indexBy(await getData(), (p) => p.country);
-export const getCityIndex = async (): Promise<IndexEntity[]> => indexBy(await getData(), (p) => p.city);
+const _getCountryIndex = async (): Promise<IndexEntity[]> => indexBy(await getData(), (p) => p.country);
+const _getCityIndex = async (): Promise<IndexEntity[]> => indexBy(await getData(), (p) => p.city);
 
 // Europe pay map — per-role country medians + top payers, for the choropleth.
 // eurMedian/eurN describe the SAME country using ONLY natively-EUR postings (no
@@ -356,7 +372,7 @@ function rolePay(rows: (Posting & { annual: number })[]): RolePay {
   return { emeaMedian, eurEmeaMedian, countries };
 }
 
-export const getEuropePayData = async (): Promise<EuropePayData> => {
+const _getEuropePayData = async (): Promise<EuropePayData> => {
   const all = usable(await getData());
   const roles = await getRoleFamilies();
   const data: Record<string, RolePay> = { "All roles": rolePay(all) };
@@ -365,7 +381,7 @@ export const getEuropePayData = async (): Promise<EuropePayData> => {
 };
 
 // Salaried postings per sector — for the homepage sector chip row.
-export const getSectorCounts = async (): Promise<{ sector: Sector; n: number }[]> => {
+const _getSectorCounts = async (): Promise<{ sector: Sector; n: number }[]> => {
   const rows = await getData();
   const m = new Map<Sector, number>();
   for (const r of usable(rows)) m.set(r.sector, (m.get(r.sector) || 0) + 1);
@@ -439,15 +455,15 @@ async function activeNames(kind: "city" | "country"): Promise<string[]> {
   return [...c.entries()].filter(([, n]) => n >= PRESENCE).map(([k]) => k);
 }
 
-export async function roleFromSlug(slug: string): Promise<string | null> {
+async function _roleFromSlug(slug: string): Promise<string | null> {
   const rows = await getData();
   const roles = [...new Set(rows.map((r) => r.roleFamily))];
   return roles.find((r) => slugify(r) === slug) || null;
 }
-export async function cityFromSlug(slug: string): Promise<string | null> {
+async function _cityFromSlug(slug: string): Promise<string | null> {
   return (await activeNames("city")).find((c) => slugify(c) === slug) || null;
 }
-export async function countryFromSlug(slug: string): Promise<string | null> {
+async function _countryFromSlug(slug: string): Promise<string | null> {
   return (await activeNames("country")).find((c) => slugify(c) === slug) || null;
 }
 
@@ -507,7 +523,7 @@ export interface Leaderboards {
   roles: string[];
 }
 
-export const getLeaderboards = async (): Promise<Leaderboards> => {
+const _getLeaderboards = async (): Promise<Leaderboards> => {
   const rows = await getData();
   const roles = await getRoleFamilies();
   // Companies that actually have a detail page (clear the board's 3-salaried
@@ -551,7 +567,7 @@ export const getLeaderboards = async (): Promise<Leaderboards> => {
 };
 
 // Countries ranked for a given role (leaderboard "which countries pay most").
-export async function countriesForRole(role: string): Promise<RankRow[]> {
+async function _countriesForRole(role: string): Promise<RankRow[]> {
   const rows = await getData();
   return rankCountriesBy(rows, (p) => p.roleFamily === role);
 }
@@ -559,7 +575,7 @@ export async function countriesForRole(role: string): Promise<RankRow[]> {
 // Country leaderboard — median base (gated n>=8) + transparency % (disclosed of
 // tracked, at country level) + flag code. Sorted by median. All live-derived.
 export interface CountryRank { country: string; code: string | null; median: number; n: number; disclosurePct: number | null; disclosureBase: number; trackedN: number }
-export const getCountryLeaderboard = async (): Promise<CountryRank[]> => {
+const _getCountryLeaderboard = async (): Promise<CountryRank[]> => {
   const rows = await getData();
   const byCountry = new Map<string, Posting[]>();
   for (const r of rows) { if (!r.country) continue; const a = byCountry.get(r.country) || []; a.push(r); byCountry.set(r.country, a); }
@@ -589,7 +605,7 @@ export interface RoleHub {
   trend: Trend;
   dist: number[]; // sorted salaried annual base values, for the distribution curve
 }
-export async function getRoleHub(role: string): Promise<RoleHub> {
+async function _getRoleHub(role: string): Promise<RoleHub> {
   const rows = await getData();
   const inRole = (p: Posting) => p.roleFamily === role;
   return {
@@ -620,7 +636,7 @@ export interface RoleLevelHub {
   topCountries: RankRow[]; topCompanies: RankRow[]; dist: number[];
   siblings: { level: Level; median: number | null; n: number; gated: boolean }[];
 }
-export async function getRoleLevelHub(role: string, level: Level): Promise<RoleLevelHub> {
+async function _getRoleLevelHub(role: string, level: Level): Promise<RoleLevelHub> {
   const rows = await getData();
   const match = (p: Posting) => p.roleFamily === role && p.level === level && p.levelExplicit;
   return {
@@ -641,7 +657,7 @@ export async function getRoleLevelHub(role: string, level: Level): Promise<RoleL
 // Every role × level combination with its posting count and whether it clears
 // the median gate — drives the sitemap (only gate-clearing pages are listed) and
 // role-hub level links.
-export const getRoleLevelIndex = async (): Promise<
+const _getRoleLevelIndex = async (): Promise<
   { role: string; level: Level; slug: string; levelSlug: string; n: number; hasMedian: boolean }[]
 > => {
   const rows = await getData();
@@ -682,7 +698,7 @@ export interface RolePlaceHub {
   board: { tracked: number; disclosed: number }; // complete employer feeds only
 }
 
-export async function getRolePlaceHub(role: string, kind: PlaceKind, place: string): Promise<RolePlaceHub> {
+async function _getRolePlaceHub(role: string, kind: PlaceKind, place: string): Promise<RolePlaceHub> {
   const rows = await getData();
   const inPlace = (p: Posting) => (kind === "city" ? p.city === place : p.country === place);
   const match = (p: Posting) => p.roleFamily === role && inPlace(p);
@@ -730,7 +746,7 @@ export async function getRolePlaceHub(role: string, kind: PlaceKind, place: stri
  *  clears the median gate. Drives the sitemap (publishing only), the role
  *  page's market links, the HTML sitemap, and route resolution. */
 export interface RolePlaceEntry { role: string; slug: string; kind: PlaceKind; place: string; placeSlug: string; n: number; trackedN: number; median: number | null; hasMedian: boolean }
-export const getRolePlaceIndex = async (): Promise<RolePlaceEntry[]> => {
+const _getRolePlaceIndex = async (): Promise<RolePlaceEntry[]> => {
   const rows = await getData();
   const [cities, countries] = await Promise.all([activeNames("city"), activeNames("country")]);
   const okCity = new Set(cities), okCountry = new Set(countries);
@@ -756,7 +772,7 @@ export const getRolePlaceIndex = async (): Promise<RolePlaceEntry[]> => {
 
 /** Resolve a role × place URL. Null => 404 (unknown role/place, "Other", or
  *  no live ad at all in the combination — we don't mint empty pages). */
-export async function resolveRolePlace(roleSlug: string, kind: PlaceKind, placeSlug: string): Promise<{ role: string; place: string } | null> {
+async function _resolveRolePlace(roleSlug: string, kind: PlaceKind, placeSlug: string): Promise<{ role: string; place: string } | null> {
   const role = await roleFromSlug(roleSlug);
   if (!role || role === "Other") return null;
   const place = kind === "city" ? await cityFromSlug(placeSlug) : await countryFromSlug(placeSlug);
@@ -777,7 +793,7 @@ export interface LocationHub {
   trend: Trend;
 }
 
-async function locationHub(name: string, kind: "city" | "country"): Promise<LocationHub> {
+async function _locationHub(name: string, kind: "city" | "country"): Promise<LocationHub> {
   const rows = await getData();
   const match = (p: Posting) => (kind === "city" ? p.city === name : p.country === name);
   const overall = sliceOf(rows, match);
@@ -823,7 +839,7 @@ export interface CountryDetail {
   insights: { icon: string; text: string }[];
   topRoles: { role: string; slug: string; median: number; n: number }[]; // gated, excl. "Other"
 }
-export const getCountryDetail = async (name: string): Promise<CountryDetail> => {
+const _getCountryDetail = async (name: string): Promise<CountryDetail> => {
   const rows = await getData();
   const board = await getCountryLeaderboard();
   const inC = (p: Posting) => p.country === name;
@@ -917,7 +933,7 @@ export interface CityDetail {
   history: { month: string; n: number; median: number }[];
   related: { city: string; slug: string; median: number; n: number; code: string | null; country: string | null }[];
 }
-export const getCityDetail = async (name: string): Promise<CityDetail> => {
+const _getCityDetail = async (name: string): Promise<CityDetail> => {
   const rows = await getData();
   const inCity = (p: Posting) => p.city === name;
   const all = rows.filter(inCity);
@@ -1010,7 +1026,7 @@ function careersUrl(ats: string, token: string): string {
   }
 }
 
-export async function getCompanyBySlug(slug: string): Promise<CompanyDetail | null> {
+async function _getCompanyBySlug(slug: string): Promise<CompanyDetail | null> {
   const board = await getCompaniesBoard();
   const stat = board.find((c) => c.slug === slug);
   if (!stat) return null;
@@ -1133,7 +1149,7 @@ export async function getCompanyBySlug(slug: string): Promise<CompanyDetail | nu
   };
 }
 
-export async function getAllCompanySlugs(): Promise<string[]> {
+async function _getAllCompanySlugs(): Promise<string[]> {
   return (await getCompaniesBoard()).map((c) => c.slug);
 }
 
@@ -1145,7 +1161,7 @@ export interface CompareCompany {
   disclosurePct: number | null; midpoint: number; sectorRank: number; sectorTotal: number;
   roleMedians: Record<string, number>;
 }
-export async function getCompare(slugs: string[]): Promise<CompareCompany[]> {
+async function _getCompare(slugs: string[]): Promise<CompareCompany[]> {
   const board = await getCompaniesBoard();
   const rows = usable(await getData());
   const out: CompareCompany[] = [];
@@ -1177,7 +1193,7 @@ export interface CompareRoleCell {
   n: number; median: number | null; lo: number | null; hi: number | null;
   postings: PostingVM[]; openSalaried: number;
 }
-export async function getCompareRole(companies: { company: string; slug: string }[], role: string): Promise<CompareRoleCell[]> {
+async function _getCompareRole(companies: { company: string; slug: string }[], role: string): Promise<CompareRoleCell[]> {
   const rows = await getData();
   return companies.map(({ company, slug }) => {
     const mine = (p: Posting) => p.company === company && p.roleFamily === role && p.annual !== null;
@@ -1197,7 +1213,7 @@ export async function getCompareRole(companies: { company: string; slug: string 
 // City map data — salaried count + median per city (for the EMEA bubble map).
 // ---------------------------------------------------------------------------
 export interface MapCity { city: string; slug: string; n: number; median: number; lat: number; lon: number; concentration: Concentration | null; country: string | null; }
-export const getCityMapData = async (): Promise<{ cities: MapCity[]; emeaMedian: number }> => {
+const _getCityMapData = async (): Promise<{ cities: MapCity[]; emeaMedian: number }> => {
   const { CITY_COORDS } = await import("./cityCoords");
   const rows = usable(await getData());
   const byCity = new Map<string, (Posting & { annual: number })[]>();
@@ -1236,7 +1252,7 @@ export interface HomeComposition {
   topCity: { city: string; slug: string; median: number; n: number; country: string | null } | null;
   inDemandRole: { name: string; slug: string; activeN: number } | null;
 }
-export const getHomeComposition = async (): Promise<HomeComposition> => {
+const _getHomeComposition = async (): Promise<HomeComposition> => {
   const all = await getData();
   const u = usable(all);
   const emeaMedian = u.length ? Math.round(median(u.map((r) => r.annual))) : 0;
@@ -1302,7 +1318,7 @@ export interface HeroBandCell { country: string; code: string | null; median: nu
 export interface HeroBand { role: string; level: string; cells: HeroBandCell[] }
 // level omitted => all levels (needed to clear the n>=8 gate for enough countries
 // to fill the band; a single narrow level rarely has 5 gated markets).
-export const getHeroBand = async (role = "Software Engineer", level?: Level, top = 5): Promise<HeroBand> => {
+const _getHeroBand = async (role = "Software Engineer", level?: Level, top = 5): Promise<HeroBand> => {
   const rows = usable(await getData()).filter((p) => p.roleFamily === role && (!level || (p.level === level && p.levelExplicit)) && p.country);
   const byCountry = new Map<string, number[]>();
   for (const r of rows) { const a = byCountry.get(r.country!) || []; a.push(r.annual); byCountry.set(r.country!, a); }
@@ -1338,7 +1354,7 @@ export interface WeeklyTrends {
   topCompany: { company: string; slug: string; median: number; n: number } | null; // highest median, n>=3
   mover: { role: string; slug: string; n: number } | null;                          // most new postings
 }
-export const getWeeklyTrends = async (): Promise<WeeklyTrends> => {
+const _getWeeklyTrends = async (): Promise<WeeklyTrends> => {
   const all = await getData();
   const since = Date.now() - 7 * 864e5;
   const recentAll = all.filter((r) => r.dateMs && r.dateMs >= since);
@@ -1386,7 +1402,7 @@ export function topCountryFinding(rp: RolePay): CountryFinding | null {
 // ---------------------------------------------------------------------------
 // Every sector that has any tracked posting (not just companies that clear the
 // board's 3-posting gate), so sector filters show the full set, sorted.
-export const getSectors = async (): Promise<Sector[]> => {
+const _getSectors = async (): Promise<Sector[]> => {
   const rows = await getData();
   return [...new Set(rows.map((r) => r.sector))].filter((s) => s !== "Other").sort() as Sector[];
 };
@@ -1408,7 +1424,7 @@ const fetchApprovedSubmissions = unstable_cache(
   { revalidate: 3600 }
 );
 
-export const getFilterOptions = async () => {
+const _getFilterOptions = async () => {
   const [roles, cities] = await Promise.all([getRoleFamilies(), getCityList()]);
   return { roles, cities: cities.map((c) => ({ key: c.city, label: c.city, n: c.n })) };
 };
@@ -1424,7 +1440,7 @@ export interface SearchResult {
 
 const N_VERIFIED = 3;
 
-export async function searchSalaries(p: {
+async function _searchSalaries(p: {
   role?: string; level?: string; city?: string; base?: number;
 }): Promise<SearchResult> {
   const rows = await getData();
@@ -1539,7 +1555,7 @@ export async function getNearMiss(): Promise<{ nearMiss: NearMissRow[]; unlocked
 import { latestFor, sortPostings, toVM, dedupe, type PostingVM } from "./postings";
 
 /** EuropePayData containing ONLY this role — keeps the client payload small. */
-export const getRolePayMap = async (role: string): Promise<EuropePayData> => {
+const _getRolePayMap = async (role: string): Promise<EuropePayData> => {
   const all = usable(await getData());
   const rp = rolePay(all.filter((r) => r.roleFamily === role));
   // "All roles" is the widget's fallback key; pointing it at the same slice
@@ -1548,13 +1564,13 @@ export const getRolePayMap = async (role: string): Promise<EuropePayData> => {
 };
 
 /** Most recent live postings in a role family. */
-export const getRoleLatest = async (role: string, limit = 12): Promise<PostingVM[]> => {
+const _getRoleLatest = async (role: string, limit = 12): Promise<PostingVM[]> => {
   const rows = await getData();
   return latestFor(rows, (p) => p.roleFamily === role, limit);
 };
 
 /** Up to `per` most recent postings per country, for the map's country view. */
-export const getRolePostingsByCountry = async (role: string, per = 5): Promise<Record<string, PostingVM[]>> => {
+const _getRolePostingsByCountry = async (role: string, per = 5): Promise<Record<string, PostingVM[]>> => {
   const rows = await getData();
   const out: Record<string, PostingVM[]> = {};
   for (const p of rows) {
@@ -1711,7 +1727,7 @@ export async function getCommunityActivity(company?: string, limit = 6): Promise
 // strings like "ireland-united-kingdom" and "london-remote". This returns
 // exactly what the pages will serve.
 // ---------------------------------------------------------------------------
-export const getRoutablePlaces = async (): Promise<{ cities: string[]; countries: string[] }> => {
+const _getRoutablePlaces = async (): Promise<{ cities: string[]; countries: string[] }> => {
   const [cities, countries] = await Promise.all([activeNames("city"), activeNames("country")]);
   return { cities: cities.sort(), countries: countries.sort() };
 };
@@ -1745,7 +1761,7 @@ export async function getBoardDisclosure(pred: (p: Posting) => boolean): Promise
   const r = disclosureRate(rows);
   return { name: "", tracked: r.base, disclosed: rows.filter((p) => p.fullFeed && p.disclosed).length, pct: r.pct ?? 0 };
 }
-export const getTransparencyStats = async (): Promise<TransparencyStats> => {
+const _getTransparencyStats = async (): Promise<TransparencyStats> => {
   const rows = await getData();
   const full = rows.filter((p) => p.fullFeed);
   const u = usable(rows);
@@ -1783,3 +1799,68 @@ export const getTransparencyStats = async (): Promise<TransparencyStats> => {
     byCountry, byAts,
   };
 };
+
+// ---------------------------------------------------------------------------
+// Derived results, memoised in process memory alongside the corpus (see
+// getData). Every helper above walks the whole 12-month corpus (~64k rows);
+// their RESULTS are small, so a warm instance answers repeat pages without
+// walking it again. Keyed by helper name + arguments; dropped whenever the
+// corpus itself is reloaded, so a result is never older than its rows.
+// (Next's unstable_cache was tried first: nested inside the shard caches it
+// stalled static generation past the 60 s worker limit.)
+// ---------------------------------------------------------------------------
+const derived = new Map<string, { rows: unknown; value: Promise<unknown> }>();
+function memo<F extends (...a: any[]) => Promise<any>>(fn: F, name: string): F {
+  return (async (...args: any[]) => {
+    const rows = await getData(); // also refreshes `mem` when it has expired
+    const key = name + JSON.stringify(args);
+    const hit = derived.get(key);
+    if (hit && hit.rows === mem?.rows) return hit.value;
+    const value = fn(...args);
+    derived.set(key, { rows: mem?.rows, value });
+    value.catch(() => derived.delete(key));
+    void rows;
+    return value;
+  }) as unknown as F;
+}
+export const getLiveStats = memo(_getLiveStats, "getLiveStats");
+export const getRoleFamilies = memo(_getRoleFamilies, "getRoleFamilies");
+export const getCityList = memo(_getCityList, "getCityList");
+export const getCountryList = memo(_getCountryList, "getCountryList");
+export const getRoleIndex = memo(_getRoleIndex, "getRoleIndex");
+export const getRoleActivity = memo(_getRoleActivity, "getRoleActivity");
+export const getCountryIndex = memo(_getCountryIndex, "getCountryIndex");
+export const getCityIndex = memo(_getCityIndex, "getCityIndex");
+export const getEuropePayData = memo(_getEuropePayData, "getEuropePayData");
+export const getSectorCounts = memo(_getSectorCounts, "getSectorCounts");
+export const roleFromSlug = memo(_roleFromSlug, "roleFromSlug");
+export const cityFromSlug = memo(_cityFromSlug, "cityFromSlug");
+export const countryFromSlug = memo(_countryFromSlug, "countryFromSlug");
+export const getLeaderboards = memo(_getLeaderboards, "getLeaderboards");
+export const countriesForRole = memo(_countriesForRole, "countriesForRole");
+export const getCountryLeaderboard = memo(_getCountryLeaderboard, "getCountryLeaderboard");
+export const getRoleHub = memo(_getRoleHub, "getRoleHub");
+export const getRoleLevelHub = memo(_getRoleLevelHub, "getRoleLevelHub");
+export const getRoleLevelIndex = memo(_getRoleLevelIndex, "getRoleLevelIndex");
+export const getRolePlaceHub = memo(_getRolePlaceHub, "getRolePlaceHub");
+export const getRolePlaceIndex = memo(_getRolePlaceIndex, "getRolePlaceIndex");
+export const resolveRolePlace = memo(_resolveRolePlace, "resolveRolePlace");
+const locationHub = memo(_locationHub, "locationHub");
+export const getCountryDetail = memo(_getCountryDetail, "getCountryDetail");
+export const getCityDetail = memo(_getCityDetail, "getCityDetail");
+export const getCompanyBySlug = memo(_getCompanyBySlug, "getCompanyBySlug");
+export const getAllCompanySlugs = memo(_getAllCompanySlugs, "getAllCompanySlugs");
+export const getCompare = memo(_getCompare, "getCompare");
+export const getCompareRole = memo(_getCompareRole, "getCompareRole");
+export const getCityMapData = memo(_getCityMapData, "getCityMapData");
+export const getHomeComposition = memo(_getHomeComposition, "getHomeComposition");
+export const getHeroBand = memo(_getHeroBand, "getHeroBand");
+export const getWeeklyTrends = memo(_getWeeklyTrends, "getWeeklyTrends");
+export const getSectors = memo(_getSectors, "getSectors");
+export const getFilterOptions = memo(_getFilterOptions, "getFilterOptions");
+export const searchSalaries = memo(_searchSalaries, "searchSalaries");
+export const getRolePayMap = memo(_getRolePayMap, "getRolePayMap");
+export const getRoleLatest = memo(_getRoleLatest, "getRoleLatest");
+export const getRolePostingsByCountry = memo(_getRolePostingsByCountry, "getRolePostingsByCountry");
+export const getRoutablePlaces = memo(_getRoutablePlaces, "getRoutablePlaces");
+export const getTransparencyStats = memo(_getTransparencyStats, "getTransparencyStats");

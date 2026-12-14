@@ -1,12 +1,11 @@
 import Link from "next/link";
-import { getLastRefreshed, getFilterOptions, getCompaniesBoard, isConfigured } from "@/lib/data";
+import { getLastRefreshed, isConfigured } from "@/lib/data";
 import { timeAgo } from "@/lib/format";
 import { NavEnhancer } from "@/components/NavEnhancer";
 import { FooterSwitch } from "@/components/FooterSwitch";
 import { BrandLockup } from "@/components/BrandLockup";
 import { SmartSearch } from "@/components/SmartSearch";
 import { EmailCapture } from "@/components/EmailCapture";
-import { WATCHLIST } from "@/lib/watchlist";
 import { slugify } from "@/lib/format";
 
 // The lockup owns its green; the rest of the site stays on the teal accent.
@@ -50,18 +49,10 @@ function Menu({ label, items }: { label: string; items: { href: string; label: s
 }
 
 export async function NavBar() {
-  // Data for the type-ahead nav search (all cached, shared across pages).
-  let roles: string[] = [], cities: { label: string; n: number }[] = [], companies: { name: string; slug: string }[] = [];
-  if (isConfigured) {
-    const [opts, board] = await Promise.all([getFilterOptions(), getCompaniesBoard()]);
-    roles = opts.roles; cities = opts.cities;
-    const slugs = new Set(board.map((c) => c.slug));
-    companies = [
-      ...board.map((c) => ({ name: c.company, slug: c.slug })),
-      ...WATCHLIST.filter((w) => !slugs.has(slugify(w.name))).map((w) => ({ name: w.name, slug: slugify(w.name) })),
-    ];
-  }
-  const navSearch = <SmartSearch compact roles={roles} cities={cities} companies={companies} />;
+  // The type-ahead's lists load from /api/search-index on first focus — not
+  // inlined here, where they added ~180 KB (twice: desktop + mobile) to every
+  // page and made every render load the whole corpus.
+  const navSearch = <SmartSearch compact indexUrl="/api/search-index" />;
   return (
     <header className="sticky top-0 z-40 border-b backdrop-blur-md" style={{ background: "rgba(255,255,255,.85)" }}>
       <NavEnhancer />

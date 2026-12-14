@@ -150,7 +150,7 @@ export default async function Home({
           </p>
 
           <div className="mt-7">
-            <SmartSearch roles={options.roles} cities={options.cities} companies={companyList} countries={countryNames} />
+            <SmartSearch indexUrl="/api/search-index" />
           </div>
 
           {/* Popular searches — real top roles by volume */}

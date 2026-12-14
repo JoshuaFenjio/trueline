@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useRef, useState } from "react";
+import { useCallback, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { parseQuery, searchHref } from "@/lib/parseQuery";
 import { levelHeading } from "@/lib/levels";
@@ -10,15 +10,33 @@ import { CompanyLogo } from "@/components/CompanyLogo";
 import { Flag } from "@/components/Flag";
 
 interface Props {
-  roles: string[];
-  cities: { label: string; n: number }[];
-  companies: { name: string; slug: string }[];
+  roles?: string[];
+  cities?: { label: string; n: number }[];
+  companies?: { name: string; slug: string }[];
   countries?: string[];
   compact?: boolean; // nav variant: single input, no location select
+  // Lazy mode: no lists in the page; fetched once from this URL the first
+  // time someone points at or focuses the search box.
+  indexUrl?: string;
 }
+type Index = { roles: string[]; cities: { label: string; n: number }[]; companies: { name: string; slug: string }[]; countries: string[] };
+const EMPTY: Index = { roles: [], cities: [], companies: [], countries: [] };
+let indexPromise: Promise<Index> | null = null; // one fetch per page view, shared by every search box
 type Sug = { kind: "role family" | "role · level" | "company" | "city"; label: string; href?: string; role?: string };
 
-export function SmartSearch({ roles, cities, companies, countries = [], compact = false }: Props) {
+export function SmartSearch(props: Props) {
+  const { compact = false, indexUrl } = props;
+  const [fetched, setFetched] = useState<Index | null>(null);
+  const loadIndex = useCallback(() => {
+    if (!indexUrl || fetched) return;
+    indexPromise ||= fetch(indexUrl).then((r) => r.json() as Promise<Index>).catch(() => { indexPromise = null; return EMPTY; });
+    indexPromise.then(setFetched);
+  }, [indexUrl, fetched]);
+  const src = fetched ?? EMPTY;
+  const roles = props.roles ?? src.roles;
+  const cities = props.cities ?? src.cities;
+  const companies = props.companies ?? src.companies;
+  const countries = props.countries ?? src.countries;
   const router = useRouter();
   const [q, setQ] = useState("");
   const [location, setLocation] = useState("");
@@ -69,7 +87,7 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
   const qt = q.trim();
   // Only when neither a substring nor the parser (role / level / place) finds anything.
   const parsedNow = useMemo(() => parseQuery(qt, { roles, cities, companies: [], countries }), [qt, roles, cities, countries]);
-  const noRoleMatch = qt.length >= 2
+  const noRoleMatch = qt.length >= 2 && roles.length > 0 // not while the lazy index is still loading
     && !roles.some((r) => `${r} ${familyLabel(r)}`.toLowerCase().includes(qt.toLowerCase()))
     && !parsedNow.role && !parsedNow.city && !parsedNow.country;
 
@@ -131,7 +149,7 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
 
   if (compact) {
     return (
-      <div ref={boxRef} className="relative">
+      <div ref={boxRef} onPointerEnter={loadIndex} onFocusCapture={loadIndex} className="relative">
         <input
           value={q}
           onChange={(e) => { setQ(e.target.value); setOpen(true); setActive(-1); }}
@@ -148,7 +166,7 @@ export function SmartSearch({ roles, cities, companies, countries = [], compact 
   }
 
   return (
-    <div ref={boxRef} className="relative">
+    <div ref={boxRef} onPointerEnter={loadIndex} onFocusCapture={loadIndex} className="relative">
       {/* One instrument: bare role input | hairline | bare location | button.
           Below xl the hero's 45% column can't fit all three on one line without
           clipping the role placeholder, so it stacks: role on top, location +
