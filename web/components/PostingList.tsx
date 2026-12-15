@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import type { PostingVM, PostingSort } from "@/lib/postings";
 import { CompanyLogo } from "@/components/CompanyLogo";
@@ -15,6 +15,17 @@ function payLabel(p: PostingVM): { text: string; muted: boolean } {
   }
   if (p.midpoint != null) return { text: eurK(p.midpoint), muted: false };
   return { text: "No pay disclosed", muted: true };
+}
+
+// "3h ago", hydration-safe. The page HTML is cached (ISR) and can be older
+// than the visitor's clock, so the text at hydration may legitimately differ
+// from the server's; React keeps the server text for this one element
+// (suppressHydrationWarning) instead of discarding the whole page, then the
+// effect brings it up to date.
+function Ago({ ms }: { ms: number }) {
+  const [text, setText] = useState(() => timeAgoMs(ms));
+  useEffect(() => { setText(timeAgoMs(ms)); }, [ms]);
+  return <time className="tnum" dateTime={new Date(ms).toISOString()} suppressHydrationWarning>{text}</time>;
 }
 
 export function PostingRow({ p }: { p: PostingVM }) {
@@ -50,7 +61,7 @@ export function PostingRow({ p }: { p: PostingVM }) {
                 <span>{place}</span>
               </span>
             )}
-            {ago && <><span className="text-[var(--border-strong)]">·</span><span className="tnum">{ago}</span></>}
+            {ago && <><span className="text-[var(--border-strong)]">·</span><Ago ms={p.dateMs} /></>}
           </div>
         </div>
         <span
