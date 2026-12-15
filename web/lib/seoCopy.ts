@@ -56,7 +56,7 @@ export function inPlace(place: string): string {
 }
 
 export function answerSentence(p: { subject: string; place: string; median: number; n: number; updated: string | null }): string {
-  return `The median advertised base salary for ${p.subject} in ${inPlace(p.place)} is ${eurExact(p.median)}, from ${p.n.toLocaleString("en-IE")} salaried live job ads tracked by ${BRAND}${p.updated ? ` (updated ${p.updated})` : ""}.`;
+  return `The median advertised base salary for ${p.subject} in ${inPlace(p.place)} is ${eurExact(p.median)}, from ${p.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months, tracked by ${BRAND}${p.updated ? ` (updated ${p.updated})` : ""}.`;
 }
 
 /** FAQ for a role-scoped page (role, role × level, role × place). */
@@ -86,7 +86,7 @@ export function roleFaqs(p: {
   if (p.board.tracked >= 20) {
     out.push({
       q: `How many ${p.noun} job ads in ${inPlace(p.place)} disclose salary?`,
-      a: `On employers' own job boards, ${p.board.disclosed.toLocaleString("en-IE")} of the ${p.board.tracked.toLocaleString("en-IE")} live ${p.noun} job ads in ${inPlace(p.place)} tracked by ${BRAND} state a salary (${Math.round((p.board.disclosed / p.board.tracked) * 100)}%).`,
+      a: `On employers' own job boards, ${p.board.disclosed.toLocaleString("en-IE")} of the ${p.board.tracked.toLocaleString("en-IE")} ${p.noun} job ads posted in the last 12 months in ${inPlace(p.place)} tracked by ${BRAND} state a salary (${Math.round((p.board.disclosed / p.board.tracked) * 100)}%).`,
     });
   }
   return out;
@@ -101,7 +101,7 @@ export function placeFaqs(p: {
 }): Faq[] {
   const out: Faq[] = [{
     q: `What is the median salary in ${inPlace(p.place)}?`,
-    a: `Across all tracked roles, job ads in ${inPlace(p.place)} advertise a median base salary of ${eurExact(p.median)} a year, from ${p.n.toLocaleString("en-IE")} salaried live job ads.`,
+    a: `Across all tracked roles, job ads in ${inPlace(p.place)} advertise a median base salary of ${eurExact(p.median)} a year, from ${p.n.toLocaleString("en-IE")} salaried job ads posted in the last 12 months.`,
   }];
   if (p.topRole) out.push({
     q: `Which role family pays the most in ${inPlace(p.place)}?`,
@@ -113,7 +113,7 @@ export function placeFaqs(p: {
   });
   if (p.board.tracked >= 20) out.push({
     q: `What share of job ads in ${inPlace(p.place)} disclose salary?`,
-    a: `On employers' own job boards, ${Math.round((p.board.disclosed / p.board.tracked) * 100)}% of the ${p.board.tracked.toLocaleString("en-IE")} live job ads in ${inPlace(p.place)} tracked by ${BRAND} state a salary.`,
+    a: `On employers' own job boards, ${Math.round((p.board.disclosed / p.board.tracked) * 100)}% of the ${p.board.tracked.toLocaleString("en-IE")} job ads posted in the last 12 months in ${inPlace(p.place)} tracked by ${BRAND} state a salary.`,
   });
   return out;
 }
