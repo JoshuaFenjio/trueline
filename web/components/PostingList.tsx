@@ -45,12 +45,12 @@ export function PostingRow({ p }: { p: PostingVM }) {
             <Link href={`/companies/${p.companySlug}`} className="hover:text-ink">{p.company}</Link>
             {place && (
               <span className="flex items-center gap-1.5">
-                <span className="text-ink-faint/50">·</span>
+                <span className="text-[var(--border-strong)]">·</span>
                 <Flag country={p.country} />
                 <span>{place}</span>
               </span>
             )}
-            {ago && <><span className="text-ink-faint/50">·</span><span className="tnum">{ago}</span></>}
+            {ago && <><span className="text-[var(--border-strong)]">·</span><span className="tnum">{ago}</span></>}
           </div>
         </div>
         <span

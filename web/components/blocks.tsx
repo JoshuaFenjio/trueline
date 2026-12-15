@@ -49,7 +49,7 @@ export function Breadcrumbs({ items }: { items: { label: string; href?: string }
     <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-ink-faint">
       {items.map((it, i) => (
         <span key={i} className="flex items-center gap-1.5">
-          {i > 0 && <span className="text-ink-faint/50">/</span>}
+          {i > 0 && <span className="text-[var(--border-strong)]">/</span>}
           {it.href ? <Link href={it.href} className="hover:text-ink">{it.label}</Link> : <span className="text-ink-muted">{it.label}</span>}
         </span>
       ))}

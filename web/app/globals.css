@@ -12,15 +12,34 @@
   --border-strong: #d5d2ca;
   --ink: #171614; /* warm near-black — primary text */
   --ink-muted: #6b6660;
-  --ink-faint: #9c968c;
+  --ink-faint: #757068; /* was #9c968c (2.9:1 on white, failed AA); now 4.9:1 */
   --accent: #0f766e; /* deep teal — structural: buttons, links, key figures */
   --accent-soft: rgba(15, 118, 110, 0.1); /* tint fills */
   --accent-deep: #0b4f4a; /* darker teal — employer CTA band surface */
-  --ember: #e5532f; /* below market (semantic, data only) */
-  --mint: #1e9e6a; /* above market / verified — green, data only */
+  --ember: #b93a1a; /* below market (semantic, data only) — 5.7:1 on white, AA on every band */
+  --mint: #16784f; /* above market / verified — green, data only — 5.5:1 on white */
   --brand-ring: #0f766e;
   --band: #eef2ef; /* sage-tinted paper — alternating section bands + row hover */
   --panel: #eef2ef; /* soft tint behind the hero card composition */
+
+  /* Secondary palette, sampled from the hero artwork (hero-cityscape.webp):
+     the river and glass towers (sea), the sandstone of the clock tower and
+     the old buildings (stone), the trees and lawns (leaf), and the dotted map
+     of Europe behind it (map). 50 = band/card fill, 100 = hairline/stroke,
+     600/700 = text-safe on white and on its own 50 (all >= 4.5:1). */
+  --sea-50: #eef4f5;
+  --sea-100: #d9e6e9;
+  --sea-600: #355a64;
+  --sea-800: #19353d;
+  --stone-50: #f3efe6;
+  --stone-100: #e6dfcf;
+  --stone-400: #c1b598;
+  --stone-700: #6d6043;
+  --leaf-50: #eef4ec;
+  --leaf-100: #d8e6d5;
+  --leaf-600: #49622f;
+  --leaf-800: #1a311d;
+  --map-band: #e4eeea; /* the dotted map's pale blue-green — every section holding the Europe pay map */
   /* Card shadow: two-layer lift — a tight contact shadow + a soft ambient one. */
   --card-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 8px 24px rgba(16, 24, 40, 0.04);
   --card-shadow-hover: 0 2px 4px rgba(16, 24, 40, 0.06), 0 12px 32px rgba(16, 24, 40, 0.07);
@@ -159,9 +178,24 @@ h2 {
   inset: 0 50%;
   width: 100vw;
   transform: translateX(-50%);
-  background: var(--band);
+  background: var(--band-bg, var(--band));
   z-index: -1;
 }
+/* Band variants (use WITH .band). Text on a band: faint text steps up to the
+   muted ink so small print keeps >= 4.5:1 on the tint. */
+.band-map { --band-bg: var(--map-band); }
+.band-stone { --band-bg: var(--stone-50); }
+.band-sea { --band-bg: var(--sea-50); }
+.band-leaf { --band-bg: var(--leaf-50); }
+.band, .tint-sea, .tint-stone, .tint-leaf, .tint-map { --ink-faint: var(--ink-muted); }
+/* White surfaces inside a band get the normal faint ink back. */
+.band .card, .band .surface { --ink-faint: #757068; }
+
+/* Tinted cards — stat tiles and small callouts. Same shape as .card. */
+.tint-sea { background: var(--sea-50) !important; border-color: var(--sea-100) !important; }
+.tint-stone { background: var(--stone-50) !important; border-color: var(--stone-100) !important; }
+.tint-leaf { background: var(--leaf-50) !important; border-color: var(--leaf-100) !important; }
+.tint-map { background: var(--map-band) !important; border-color: var(--sea-100) !important; }
 
 /* Card surface: white, hairline border, soft shadow. No translucency/glow. */
 .surface {
@@ -441,3 +475,10 @@ select.field option {
     scroll-behavior: auto !important;
   }
 }
+
+/* Stat tiles: a grid of .card tiles tints in the artwork's order — sea,
+   leaf, stone, map — so a row of figures reads as a set, not four blanks. */
+.stat-grid > .card:nth-child(4n + 1) { background: var(--sea-50); border-color: var(--sea-100); --ink-faint: var(--ink-muted); }
+.stat-grid > .card:nth-child(4n + 2) { background: var(--leaf-50); border-color: var(--leaf-100); --ink-faint: var(--ink-muted); }
+.stat-grid > .card:nth-child(4n + 3) { background: var(--stone-50); border-color: var(--stone-100); --ink-faint: var(--ink-muted); }
+.stat-grid > .card:nth-child(4n + 4) { background: var(--map-band); border-color: var(--sea-100); --ink-faint: var(--ink-muted); }

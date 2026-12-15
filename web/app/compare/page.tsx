@@ -120,7 +120,7 @@ export default async function ComparePage({ searchParams }: { searchParams: SP }
             <div className="space-y-10">
               <section>
                 <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.bars size={15} /></span><span className="text-[15px] font-semibold">Median base overview</span></div>
-                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="stat-grid grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                   {cos.map((c) => {
                     const vs = c.midpoint - sectorAvg(c.sector);
                     return (
@@ -239,7 +239,7 @@ export default async function ComparePage({ searchParams }: { searchParams: SP }
           top and the country table below it; side by side from 1024px,
           stacked under it. */}
       {cos.length >= 2 && (
-        <section className="mt-10" data-footprint>
+        <section className="band band-map mt-10 py-12" data-footprint>
           <div className="mb-4 flex items-center gap-2.5"><span className="icon-chip"><Icon.globe size={15} /></span><span className="text-[15px] font-semibold">Hiring footprint</span><span className="text-[12px] text-ink-faint">· job ads by country, last 12 months</span></div>
           <div className={`grid gap-4 ${cols}`}>
             {cos.map((c) => (

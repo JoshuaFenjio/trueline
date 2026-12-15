@@ -35,7 +35,7 @@ export default function ForCompanies() {
         </div>
       </section>
 
-      <section className="mt-14">
+      <section className="band band-sea mt-14 py-12">
         <div className="grid gap-5 md:grid-cols-3">
           {FEATURES.map((f) => (
             <div key={f.t} className="card h-full">

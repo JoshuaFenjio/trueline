@@ -64,7 +64,7 @@ export default async function CitiesIndex() {
       </section>
 
       {/* Top markets */}
-      <section className="mt-12">
+      <section className="band band-sea mt-12 py-12">
         <SectionHeader kicker="Top markets" title="Most-tracked cities" />
         <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {topMarkets.map((c) => (
@@ -80,7 +80,7 @@ export default async function CitiesIndex() {
       </section>
 
       {/* Browse by region */}
-      <section className="mt-14">
+      <section className="band band-stone mt-14 py-12">
         <SectionHeader kicker="By region" title="Browse by region" />
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {regionCounts.map((r) => (

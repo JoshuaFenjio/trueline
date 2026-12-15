@@ -81,7 +81,7 @@ export default async function CityPage({ params }: { params: { city: string } })
         <>
           {lead && <AnswerLead text={lead} />}
           {/* Stat cards */}
-          <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <section className="stat-grid mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
             <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried ads posted in the last 12 months`} />
             <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
             <StatCard icon={<Icon.target size={15} />} label="Salaried job ads" value={d.n.toLocaleString()} sub="the sample behind the median" />
@@ -100,7 +100,7 @@ export default async function CityPage({ params }: { params: { city: string } })
           )}
 
           {/* Top roles + pay trend */}
-          <section className="mt-8 grid gap-6 lg:grid-cols-2">
+          <section className="band band-sea mt-10 grid gap-6 py-10 lg:grid-cols-2">
             <div className="card">
               <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.briefcase size={15} /></span><span className="text-[15px] font-semibold">Top-paying role families in {city}</span></div>
               <ol className="mt-4">

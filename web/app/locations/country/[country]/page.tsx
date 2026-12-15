@@ -83,8 +83,10 @@ export default async function CountryPage({ params }: { params: { country: strin
         <PillButton href="#cities">Explore salaries</PillButton>
         <Link href="/locations/countries" className="pill-btn"><Icon.scale size={15} /><span>Compare countries</span></Link>
       </div>
-      <div className="card mt-8 !p-3">
-        <EuropePayMap data={europe} highlightCountry={country} />
+      <div className="band band-map mt-8 py-8">
+        <div className="card !p-3">
+          <EuropePayMap data={europe} highlightCountry={country} />
+        </div>
       </div>
 
       {d.median == null ? (
@@ -92,7 +94,7 @@ export default async function CountryPage({ params }: { params: { country: strin
       ) : (
         <>
           {/* Stat row */}
-          <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <section className="stat-grid mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
             <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(d.median)} sub={`from ${d.n} salaried ads posted in the last 12 months`} />
             <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={d.trackedN.toLocaleString()} sub={`${d.rolesBenchmarked} role families benchmarked`} />
             <StatCard icon={<Icon.shield size={15} />} label="Job ads that disclose pay" value={d.disclosurePct == null ? "—" : `${d.disclosurePct}%`} sub={d.disclosurePct == null ? "no employer-board ads here" : `of ${d.disclosureBase.toLocaleString()} ads on employers' own job boards`} />

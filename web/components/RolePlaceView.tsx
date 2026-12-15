@@ -108,7 +108,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
       ) : (
         <>
           {lead && <AnswerLead text={lead} />}
-          <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <section className="stat-grid mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
             <StatCard label="Median advertised base" value={eurExact(rs.median)} sub={`from ${rs.n} salaried ads posted in the last 12 months`} />
             <StatCard label="Middle 50% of ads" value={`${eurK(rs.p25)}–${eurK(rs.p75)}`} sub="25th to 75th percentile" />
             <StatCard label="Job ads, last 12 months" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
@@ -120,7 +120,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
             <p className="mt-3 text-[13px] text-ink-muted">Note: {concentrated.company} supplies {Math.round(concentrated.share * 100)}% of the salaried ads behind this figure, so it leans towards one employer&rsquo;s pay bands.</p>
           )}
 
-          <section className="mt-8 grid gap-6 lg:grid-cols-2">
+          <section className="band band-sea mt-10 grid gap-6 py-10 lg:grid-cols-2">
             <div className="card">
               <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.bars size={15} /></span><span className="text-[15px] font-semibold">By seniority</span></div>
               <ol className="mt-4">

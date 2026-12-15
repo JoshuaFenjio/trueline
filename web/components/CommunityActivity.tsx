@@ -46,11 +46,11 @@ export function CommunityActivity({
                     {showCompany && e.company && <span className="truncate">{e.company}</span>}
                     {e.city && (
                       <span className="flex items-center gap-1.5">
-                        {showCompany && e.company && <span className="text-ink-faint/50">·</span>}
+                        {showCompany && e.company && <span className="text-[var(--border-strong)]">·</span>}
                         <Flag country={e.country} /><span>{e.city}</span>
                       </span>
                     )}
-                    {e.addedMs > 0 && <><span className="text-ink-faint/50">·</span><span className="tnum">{timeAgoMs(e.addedMs)}</span></>}
+                    {e.addedMs > 0 && <><span className="text-[var(--border-strong)]">·</span><span className="tnum">{timeAgoMs(e.addedMs)}</span></>}
                   </div>
                 </div>
                 <span className="tnum shrink-0 text-right text-[13px] font-semibold">

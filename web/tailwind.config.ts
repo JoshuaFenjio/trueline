@@ -12,13 +12,17 @@ const config: Config = {
         bg: "#FAFAF7",
         "bg-alt": "#F3F2EE",
         ink: {
-          DEFAULT: "#171614", // warm near-black — primary text
-          muted: "#6B6660", // secondary
-          faint: "#9C968C", // tertiary
+          // CSS variables, so bands and tinted cards can raise contrast locally.
+          DEFAULT: "var(--ink)", // warm near-black — primary text
+          muted: "var(--ink-muted)", // secondary
+          faint: "var(--ink-faint)", // tertiary
         },
         accent: "#0F766E", // deep teal — structural
-        ember: "#E5532F", // below market (semantic)
-        mint: "#1E9E6A", // above market / verified (semantic, data only)
+        ember: "var(--ember)", // below market (semantic)
+        mint: "var(--mint)", // above market / verified (semantic, data only)
+        sea: { 50: "var(--sea-50)", 100: "var(--sea-100)", 600: "var(--sea-600)", 800: "var(--sea-800)" },
+        stone: { 50: "var(--stone-50)", 100: "var(--stone-100)", 400: "var(--stone-400)", 700: "var(--stone-700)" },
+        leaf: { 50: "var(--leaf-50)", 100: "var(--leaf-100)", 600: "var(--leaf-600)", 800: "var(--leaf-800)" },
         brand: {
           // legacy brand aliases now resolve to the single teal accent
           1: "#0F766E",

@@ -132,7 +132,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
             </div>
           </div>
         </div>
-        <div className="grid grid-cols-3 gap-4 lg:w-[420px]">
+        <div className="stat-grid grid grid-cols-3 gap-4 lg:w-[420px]">
           <div className="card !p-4 text-center">
             <div className="mx-auto"><ScoreBadge score={c.payScore} size="md" /></div>
             <div className="mt-2 text-[11px] text-ink-faint">Pay Score</div>
@@ -274,7 +274,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
       </section>
 
       {/* 4. TRANSPARENCY. */}
-      <section className="mt-16 scroll-mt-24" id="transparency">
+      <section className="band band-stone mt-16 scroll-mt-24 py-12" id="transparency">
         <SectionHeader kicker="Transparency" title={`What ${c.company} publishes`} />
         <div className="card mt-5">
           <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.shield size={15} /></span><span className="text-[15px] font-semibold">Transparency breakdown</span></div>
@@ -293,7 +293,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
 
       {/* 5. WHERE THEY HIRE. */}
       {c.markets.length > 0 && (
-        <section className="mt-16 scroll-mt-24" id="locations">
+        <section className="band band-map mt-16 scroll-mt-24 py-12" id="locations">
           <SectionHeader kicker="Locations" title={`Where ${c.company} hires`} sub="Job ads by country, last 12 months. Median shown where 3+ disclose pay; dots mark office cities. Click a market for this company's ads there." />
           <div className="mt-5">
             <CompanyHiresMap
@@ -377,8 +377,8 @@ function WatchlistCompany({ w }: { w: WatchEntry }) {
           {w.description && <p className="mt-1.5 max-w-md text-[13px] leading-snug text-ink-muted">{w.description}</p>}
           <div className="mt-2 flex flex-wrap items-center gap-x-3 text-sm text-ink-muted">
             <span>{w.sector}</span>
-            {w.hqCity && <><span className="text-ink-faint/60">·</span><span>{w.hqCity}</span></>}
-            {w.domain && <><span className="text-ink-faint/60">·</span><a href={`https://${w.domain}`} target="_blank" rel="noopener noreferrer" className="hover:text-ink">{w.domain} ↗</a></>}
+            {w.hqCity && <><span className="text-[var(--border-strong)]">·</span><span>{w.hqCity}</span></>}
+            {w.domain && <><span className="text-[var(--border-strong)]">·</span><a href={`https://${w.domain}`} target="_blank" rel="noopener noreferrer" className="hover:text-ink">{w.domain} ↗</a></>}
           </div>
         </div>
       </div>

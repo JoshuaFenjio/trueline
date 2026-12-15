@@ -51,7 +51,7 @@ export default async function CountriesIndex() {
         </div>
       </section>
 
-      <section className="mt-12">
+      <section className="band band-sea mt-12 py-12">
         <SectionHeader kicker="Rank by role" title="Which countries pay most — by role" sub="Pick a role to re-rank every market by its median advertised base." />
         <div className="mt-5"><CountryRoleRanker data={europe} /></div>
       </section>

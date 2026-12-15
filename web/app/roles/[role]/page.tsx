@@ -142,7 +142,7 @@ export default async function RolePage({ params }: { params: { role: string } })
       ) : (
         <>
           {/* Stat cards */}
-          <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <section className="stat-grid mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
             <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(sp.median)} sub={`from ${hub.overall.n} salaried ads posted in the last 12 months`} />
             <StatCard icon={<Icon.scale size={15} />} label="Middle 50% of ads" value={`${eurK(sp.p25)}–${eurK(sp.p75)}`} sub="25th to 75th percentile" />
             <StatCard icon={<Icon.briefcase size={15} />} label="Job ads, last 12 months" value={hub.trackedN.toLocaleString()} sub={`${hub.disclosedN} disclose pay`} />
@@ -161,7 +161,7 @@ export default async function RolePage({ params }: { params: { role: string } })
               role x country view in place (facts first, then that market's
               latest ads, then the map) instead of dropping the role by
               navigating to the generic country page. */}
-          <section className="mt-8" data-pay-by-country>
+          <section className="band band-map mt-10 py-10" data-pay-by-country>
             <SectionHeader kicker="Across Europe" title={`${label} pay by country`} sub="Median advertised base per market for this role family, from ads posted in the last 12 months." />
             <div className="mt-5">
               <RolePayMap

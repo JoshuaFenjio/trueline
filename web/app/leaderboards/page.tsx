@@ -124,7 +124,7 @@ export default async function Leaderboards({
       <p className="mt-3 text-[12px] text-ink-faint">View: <span className="text-ink">Median advertised base</span> · Source: SalaryRadar data · Updated {timeAgo(refreshed)}</p>
 
       {/* Countries — primary */}
-      <section className="mt-10 scroll-mt-24" id="countries">
+      <section className="band band-sea mt-10 scroll-mt-24 py-12" id="countries">
         <SectionHeader kicker="By country" title="Top paying countries in Europe" sub="Median advertised base salary, with each market's transparency — the share of ads on employers' own job boards that publish pay (boards that only list salaried roles are left out of the rate)." />
         <RowFilter label="countries"><div className="mt-6 card overflow-hidden !p-0">
           <div className="flex items-center gap-3 border-b px-4 py-3 text-[12px] text-ink-faint" style={{ borderColor: "var(--border)" }}>
@@ -179,7 +179,7 @@ export default async function Leaderboards({
       </section>
 
       {/* Overall companies */}
-      <section className="mt-16 scroll-mt-24" id="overall">
+      <section className="band band-leaf mt-16 scroll-mt-24 py-12" id="overall">
         <SectionHeader kicker="Overall" title="Top-paying companies" sub="Highest median advertised base across every sector. Company midpoints need 3+ salaried postings." />
         <RowFilter label="companies"><div className="mt-6"><RankTable rows={toPayVMs(lb.topCompanies, (s) => `/companies/${s}`)} /></div></RowFilter>
         <JsonLd data={itemListLd("Top-paying companies", lb.topCompanies.map((c) => ({ name: c.label, href: `/companies/${c.slug}` })))} />
@@ -214,7 +214,7 @@ export default async function Leaderboards({
 
       {/* Three-column band. #cities is the anchor the homepage's "Top-paying
           cities" header links to. */}
-      <section className="band section-y mt-16 scroll-mt-24" id="cities">
+      <section className="band band-stone section-y mt-16 scroll-mt-24" id="cities">
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
           <div className="card">
             <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.pin size={15} /></span><span className="text-[15px] font-semibold">Top paying cities</span></div>

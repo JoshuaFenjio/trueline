@@ -77,7 +77,7 @@ export default async function TransparencyStatsPage() {
         </ul>
       </section>
 
-      <section className="mt-10">
+      <section className="band band-sea mt-10 py-10">
         <h2 className="text-xl font-semibold">Pay disclosure and median salary by country</h2>
         <p className="mt-1 text-[13px] text-ink-faint">Countries with at least 100 ads in the last 12 months on employers&rsquo; own job boards. Median (all salaried ads) shown once a country has 8.</p>
         <div className="mt-4 card overflow-x-auto !p-0">

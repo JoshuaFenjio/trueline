@@ -181,7 +181,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
       ) : (
         <>
           {/* Stat cards */}
-          <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          <section className="stat-grid mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
             <StatCard icon={<Icon.bars size={15} />} label="Median advertised base" value={eur(sp.median)} sub={`from ${hub.overall.n} salaried ads posted in the last 12 months`} />
             <StatCard icon={<Icon.scale size={15} />} label="Middle 50% of ads" value={`${eurK(sp.p25)}–${eurK(sp.p75)}`} sub="25th to 75th percentile" />
             <StatCard icon={<Icon.spark size={15} />} label="Top 10% of ads (P90)" value={eurK(sp.p90)} sub="Best-paid tenth" />
@@ -208,7 +208,7 @@ export default async function RoleLevelPage({ params }: { params: { role: string
           </section>
 
           {/* Countries + companies */}
-          <section className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <section className="band band-stone mt-10 grid grid-cols-1 gap-6 py-10 lg:grid-cols-2">
             <div className="card">
               <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.globe size={15} /></span><span className="text-[15px] font-semibold">Top paying countries</span></div>
               <ol className="mt-4">

@@ -201,7 +201,7 @@ export default async function Home({
           from live gated data. Horizontal-scroll on mobile. */}
       {heroBand.cells.length > 0 && (
         <section className="mt-8 md:mt-10">
-          <div className="card overflow-hidden !p-0">
+          <div className="card tint-sea overflow-hidden !p-0">
             <div className="flex flex-col md:flex-row md:items-stretch">
               <div className="shrink-0 border-b p-5 md:w-60 md:border-b-0 md:border-r" style={{ borderColor: "var(--border)" }}>
                 <div className="eyebrow">Country spotlight</div>
@@ -237,7 +237,7 @@ export default async function Home({
       {(weekly.topRole || weekly.topCompany || weekly.mover) && (
         <section className="mt-8 md:mt-10">
           <SectionHeader kicker="Live · last 7 days" title="This week on SalaryRadar" />
-          <div className="mt-5 grid gap-3 sm:grid-cols-3">
+          <div className="stat-grid mt-5 grid gap-3 sm:grid-cols-3">
             {weekly.topRole && (
               <Link href={`/roles/${weekly.topRole.slug}`} className="card card-hover !p-5">
                 <div className="text-[11px] text-ink-faint">Highest-median role family</div>
@@ -359,7 +359,7 @@ export default async function Home({
             )}
 
             {/* Country table + map */}
-            <section className="mt-14">
+            <section className="band band-map mt-14 py-12">
               <SectionHeader kicker="Across Europe" title={`${roleDisplay} pay by country`} />
               <div className="surface mt-5 rounded-card p-5">
                 <EuropePayMap data={europe} withTable hideRoleSelect initialRole={roleLabel} highlightCountry={result.city} />
@@ -373,7 +373,7 @@ export default async function Home({
           search result is shown (that view already renders a country table+map,
           so this would be a duplicate second map). */}
       {result === null && (
-        <section className="band section-y mt-16">
+        <section className="band band-map section-y mt-16">
           <div className="flex items-end justify-between gap-4">
             <SectionHeader kicker="Geography" title="The Europe pay map" />
             <span className="hidden md:block"><ArrowLink href="/locations/countries">Explore countries</ArrowLink></span>
@@ -409,7 +409,7 @@ export default async function Home({
 
       {/* Top-paying cities */}
       {mapData.cities.length > 0 && (
-        <section className="band mt-16 py-14">
+        <section className="band band-stone mt-16 py-14">
           <div className="flex items-end justify-between gap-4">
             <LinkedSectionHeader
               href="/leaderboards#cities"

@@ -232,7 +232,7 @@ export default async function CompaniesPage({
       <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2"><span className="text-[11px] text-ink-faint">Scale</span><PayScaleLegend /></div>
 
       {/* Bottom insight cards */}
-      <section className="mt-12 grid gap-6 md:grid-cols-2">
+      <section className="band band-stone mt-12 grid gap-6 py-12 md:grid-cols-2">
         <div className="card">
           <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.layers size={15} /></span><span className="text-[15px] font-semibold">Average score by sector</span></div>
           <ol className="mt-4">

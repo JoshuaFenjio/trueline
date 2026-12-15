@@ -75,7 +75,7 @@ export default async function RolesIndex() {
       </div>
 
       {/* Stat band */}
-      <section className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
+      <section className="stat-grid mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
         {[
           { icon: Icon.bars, v: stats.salaried.toLocaleString(), l: "Salaried job ads tracked" },
           { icon: Icon.briefcase, v: ranked.length, l: "Role families benchmarked" },
@@ -99,7 +99,7 @@ export default async function RolesIndex() {
       )}
 
       {/* Top by median + volume */}
-      <section className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
+      <section className="band band-sea mt-12 grid grid-cols-1 gap-6 py-12 lg:grid-cols-2">
         <div className="card">
           <div className="flex items-center gap-2.5"><span className="icon-chip"><Icon.trophy size={15} /></span><span className="text-[15px] font-semibold">Highest-paying role families</span></div>
           <div className="mt-4">{ranked.length ? <RankTable rows={toPayVMs(ranked.slice(0, 10).map((r) => ({ label: familyLabel(r.name), slug: r.slug, value: r.median!, n: r.n })), (s) => `/roles/${s}`)} /> : <p className="text-sm text-ink-faint">No role family clears the 8-ad gate yet.</p>}</div>
