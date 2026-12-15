@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { RolePlaceHub } from "@/lib/data";
 import { SectionHeader, RankTable, toPayVMs, Breadcrumbs, PillButton, GatedState } from "@/components/blocks";
 import { PostingList } from "@/components/PostingList";
+import { FollowButton } from "@/components/FollowButton";
 import { Flag } from "@/components/Flag";
 import { Icon } from "@/components/icons";
 import { JsonLd, PercentileStrip, AnswerLead, FaqBlock } from "@/components/Seo";
@@ -93,6 +94,7 @@ export function RolePlaceView({ hub, refreshed }: { hub: RolePlaceHub; refreshed
             <Link href={rolePlacePath(hub.slug, "country", slugify(hub.country))} className="rounded-full border px-3 py-1 text-ink-muted hover:text-ink" style={{ background: "var(--surface-1)" }}>{label} in {hub.country}</Link>
           )}
         </div>
+        {hub.kind === "city" && <div className="mt-4"><FollowButton target={{ kind: "role_city", role: hub.role, city: hub.place }} label={`${label} in ${hub.place}`} /></div>}
       </header>
 
       {!sp || !rs ? (

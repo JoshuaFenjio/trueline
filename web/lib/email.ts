@@ -16,7 +16,7 @@ export const emailConfigured = Boolean(process.env.RESEND_API_KEY);
 const OWNER_ONLY = !process.env.EMAIL_FROM;
 const FROM = process.env.EMAIL_FROM || "SalaryRadar <onboarding@resend.dev>";
 
-export async function sendEmail(to: string, subject: string, html: string, text?: string): Promise<boolean> {
+export async function sendEmail(to: string, subject: string, html: string, text?: string, headers?: Record<string, string>): Promise<boolean> {
   if (!process.env.RESEND_API_KEY) {
     console.log(`[email:scaffold] would send to ${to} — "${subject}"\n${text || html.replace(/<[^>]+>/g, " ")}`);
     return false; // not delivered (no provider), but the caller proceeds
@@ -35,7 +35,7 @@ export async function sendEmail(to: string, subject: string, html: string, text?
         Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ from: FROM, to, subject, html, text }),
+      body: JSON.stringify({ from: FROM, to, subject, html, text, ...(headers ? { headers } : {}) }),
     });
     if (!r.ok) {
       // Never fail silently — surface the provider's reason (e.g. a 403 for an

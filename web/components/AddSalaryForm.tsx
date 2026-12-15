@@ -1,5 +1,6 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { fetchMe } from "@/components/AccountMenu";
 import { Combobox } from "@/components/Combobox";
 import { PrimaryButton } from "@/components/ui";
 import { Icon } from "@/components/icons";
@@ -166,6 +167,7 @@ export function AddSalaryForm({
         )}
       </div>
 
+      <SaveToAccount />
       <div className="pt-1">
         <PrimaryButton className="w-full">Submit for review</PrimaryButton>
       </div>
@@ -186,6 +188,20 @@ function Field({ label, hint, children }: { label: string; hint?: string; childr
       <span className="mb-1.5 block text-xs text-ink-muted">{label}</span>
       {children}
       {hint && <span className="mt-1 block text-[11px] text-ink-faint">{hint}</span>}
+    </label>
+  );
+}
+
+// Signed in: offer to keep a private copy in their account (My salary). The
+// anonymous submission is unchanged and is never linked to the account.
+function SaveToAccount() {
+  const [email, setEmail] = useState<string | null>(null);
+  useEffect(() => { fetchMe().then(setEmail); }, []);
+  if (!email) return null;
+  return (
+    <label className="flex items-start gap-2 rounded-lg p-3 text-[13px]" style={{ background: "var(--sea-50)" }}>
+      <input id="save-mine" type="checkbox" name="save_mine" value="yes" defaultChecked className="mt-0.5" />
+      <span>Also keep this in my account, privately, to see where it stands. The submission itself stays anonymous.</span>
     </label>
   );
 }

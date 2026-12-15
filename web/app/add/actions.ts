@@ -3,6 +3,7 @@
 import { redirect } from "next/navigation";
 import { getSupabase } from "@/lib/supabase";
 import { slugify } from "@/lib/format";
+import { authClient } from "@/lib/auth";
 
 export async function submitSalary(formData: FormData) {
   const sb = getSupabase();
@@ -56,6 +57,20 @@ export async function submitSalary(formData: FormData) {
     let retry = await sb!.from("submissions").insert({ ...core, comments: note });
     if (retry.error) retry = await sb!.from("submissions").insert(core);
     if (retry.error) redirect("/add?error=save");
+  }
+
+  // Private copy for a signed-in visitor who asked for it (My salary). Written
+  // as the user (RLS); the anonymous submission above carries no user id.
+  if (formData.get("save_mine") === "yes" && core.base_eur) {
+    const asUser = authClient();
+    const { data } = await asUser.auth.getUser();
+    if (data.user) {
+      const { error: e } = await asUser.from("my_salaries").upsert({
+        user_id: data.user.id, role_family: core.role_family, level: core.level, country: core.country, city: core.city,
+        base_eur: core.base_eur, updated_at: new Date().toISOString(),
+      });
+      if (e) console.error("[add] save my salary:", e.message);
+    }
   }
 
   redirect(`/add/thanks?role=${encodeURIComponent(core.role_family)}&slug=${slugify(core.role_family)}`);

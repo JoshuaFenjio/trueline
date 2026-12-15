@@ -5,6 +5,7 @@ import { NavEnhancer } from "@/components/NavEnhancer";
 import { FooterSwitch } from "@/components/FooterSwitch";
 import { BrandLockup } from "@/components/BrandLockup";
 import { SmartSearch } from "@/components/SmartSearch";
+import { AccountMenu } from "@/components/AccountMenu";
 import { EmailCapture } from "@/components/EmailCapture";
 import { slugify } from "@/lib/format";
 
@@ -76,6 +77,7 @@ export async function NavBar() {
           >
             Add salary
           </Link>
+          <AccountMenu />
         </div>
 
         {/* Mobile menu */}
@@ -93,6 +95,7 @@ export async function NavBar() {
               <MobileLink href="/leaderboards" label="Leaderboards" />
               <MobileLink href="/methodology" label="Methodology" />
             </div>
+            <div className="mt-2 border-t pt-2" style={{ borderColor: "var(--border)" }}><AccountMenu mobile /></div>
             <Link href="/add" className="btn-primary mt-3 block rounded-lg px-4 py-2 text-center text-sm font-semibold">Add salary</Link>
           </div>
         </details>
@@ -151,6 +154,8 @@ const FOOTER_COLS: { title: string; links: { href: string; label: string }[] }[]
     links: [
       { href: "/methodology", label: "Data & sources" },
       { href: "/methodology#sample-gates", label: "Accuracy & gates" },
+      { href: "/privacy", label: "Privacy" },
+      { href: "/terms", label: "Terms" },
       { href: "mailto:hello@salaryradar.eu", label: "Contact" },
     ],
   },

@@ -5,7 +5,7 @@ import { absoluteUrl } from "@/lib/site";
 // is unambiguous to each operator: we want SalaryRadar's figures read, cited
 // and linked by AI answer engines as well as search.
 const AI_BOTS = ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot", "Google-Extended"];
-const PRIVATE = ["/admin", "/api/"];
+const PRIVATE = ["/admin", "/api/", "/account", "/signin", "/auth/", "/alerts/"];
 
 export default function robots(): MetadataRoute.Robots {
   return {

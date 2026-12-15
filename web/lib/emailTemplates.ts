@@ -121,3 +121,76 @@ export function magicLinkEmail(query: string, matching: number, link: string): {
   ].join("\n");
   return { subject, html, text };
 }
+
+const P = (html: string, muted = false) =>
+  `<p style="margin:0 0 14px;font-family:${FONT};font-size:${muted ? 13 : 15}px;line-height:1.55;color:${muted ? INK_MUTED : INK}">${html}</p>`;
+
+/** Sign-in / sign-up magic link. Same mail for a new or a returning address. */
+export function signInEmail(link: string): { subject: string; html: string; text: string } {
+  const subject = "Your SalaryRadar sign-in link";
+  const html = shell({
+    title: "Sign in to SalaryRadar",
+    preheader: "One tap to sign in. The link works once and expires in an hour.",
+    cta: { label: "Sign in", href: link },
+    bodyHtml:
+      P("Tap the button to sign in. No password needed; if this is your first time, this creates your account.") +
+      P("The link works once and expires in an hour. If you didn't ask for it, ignore this email and nothing happens.", true),
+  });
+  const text = ["Sign in to SalaryRadar", "", "Open this link to sign in (works once, expires in an hour):", link, "", "If you didn't ask for it, ignore this email.", "", TAGLINE].join("\n");
+  return { subject, html, text };
+}
+
+/** Double opt-in for the weekly alert digest. */
+export function alertsConfirmEmail(link: string): { subject: string; html: string; text: string } {
+  const subject = "Confirm your weekly SalaryRadar alerts";
+  const html = shell({
+    title: "Confirm your weekly alerts",
+    preheader: "One tap and we'll email you once a week when something you follow changes.",
+    cta: { label: "Yes, send me weekly alerts", href: link },
+    bodyHtml:
+      P("You followed a company or role on SalaryRadar. Confirm and we'll send one email a week when something you follow has a new salaried job ad or its median moves.") +
+      P("Nothing is sent until you confirm. Every alert has a one-click unsubscribe.", true),
+  });
+  const text = ["Confirm your weekly alerts", "", "Confirm and we'll email you once a week when something you follow changes:", link, "", "Nothing is sent until you confirm.", "", TAGLINE].join("\n");
+  return { subject, html, text };
+}
+
+export interface DigestItem {
+  label: string; // "Wise", "Data Engineer", "Data Engineer in Berlin"
+  href: string; // absolute
+  newAds: { title: string; place: string; pay: string; url: string | null }[];
+  newAdsTotal: number;
+  median: { now: number; before: number | null } | null; // only when it changed
+}
+/** Weekly digest. Only items with something new are passed in. */
+export function digestEmail(items: DigestItem[], unsubscribeUrl: string, accountUrl: string): { subject: string; html: string; text: string } {
+  const eurS = (n: number) => "€" + Math.round(n).toLocaleString("en-IE");
+  const subject = items.length === 1 ? `This week: ${items[0].label}` : `This week: ${items.length} things you follow changed`;
+  const blocks = items.map((it) => {
+    const med = it.median
+      ? `<div style="font-family:${FONT};font-size:14px;color:${INK};margin:4px 0 8px">Median advertised base ${it.median.before != null ? `${eurS(it.median.before)} → ` : ""}<strong>${eurS(it.median.now)}</strong></div>`
+      : "";
+    const ads = it.newAds.map((a) =>
+      `<li style="margin:0 0 6px;font-family:${FONT};font-size:14px;color:${INK}">${a.url ? `<a href="${esc(a.url)}" style="color:${TEAL}">${esc(a.title)}</a>` : esc(a.title)} <span style="color:${INK_MUTED}">· ${esc(a.place)} · ${esc(a.pay)}</span></li>`).join("");
+    const more = it.newAdsTotal > it.newAds.length ? `<div style="font-family:${FONT};font-size:13px;color:${INK_MUTED}">+ ${it.newAdsTotal - it.newAds.length} more new salaried ads</div>` : "";
+    return `<div style="border-top:1px solid ${BORDER};padding:14px 0">
+      <a href="${esc(it.href)}" style="font-family:${FONT};font-size:16px;font-weight:600;color:${INK};text-decoration:none">${esc(it.label)}</a>
+      ${med}${it.newAds.length ? `<ul style="margin:6px 0 0;padding-left:18px">${ads}</ul>${more}` : ""}
+    </div>`;
+  }).join("");
+  const html = shell({
+    title: "What changed this week",
+    preheader: subject,
+    bodyHtml: blocks + P(`Manage what you follow in <a href="${esc(accountUrl)}" style="color:${TEAL}">your account</a>. <a href="${esc(unsubscribeUrl)}" style="color:${TEAL}">Unsubscribe</a> in one click.`, true),
+  });
+  const text = [
+    "What changed this week", "",
+    ...items.flatMap((it) => [
+      it.label + (it.median ? ` — median ${it.median.before != null ? eurS(it.median.before) + " -> " : ""}${eurS(it.median.now)}` : ""),
+      ...it.newAds.map((a) => `  - ${a.title} · ${a.place} · ${a.pay}${a.url ? " " + a.url : ""}`),
+      it.href, "",
+    ]),
+    `Manage alerts: ${accountUrl}`, `Unsubscribe: ${unsubscribeUrl}`,
+  ].join("\n");
+  return { subject, html, text };
+}

@@ -1209,6 +1209,20 @@ async function _getCompareRole(companies: { company: string; slug: string }[], r
   });
 }
 
+// "Where you stand" for a signed-in visitor's saved salary: the percentile of
+// their base among ADVERTISED bases for the same role, in their country when
+// that slice clears the median gate, else across Europe. Computed for them
+// only (their account page); the saved salary itself never enters any figure.
+export interface Standing { scope: "country" | "europe"; place: string; role: string; n: number; percentile: number; median: number }
+export async function standingFor(role: string, country: string | null, base: number): Promise<Standing | null> {
+  const rows = usable(await getData()).filter((p) => p.roleFamily === role);
+  const inCountry = country ? rows.filter((p) => p.country === country) : [];
+  const pick = inCountry.length >= N_MEDIAN ? { scope: "country" as const, place: country!, vals: inCountry } : rows.length >= N_MEDIAN ? { scope: "europe" as const, place: "Europe", vals: rows } : null;
+  if (!pick) return null;
+  const vals = pick.vals.map((p) => p.annual);
+  return { scope: pick.scope, place: pick.place, role, n: vals.length, percentile: percentileRank(vals, base), median: Math.round(median(vals)) };
+}
+
 // ---------------------------------------------------------------------------
 // City map data — salaried count + median per city (for the EMEA bubble map).
 // ---------------------------------------------------------------------------

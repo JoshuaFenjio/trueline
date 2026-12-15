@@ -6,6 +6,7 @@ import { SectionHeader, RankTable, toPayVMs, LevelLadder, TrendBadge, GatedState
 import { MeasureBar } from "@/components/MeasureBar";
 import { DensityCurve } from "@/components/DensityCurve";
 import { ShareButton } from "@/components/ShareButton";
+import { FollowButton } from "@/components/FollowButton";
 import { PostingList } from "@/components/PostingList";
 import { RolePayMap } from "@/components/RolePayMap";
 import { Flag } from "@/components/Flag";
@@ -133,6 +134,7 @@ export default async function RolePage({ params }: { params: { role: string } })
         <div className="flex items-center gap-2">
           <TrendBadge trend={hub.trend} />
           <ShareButton />
+          {role !== "Other" && <FollowButton target={{ kind: "role", role }} label={label} />}
         </div>
       </header>
       {lead && <AnswerLead text={lead} />}

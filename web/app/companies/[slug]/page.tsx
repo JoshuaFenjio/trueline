@@ -12,6 +12,7 @@ import { CommunityActivity } from "@/components/CommunityActivity";
 import { CompanyHiresMap } from "@/components/CompanyHiresMap";
 import { GpgModule } from "@/components/GpgModule";
 import { ShareButton } from "@/components/ShareButton";
+import { FollowButton } from "@/components/FollowButton";
 import { Icon } from "@/components/icons";
 import { eur, eurK, pct, timeAgo, slugify } from "@/lib/format";
 import { familyLabel } from "@/lib/roleNames";
@@ -152,6 +153,7 @@ export default async function CompanyPage({ params }: { params: { slug: string }
       <div className="mt-5 flex flex-wrap items-center gap-3">
         <Link href={compareHref} className="pill-btn"><Icon.scale size={15} /><span>Compare</span></Link>
         <ShareButton />
+        <FollowButton target={{ kind: "company", company: c.company }} label={c.company} />
         <span className="ml-auto text-[12px] text-ink-faint">Median advertised base <span className="tnum text-ink">{eur(c.midpoint)}</span> · from {c.n} salaried job ads · refreshed {timeAgo(refreshed)}</span>
       </div>
 
