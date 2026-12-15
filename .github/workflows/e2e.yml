@@ -40,6 +40,10 @@ jobs:
       # Vercel deployment protection and 302 to a login page.
       BASE_URL: ${{ inputs.base_url || 'https://trueline-azure.vercel.app' }}
       CI: "1"
+      # Account journeys mint a one-time sign-in token for dedicated test
+      # inboxes (delivered+e2e-*@resend.dev). Same secrets the refresh job uses.
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
