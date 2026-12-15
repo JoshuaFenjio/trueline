@@ -1,11 +1,11 @@
 "use client";
 import { useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useProgressRouter } from "@/components/RouteProgress";
 
 interface Co { name: string; slug: string }
 
 export function CompareBuilder({ all, selected, role }: { all: Co[]; selected: string[]; role?: string | null }) {
-  const router = useRouter();
+  const router = useProgressRouter();
   const [q, setQ] = useState("");
   const chosen = selected.map((s) => all.find((a) => a.slug === s)).filter(Boolean) as Co[];
 

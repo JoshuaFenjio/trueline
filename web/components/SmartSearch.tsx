@@ -1,6 +1,6 @@
 "use client";
-import { useCallback, useMemo, useRef, useState } from "react";
-import { useRouter } from "next/navigation";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useProgressRouter, LANDED } from "@/components/RouteProgress";
 import { parseQuery, searchHref } from "@/lib/parseQuery";
 import { levelHeading } from "@/lib/levels";
 import { Combobox } from "@/components/Combobox";
@@ -37,7 +37,18 @@ export function SmartSearch(props: Props) {
   const cities = props.cities ?? src.cities;
   const companies = props.companies ?? src.companies;
   const countries = props.countries ?? src.countries;
-  const router = useRouter();
+  const router = useProgressRouter();
+  // Pending: a search was sent and the next page is on its way. Shown as a
+  // spinner the instant Enter / Search / a suggestion is chosen; cleared when
+  // the URL changes (or after 10 s, should the navigation never land).
+  const [pending, setPending] = useState(false);
+  useEffect(() => {
+    const clear = () => setPending(false);
+    window.addEventListener(LANDED, clear);
+    return () => window.removeEventListener(LANDED, clear);
+  }, []);
+  useEffect(() => { if (!pending) return; const t = setTimeout(() => setPending(false), 10000); return () => clearTimeout(t); }, [pending]);
+  const go = (href: string) => { setPending(true); router.push(href); };
   const [q, setQ] = useState("");
   const [location, setLocation] = useState("");
   const [open, setOpen] = useState(false);
@@ -99,13 +110,13 @@ export function SmartSearch(props: Props) {
   // Everything resolves server-side in /search (gates + "what matched" note).
   function submit() {
     if (!qt && !location) return;
-    router.push(searchHref(qt, compact ? undefined : location));
+    go(searchHref(qt, compact ? undefined : location));
     setOpen(false);
   }
 
   function pick(s: Sug) {
-    if (s.href) { router.push(s.href); setOpen(false); return; }
-    if (s.role) { setQ(familyLabel(s.role)); router.push(searchHref(familyLabel(s.role), compact ? undefined : location)); setOpen(false); }
+    if (s.href) { go(s.href); setOpen(false); return; }
+    if (s.role) { setQ(familyLabel(s.role)); go(searchHref(familyLabel(s.role), compact ? undefined : location)); setOpen(false); }
   }
 
   function onKey(e: React.KeyboardEvent) {
@@ -157,9 +168,11 @@ export function SmartSearch(props: Props) {
           onFocus={() => setOpen(true)}
           onBlur={() => setTimeout(() => setOpen(false), 150)}
           placeholder="Search role, city, company…"
-          className="field w-full rounded-lg px-3 py-2 text-sm md:w-52"
+          className="field w-full rounded-lg px-3 py-2 pr-8 text-sm md:w-52"
           aria-label="Search roles, cities, or companies"
+          aria-busy={pending}
         />
+        {pending && <span className="spinner absolute right-3 top-1/2 -translate-y-1/2 text-[13px] text-[var(--accent)]" role="status" aria-label="Searching" data-search-pending />}
         {dropdown}
       </div>
     );
@@ -199,7 +212,10 @@ export function SmartSearch(props: Props) {
             className="min-w-0 flex-1 xl:w-[8.5rem] xl:flex-none xl:shrink-0"
             inputClassName="w-full border-0 bg-transparent py-2.5 pl-2 pr-1 text-[15px] text-ink-muted outline-none placeholder:text-ink-faint"
           />
-          <button onClick={submit} className="btn-primary shrink-0 rounded-lg px-5 py-2.5 text-sm font-semibold xl:ml-1.5">Search</button>
+          <button onClick={submit} disabled={pending} aria-busy={pending} className="btn-primary inline-flex shrink-0 items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold xl:ml-1.5">
+            {pending && <span className="spinner text-[13px]" role="status" aria-label="Searching" data-search-pending />}
+            <span>Search</span>
+          </button>
         </div>
       </div>
       {dropdown}

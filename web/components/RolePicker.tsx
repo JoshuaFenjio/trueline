@@ -1,5 +1,5 @@
 "use client";
-import { useRouter } from "next/navigation";
+import { useProgressRouter } from "@/components/RouteProgress";
 import { Combobox } from "./Combobox";
 import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { useMemo } from "react";
@@ -8,7 +8,7 @@ import { useMemo } from "react";
 // (?role=), so the whole server-rendered view — H1, facts strip, company/city
 // modules, country table+map — recomputes together and the link is shareable.
 export function RolePicker({ roles, role, city }: { roles: string[]; role: string; city?: string }) {
-  const router = useRouter();
+  const router = useProgressRouter();
   const options = useMemo(() => roleOptions(roles), [roles]);
   return (
     <Combobox

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useProgressRouter } from "@/components/RouteProgress";
 import { ComposableMap, Geographies, Geography } from "react-simple-maps";
 import topo from "@/lib/europe.topo.json";
 import type { EuropePayData, CountryPay, CountryFinding } from "@/lib/data";
@@ -48,7 +48,7 @@ export function EuropePayMap({
   // and link to that level's own page (via the gated /search resolver).
   const [levelHint, setLevelHint] = useState<Level | null>(null);
   const [tip, setTip] = useState<{ x: number; y: number; name: string; c: CountryPay | null } | null>(null);
-  const router = useRouter();
+  const router = useProgressRouter();
   useEffect(() => setMounted(true), []);
   // Keep the widget in sync when the server hands down a new role (URL-driven
   // navigation reuses this client instance, so a prop change alone won't apply).

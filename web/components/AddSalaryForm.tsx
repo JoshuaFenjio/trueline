@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { fetchMe } from "@/components/AccountMenu";
 import { Combobox } from "@/components/Combobox";
-import { PrimaryButton } from "@/components/ui";
+import { SubmitButton } from "@/components/SubmitButton";
 import { Icon } from "@/components/icons";
 import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { LEVELS, isManagementLevel, type Level } from "@/lib/levels";
@@ -169,7 +169,7 @@ export function AddSalaryForm({
 
       <SaveToAccount />
       <div className="pt-1">
-        <PrimaryButton className="w-full">Submit for review</PrimaryButton>
+        <SubmitButton className="btn-primary w-full rounded-xl px-5 py-3 text-sm" pendingLabel="Submitting…">Submit for review</SubmitButton>
       </div>
       <p className="text-center text-xs text-ink-faint">
         Anonymous. Reviewed by a human before use. Never attributed to you or shown as an individual data point.

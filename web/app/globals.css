@@ -482,3 +482,19 @@ select.field option {
 .stat-grid > .card:nth-child(4n + 2) { background: var(--leaf-50); border-color: var(--leaf-100); --ink-faint: var(--ink-muted); }
 .stat-grid > .card:nth-child(4n + 3) { background: var(--stone-50); border-color: var(--stone-100); --ink-faint: var(--ink-muted); }
 .stat-grid > .card:nth-child(4n + 4) { background: var(--map-band); border-color: var(--sea-100); --ink-faint: var(--ink-muted); }
+
+/* Route progress bar (components/RouteProgress). Creeps toward 85% while the
+   next page renders, jumps to 100% and fades when it lands. */
+.route-progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 100; pointer-events: none; }
+.route-progress-bar { height: 100%; width: 0; background: var(--accent); box-shadow: 0 0 6px rgba(15, 118, 110, 0.45); opacity: 0; }
+.route-progress[data-state="running"] .route-progress-bar { opacity: 1; width: 85%; transition: width 8s cubic-bezier(0.1, 0.8, 0.2, 1); }
+.route-progress[data-state="done"] .route-progress-bar { opacity: 0; width: 100%; transition: width 0.15s ease-out, opacity 0.3s ease 0.15s; }
+@media (prefers-reduced-motion: reduce) {
+  .route-progress[data-state="running"] .route-progress-bar { width: 85%; transition: none; }
+  .route-progress[data-state="done"] .route-progress-bar { transition: opacity 0.2s; }
+}
+
+/* Inline spinner for buttons and inputs that are waiting on a navigation. */
+.spinner { display: inline-block; width: 1em; height: 1em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin 0.7s linear infinite; vertical-align: -0.15em; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2s; } }

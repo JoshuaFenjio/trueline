@@ -1,6 +1,6 @@
 "use client";
 import { useMemo } from "react";
-import { useRouter } from "next/navigation";
+import { useProgressRouter } from "@/components/RouteProgress";
 import { Combobox } from "./Combobox";
 import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { slugify } from "@/lib/format";
@@ -8,7 +8,7 @@ import { slugify } from "@/lib/format";
 // Role selector on /compare. Drives ?role=<slug> so "Wise vs Monzo for Data
 // Engineer" is a shareable, server-rendered link.
 export function CompareRolePicker({ roles, role, companies }: { roles: string[]; role: string | null; companies: string[] }) {
-  const router = useRouter();
+  const router = useProgressRouter();
   const options = useMemo(() => roleOptions(roles), [roles]);
   return (
     <Combobox

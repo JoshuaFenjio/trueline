@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
-import { useRouter, usePathname } from "next/navigation";
+import { usePathname } from "next/navigation";
+import { useProgressRouter } from "@/components/RouteProgress";
 
 type Target = { kind: "company"; company: string } | { kind: "role"; role: string } | { kind: "role_city"; role: string; city: string };
 
@@ -8,7 +9,7 @@ type Target = { kind: "company"; company: string } | { kind: "role"; role: strin
 // Signed out: the button takes you to sign in and back. State is asked from
 // the browser, since the page itself is cached for everyone.
 export function FollowButton({ target, label }: { target: Target; label: string }) {
-  const router = useRouter();
+  const router = useProgressRouter();
   const path = usePathname();
   const [state, setState] = useState<{ signedIn: boolean; following: boolean } | null>(null);
   const [busy, setBusy] = useState(false);

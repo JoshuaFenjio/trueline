@@ -4,6 +4,7 @@ import { redirect } from "next/navigation";
 import { Breadcrumbs } from "@/components/blocks";
 import { currentUser, safeNext } from "@/lib/auth";
 import { requestLink } from "./actions";
+import { SubmitButton } from "@/components/SubmitButton";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Sign in", robots: { index: false, follow: false }, alternates: { canonical: "/signin" } };
@@ -43,7 +44,7 @@ export default async function SignIn({ searchParams }: { searchParams: { sent?: 
             <span className="text-[13px] font-medium">Email</span>
             <input id="signin-email" name="email" type="email" required autoComplete="email" inputMode="email" className="field mt-1.5 w-full px-3 py-3" placeholder="you@example.com" />
           </label>
-          <button type="submit" className="btn-primary w-full rounded-lg px-4 py-3 text-sm font-semibold">Email me a sign-in link</button>
+          <SubmitButton className="btn-primary w-full rounded-lg px-4 py-3 text-sm font-semibold" pendingLabel="Sending…">Email me a sign-in link</SubmitButton>
           <p className="text-[12px] text-ink-faint">
             By continuing you agree to our <Link href="/terms" className="underline">terms</Link> and <Link href="/privacy" className="underline">privacy notice</Link>.
           </p>

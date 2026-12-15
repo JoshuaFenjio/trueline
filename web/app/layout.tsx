@@ -4,6 +4,7 @@ import "./globals.css";
 import { NavBar, Footer } from "@/components/Chrome";
 import { SITE_URL } from "@/lib/site";
 import { Suspense } from "react";
+import { RouteProgress } from "@/components/RouteProgress";
 import { SearchEcho } from "@/components/SearchEcho";
 
 // Self-hosted (see app/fonts/README.md): next/font/google broke the build.
@@ -48,6 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={schibsted.variable}>
       <body className="font-sans">
+        <Suspense fallback={null}><RouteProgress /></Suspense>
         <NavBar />
         <main className="container-page"><Suspense fallback={null}><SearchEcho /></Suspense>{children}</main>
         <Footer />

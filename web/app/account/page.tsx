@@ -8,6 +8,7 @@ import { standingFor, getRoleFamilies, getCountryList } from "@/lib/data";
 import { familyLabel, roleOptions } from "@/lib/roleNames";
 import { LEVELS } from "@/lib/levels";
 import { eur } from "@/lib/format";
+import { SubmitButton } from "@/components/SubmitButton";
 import { saveMySalary, removeMySalary, unfollowAction, resendOptIn, deleteAccount } from "./actions";
 
 export const dynamic = "force-dynamic";
@@ -98,8 +99,8 @@ export default async function Account({ searchParams }: { searchParams: Record<s
             <input id="my-base" name="base_eur" type="number" inputMode="numeric" min={1000} max={2000000} step={500} required defaultValue={mine?.base_eur ?? ""} className="field mt-1.5 w-full px-3 py-2.5" />
           </label>
           <div className="flex flex-wrap gap-3 sm:col-span-2">
-            <button type="submit" className="btn-primary rounded-lg px-4 py-2.5 text-sm font-semibold">{mine ? "Update my salary" : "Save my salary"}</button>
-            {mine && <button formAction={removeMySalary} formNoValidate className="pill-btn" type="submit">Remove it</button>}
+            <SubmitButton className="btn-primary rounded-lg px-4 py-2.5 text-sm font-semibold">{mine ? "Update my salary" : "Save my salary"}</SubmitButton>
+            {mine && <SubmitButton formAction={removeMySalary} formNoValidate className="pill-btn">Remove it</SubmitButton>}
           </div>
         </form>
         <p className="mt-3 text-[12px] text-ink-faint">
@@ -118,13 +119,13 @@ export default async function Account({ searchParams }: { searchParams: Record<s
           {alerts.state === "pending" && (
             <form action={resendOptIn} className="flex flex-wrap items-center gap-2">
               <span>Check your inbox and confirm to start the weekly email.</span>
-              <button className="text-[var(--accent)] underline" type="submit">Send the link again</button>
+              <SubmitButton className="text-[var(--accent)] underline">Send the link again</SubmitButton>
             </form>
           )}
           {alerts.state === "unsubscribed" && (
             <form action={resendOptIn} className="flex flex-wrap items-center gap-2">
               <span>You unsubscribed from the weekly email.</span>
-              <button className="text-[var(--accent)] underline" type="submit">Turn it back on</button>
+              <SubmitButton className="text-[var(--accent)] underline">Turn it back on</SubmitButton>
             </form>
           )}
           {searchParams.alerts === "sent" && <p className="mt-1 text-ink-muted" role="status">Confirmation link sent.</p>}
@@ -145,7 +146,7 @@ export default async function Account({ searchParams }: { searchParams: Record<s
                   {f.company && <input type="hidden" name="company" value={f.company} />}
                   {f.role_family && <input type="hidden" name="role" value={f.role_family} />}
                   {f.city && <input type="hidden" name="city" value={f.city} />}
-                  <button type="submit" className="text-[13px] text-ink-muted underline hover:text-ink" aria-label={`Unfollow ${followLabel(f)}`}>Unfollow</button>
+                  <SubmitButton className="text-[13px] text-ink-muted underline hover:text-ink" ariaLabel={`Unfollow ${followLabel(f)}`}>Unfollow</SubmitButton>
                 </form>
               </li>
             ))}
@@ -164,7 +165,7 @@ export default async function Account({ searchParams }: { searchParams: Record<s
         {searchParams.delete === "error" && <p className="mt-2 text-[13px]" style={{ color: "var(--ember)" }} role="alert">We couldn&rsquo;t delete the account just now. Try again, or email us.</p>}
         <form action={deleteAccount} className="mt-4 flex flex-wrap items-center gap-4">
           <label className="flex items-center gap-2 text-[13px]"><input id="delete-confirm" type="checkbox" name="confirm" value="yes" /> I understand this can&rsquo;t be undone</label>
-          <button type="submit" className="rounded-lg border px-4 py-2 text-sm font-semibold" style={{ borderColor: "var(--ember)", color: "var(--ember)" }}>Delete my account</button>
+          <SubmitButton className="rounded-lg border px-4 py-2 text-sm font-semibold" style={{ borderColor: "var(--ember)", color: "var(--ember)" }} pendingLabel="Deleting…">Delete my account</SubmitButton>
         </form>
       </section>
     </div>
