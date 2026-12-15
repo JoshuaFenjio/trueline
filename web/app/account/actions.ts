@@ -37,12 +37,14 @@ export async function unfollowAction(formData: FormData) {
   const { sb, user } = await requireUser();
   const t = parseTarget(Object.fromEntries(formData));
   if (t) await unfollow(sb, user.id, t);
-  redirect("/account#alerts");
+  revalidatePath("/account");
+  redirect("/account?unfollowed=1#alerts");
 }
 
 export async function resendOptIn() {
   const { user } = await requireUser();
   await ensureOptIn(user, true);
+  revalidatePath("/account");
   redirect("/account?alerts=sent#alerts");
 }
 

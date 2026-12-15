@@ -5,6 +5,10 @@ import { test as base, expect, type Page } from "@playwright/test";
 const IGNORE: RegExp[] = [
   // Reported with its URL by the response listener below instead.
   /^Failed to load resource: the server responded with a status of/,
+  // A background prefetch cut short because the test (or a visitor) navigated
+  // away mid-flight. Harmless: nothing was clicked. A real server failure
+  // still shows up as an HTTP status from the response listener below.
+  /^Failed to fetch RSC payload for .* Falling back to browser navigation\. TypeError: (network error|Failed to fetch|Load failed)/,
 ];
 
 export const test = base.extend<{ consoleErrors: string[] }>({

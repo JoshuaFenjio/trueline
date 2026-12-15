@@ -7,13 +7,14 @@ import { useRouter } from "next/navigation";
 // <details> menus still open/close on click (no-JS fallback intact).
 export function NavEnhancer() {
   const router = useRouter();
-  // Prefetch every internal link in the header once the browser is idle.
+  // Prefetch the menu links in the header once the browser is idle (links
+  // that are always visible are prefetched by <Link> already).
   // <Link> only prefetches links it sees in the viewport, and the menu links
   // live inside closed <details>, so the first click on "Salaries → Roles"
   // used to wait on the server.
   useEffect(() => {
     const go = () => {
-      const hrefs = new Set(Array.from(document.querySelectorAll<HTMLAnchorElement>("header a[href^='/']")).map((a) => a.getAttribute("href")!));
+      const hrefs = new Set(Array.from(document.querySelectorAll<HTMLAnchorElement>("header details[data-navmenu] a[href^='/']")).map((a) => a.getAttribute("href")!));
       hrefs.forEach((h) => router.prefetch(h));
     };
     const w = window as any;
